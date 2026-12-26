@@ -13,6 +13,6 @@ Se o Windows mostrar um aviso de aplicativo não reconhecido, clique em **Mais i
 O jogo avisa no menu quando há uma versão nova e baixa só o que mudou. Os outros arquivos de cada versão servem para isso; para instalar, basta o `.zip`.
 
 ## Jogar com amigos
-O mestre abre a sessão e passa o código aos jogadores. Todos devem usar a mesma versão; se forem diferentes, o jogo avisa.
+O mestre abre a sessão e passa o código da sala aos jogadores. Todos devem usar a mesma versão; se forem diferentes, o jogo avisa.
 
 © 2026 Gustavo Yamavaki. Todos os direitos reservados.
