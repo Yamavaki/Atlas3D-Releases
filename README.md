@@ -12,6 +12,9 @@ Se o Windows mostrar um aviso de aplicativo não reconhecido, clique em **Mais i
 ## Atualizações
 O jogo avisa no menu quando há uma versão nova e baixa só o que mudou. Os outros arquivos de cada versão servem para isso; para instalar, basta o `.zip`.
 
-Para jogar em mesa, o mestre e os jogadores devem usar a mesma versão.
+## Jogar em mesa
+O mestre e os jogadores devem usar a mesma versão.
+
+Ao abrir uma mesa pela primeira vez, o Windows pode perguntar sobre o firewall. Permita em redes privadas se os jogadores forem entrar pelo endereço, na mesma rede. Para entrar pelo código da mesa, a permissão não é necessária.
 
 © 2026 Gustavo Yamavaki. Todos os direitos reservados.
