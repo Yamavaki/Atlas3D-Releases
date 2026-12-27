@@ -1,12 +1,12 @@
 # As ferramentas da conexão direta
 
-Só existem com o mundo aberto no computador do mestre e a conexão ligada (Mundo > Ajustes > Criar com IA). Atlas3D: mesa virtual de RPG. Você cria fichas, itens, notas, quadros e mapas direto no mundo aberto. Comece por ver_mundo e guia (assunto "geral"). Mapas: gerar usa os geradores do programa (mapa inteiro, casas, vilas, masmorras, muralhas, barcos, efeitos, clima) em cima do que já existe, e opcoes_mapa diz os parâmetros. Antes de criar algo de um tipo, leia o guia dele (notas, mapas, fichas, quadros). "automacao" diz o que a mesa faz sozinha, "marcas" ensina luz, visão e aura, e "outro-sistema" ensina a trazer qualquer RPG. Escreva em português do Brasil. Tudo chega escondido dos jogadores e o mestre revisa. Cada resposta diz o que ficou errado: corrija antes de seguir.
+Só existem com o mundo aberto no computador do mestre e a conexão ligada (Mundo > Ajustes > Criar com IA). Atlas3D: mesa virtual de RPG. Você cria fichas, itens, notas, quadros e mapas direto no mundo aberto. Comece por ver_mundo e guia (assunto "geral"). Mapas: gerar usa os geradores do programa (mapa inteiro, casas, vilas, masmorras, muralhas, barcos, efeitos, clima) em cima do que já existe, e opcoes_mapa diz os parâmetros. Antes de criar algo de um tipo, leia o guia dele (notas, mapas, fichas, quadros). Uma ficha completa (números, imagem, token, efeitos, regras automáticas) segue o guia "ficha-completa", e "equilibrio" traz as contas; personagem de jogador, com classe e nível, segue "personagem". "automacao" diz o que a mesa faz sozinha, "marcas" ensina luz, visão e aura, e "outro-sistema" ensina a trazer qualquer RPG. Escreva em português do Brasil. Tudo chega escondido dos jogadores e o mestre revisa. Cada resposta diz o que ficou errado: corrija antes de seguir.
 
 ## `guia`: Ler um guia
 
 Como criar neste mundo. Leia "geral" primeiro e o guia do assunto antes de criar.
 
-- `assunto` (obrigatório): geral: como o mundo é organizado e as regras para criar; notas: campanhas, missões, personagens, lugares e pistas em Markdown; mapas: gerar mapas, ou descrevê-los em palavras simples; fichas: fichas e itens do sistema deste mundo; quadros: telas de cartões ligados: tramas, pistas e campanhas; marcas: luz, visão, aura, tamanho do token e modificações dos itens, em qualquer sistema; automacao: o que a mesa faz sozinha e como escrever para isso funcionar; outro-sistema: trazer as regras de qualquer outro RPG. Um destes: geral, notas, mapas, fichas, quadros, marcas, automacao, outro-sistema
+- `assunto` (obrigatório): geral: como o mundo é organizado e as regras para criar; notas: campanhas, missões, personagens, lugares e pistas em Markdown; mapas: gerar mapas, ou descrevê-los em palavras simples; fichas: fichas e itens do sistema deste mundo; quadros: telas de cartões ligados: tramas, pistas e campanhas; marcas: luz, visão, aura, tamanho do token e modificações dos itens, em qualquer sistema; ficha-completa: o passo a passo de uma ficha inteira: números, imagem, token, efeitos, sons e regras automáticas; equilibrio: as contas para a criatura, o item e o encontro ficarem na medida; personagem: criar personagem de jogador com classe, e subir de nível; automacao: o que a mesa faz sozinha e como escrever para isso funcionar; outro-sistema: trazer as regras de qualquer outro RPG. Um destes: geral, notas, mapas, fichas, quadros, marcas, ficha-completa, equilibrio, personagem, automacao, outro-sistema
 
 ## `ver_mundo`: Ver o mundo
 
@@ -14,9 +14,9 @@ O que já existe: sistema, modo das regras, notas, quadros, fichas, itens, cenas
 
 ## `buscar`: Buscar
 
-Procura por nome ou palavra. Use antes de criar (o compêndio tem as magias, armas e condições prontas) e para achar ids de ícones e de objetos de mapa.
+Procura por nome ou palavra. Use antes de criar (o compêndio tem as magias, armas e condições prontas) e para achar ids de ícones, de objetos de mapa, de efeitos e de molduras.
 
-- `onde` (obrigatório): onde procurar. Um destes: fichas, itens, notas, quadros, cenas, compendio, icones, objetos
+- `onde` (obrigatório): onde procurar. Um destes: fichas, itens, notas, quadros, cenas, compendio, icones, objetos, efeitos, molduras
 - `texto`: palavras; vazio lista tudo
 - `tipo`: só deste tipo ou categoria (arma, magia, condicao, npc...)
 - `limite`: quantos no máximo (padrão 30)
@@ -31,7 +31,7 @@ Uma ficha, item, nota, quadro, cena ou entrada do compêndio, inteira. Com "camp
 
 ## `criar`: Criar fichas ou itens
 
-Cria uma ou várias fichas (personagens, NPCs, monstros) ou itens soltos. Cada documento segue o guia "fichas"; {"compendio": "Nome"} copia um pronto e o que vier ao lado vale por cima. Responde os números calculados e o que estiver estranho.
+Cria uma ou várias fichas (personagens, NPCs, monstros) ou itens soltos. Cada documento segue o guia "fichas"; {"compendio": "Nome"} copia um pronto e o que vier ao lado vale por cima; {"criador": {...}} monta um personagem com classe e nível pelas regras (guia "personagem"). Responde os números calculados e o que estiver estranho.
 
 - `onde` (obrigatório): fichas ou itens. Um destes: fichas, itens
 - `documentos` (obrigatório): os documentos
@@ -39,13 +39,49 @@ Cria uma ou várias fichas (personagens, NPCs, monstros) ou itens soltos. Cada d
 
 ## `mudar`: Mudar uma ficha ou item
 
-Muda só os campos ditos; o resto fica. "itens" põe itens na ficha (ou muda o que já tem o mesmo nome) e "tirar_itens" tira pelo nome.
+Muda só os campos ditos; o resto fica. "itens" põe itens na ficha (ou muda o que já tem o mesmo nome) e "tirar_itens" tira pelo nome. Para subir um personagem de nível, campos = {"criador": {"nivel": 6, ...}} (guia "personagem").
 
 - `onde` (obrigatório): fichas ou itens. Um destes: fichas, itens
 - `nome` (obrigatório): o nome ou o _id
 - `campos`: ex.: {"system": {"nivel": 3}}
 - `itens`: itens para pôr ou mudar na ficha
 - `tirar_itens`: nomes dos itens que saem da ficha
+
+## `ficha_base`: Ficha de partida equilibrada
+
+Os números certos de um monstro ou NPC pelas contas do sistema (atributos, Vida, defesa, golpe principal) e o JSON pronto para completar com nome, golpes, habilidades e história e mandar em criar. Comece por ela toda criatura que vai lutar. Não cria nada.
+
+- `nivel` (obrigatório): o nível da criatura
+- `funcao`: o papel na luta, com os nomes do sistema (Nauren: Atacante, Defensor ou Suporte)
+- `categoria`: o porte (Nauren: 1 a 4; padrão 1)
+- `chefe`: luta sozinho contra o grupo
+- `bando`: quantos lacaios agem como um só (0 ou 1 = não é bando)
+
+## `opcoes_personagem`: O que escolher num personagem
+
+Para criar um personagem de jogador, ou subir um de nível, pelo "criador" (guia "personagem"). Sem nada: classes e o que se escolhe na criação. Com "classe": o que cada nível dá, as listas de magias e a árvore da Subclasse. Com "ficha": o mesmo, a partir de onde ela está.
+
+- `classe`: o nome da classe
+- `ficha`: o nome ou o _id de um personagem do mundo
+
+## `token_da_ficha`: Montar o token de uma ficha
+
+Põe a imagem de uma ficha no mapa: recorta o fundo, escolhe formato, moldura, base, altura e tamanho. Vale em todos os mapas em que ela aparece. Chamada de novo, muda só o que for dito. Responde com a figura recortada à esquerda e o retrato da moldura à direita: olhe e corrija.
+
+- `ficha` (obrigatório): o nome ou o _id da ficha
+- `imagem`: de onde vem: "Imagens/lisel.webp" (na pasta do mundo) ou o caminho inteiro de um PNG, JPG ou WebP neste computador. Sem ela, fica a que a ficha já tem
+- `dados`: a imagem em base64 (PNG, JPG ou WebP, até 5 MB), em vez de "imagem"
+- `recorte`: auto (padrão: usa a transparência, o fundo liso ou o recorte de personagem), inteira (não recorta), liso (tira a cor do fundo) ou ia (acha o personagem num fundo cheio). Um destes: auto, inteira, liso, ia
+- `tolerancia`: no recorte liso, quanto a cor pode variar (padrão 18)
+- `formato`: auto; corpo (de pé, inteiro); meio (de pé, some embaixo); moldura (retrato em pé); medalhao (retrato deitado); pedestal (meio corpo numa coluna). Um destes: auto, corpo, meio, moldura, medalhao, pedestal
+- `moldura`: id da moldura (buscar em "molduras"). Um destes: deco-placas, deco-entalhe, deco-partido, deco-coroa, deco-colchetes, picos-cardeais, estrela-foliada, triangulos-encaixados, dente-de-serra, estrela-entrelacada, trigo, aro-liso, aro-duplo, contas, corda, serrilha, octogono, losango, hexagono, grega, triangulos, sol-de-petalas, estrela-octogonal, bussola-deco, segmentos, prisma, leque, zigurate, relicario, portal-deco, louros, flor-de-lis, estrela-de-lancas, coroa-solar, mandala, portal-arcano, espinhos, selo-real, engrenagem, neon-estelar
+- `paleta`: o metal da moldura. Um destes: ouro, ourolinha, prata, branco, bronze, cobre, obsidiana, esmeralda, rubi, arcano, neon
+- `base`: a base debaixo da figura. Um destes: vazada, pedra, talhada, nobre, ruina, arcana
+- `altura_m`: altura da figura em metros; sem ela, a do tamanho da criatura
+- `tamanho`: casas de lado que os tokens novos ocupam; 0 = o automático do sistema
+- `contorno`: luz na beirada da figura, de 0 a 1 (padrão 0.5)
+- `espelhar`: vira a figura para o outro lado
+- `retrato`: a mesma imagem vira também o retrato da ficha (padrão: só se ela não tem nenhum)
 
 ## `escrever_nota`: Escrever notas
 

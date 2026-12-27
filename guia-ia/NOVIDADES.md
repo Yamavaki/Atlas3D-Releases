@@ -2,6 +2,17 @@
 
 Para a IA saber o que há de novo. A mais recente vem primeiro.
 
+## 0.1.9
+
+- Iluminação gerada ligada por padrão, em mapas novos e antigos: o jogo fica mais leve. Quem desligar à mão continua sem ela.
+- O mestre manda a iluminação pronta aos jogadores.
+- Olhar dentro de uma casa não pesa mais com a iluminação gerada.
+- Porta vista de cima abre e fecha com o clique no topo da parede.
+- Criar com IA: personagens com classe, monstros equilibrados, token, efeitos e sons.
+- O guia agora lista os efeitos, as armas e as molduras; a maioria já existia.
+- Novo em ferramentas: ficha_base, opcoes_personagem, token_da_ficha.
+- Guias que mudaram, releia antes de usar: geral.md, nauren/fichas.md, nauren/personagem.md, nauren/ficha-completa.md, nauren/equilibrio.md, nauren/automacao.md, nauren/marcas.md, nauren/classes.md, dnd5e/personagem.md, dnd5e/ficha-completa.md, dnd5e/equilibrio.md, dnd5e/marcas.md, generico/personagem.md, generico/ficha-completa.md, generico/equilibrio.md, generico/marcas.md.
+
 ## 0.1.8
 
 - Automático do Nauren revisado em todas as classes, com condições, auras e bloqueio pela regra, inclusive quando postos à mão.

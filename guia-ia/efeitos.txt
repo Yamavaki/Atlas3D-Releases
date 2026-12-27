@@ -1,0 +1,376 @@
+# EFEITOS: id, nome, grupo, palavras
+bola_de_fogo	Bola de Fogo	Ataque	fireball, fogo, voa até o alvo
+meteoros	Chuva de Meteoros	Ataque	meteor swarm, enxame de meteoros, fogo, voa até o alvo
+misseis_magicos	Mísseis Mágicos	Ataque	magic missile, mísseis arcanos, arcano, voa até o alvo
+cone_de_frio	Cone de Frio	Ataque	cone of cold, baforada gélida, gelo
+maos_flamejantes	Mãos Flamejantes	Ataque	burning hands, sopro de fogo, sopro infernal, fogo
+relampago_encadeado	Corrente de Relâmpagos	Ataque	chain lightning, relâmpago
+tempestade_de_gelo	Tempestade de Gelo	Ataque	ice storm, gelo, pode durar
+coluna_de_chamas	Coluna de Chamas	Ataque	flame strike, fogo, luz
+raio_guia	Raio Guia	Ataque	guiding bolt, seta de luz, luz, pode durar
+desintegrar	Desintegrar	Ataque	disintegrate, natureza
+fogo_e_gelo	Fogo e Gelo	Ataque	fogo, gelo, água, voa até o alvo
+explosao_solar	Explosão Solar	Ataque	sunburst, luz
+palavra_da_morte	Palavra da Morte	Ataque	power word kill, dedo da morte, finger of death, sombra
+mao_arcana	Mão Arcana	Ataque	arcane hand, arcano
+erupcao	Erupção de Magma	Ataque	gêiser de magma, fogo
+maremoto	Maremoto	Ataque	tsunami, onda gigante, água, voa até o alvo
+nevasca	Nevasca	Área	sleet storm, blizzard, gelo, pode durar
+redemoinho	Redemoinho	Área	maelstrom, whirlpool, água, pode durar
+eclipse	Eclipse	Área	sol negro, sombra, pode durar
+raio_de_lua	Raio de Lua	Área	moonbeam, gelo, pode durar
+teia	Teia	Área	web, vento, pode durar
+refugio	Refúgio Mágico	Área	tiny hut, campo antimagia, arcano, pode durar
+jaula_de_energia	Jaula de Energia	Estado	forcecage, arcano, pode durar
+acorrentado	Acorrentado	Estado	correntes, sombra, pode durar
+banimento	Banimento	Apoio	banishment, vazio
+ressurreicao	Ressurreição	Apoio	resurrection, revivify, fênix, luz
+asas_de_luz	Asas de Luz	Apoio	alçar voo, luz, pode durar
+subir_de_nivel	Subir de Nível	Apoio	level up, conquista, luz
+golpe_de_sorte	Golpe de Sorte	Apoio	lucky, acerto crítico, luz, pode durar
+escuridao	Escuridão	Área	darkness, trevas, sombra, pode durar
+buraco_negro	Buraco Negro	Área	black hole, esfera do vazio, vazio, pode durar
+nevoa	Névoa Obscurecente	Área	fog cloud, vento, pode durar
+nuvem_mortal	Nuvem Mortal	Área	cloudkill, névoa venenosa, veneno, pode durar
+muralha_de_fogo	Muralha de Fogo	Parede	wall of fire, fogo, pode durar
+muralha_de_gelo	Muralha de Gelo	Parede	wall of ice, gelo, pode durar
+muralha_de_pedra	Muralha de Pedra	Parede	wall of stone, terra, pode durar
+muralha_de_energia	Muralha de Energia	Parede	wall of force, arcano, pode durar
+muralha_de_espinhos	Muralha de Espinhos	Parede	wall of thorns, natureza, pode durar
+curar	Curar Ferimentos	Apoio	cure wounds, healing word, nauren cura, cura, natureza, pode durar
+bencao	Bênção	Apoio	bless, benção, luz, pode durar
+escudo_arcano	Escudo Arcano	Apoio	shield, escudo de mana, arcano, pode durar
+passo_nebuloso	Passo Nebuloso	Apoio	misty step, salto etéreo, vento
+espiritos_guardioes	Espíritos Guardiões	Aura	spirit guardians, luz, pode durar
+presenca	Presença	Aura	nauren aura, aura, luz, pode durar
+furia	Fúria	Aura	rage, força da natureza — fúria, sangue, pode durar
+chama_negra	Chama Negra	Aura	sombra, pode durar
+queimando	Queimando	Estado	burning, fogo, pode durar
+congelado	Congelado	Estado	congelando, frozen, gelo, pode durar
+envenenado	Envenenado	Estado	envenenamento, poisoned, veneno, pode durar
+sangrando	Sangrando	Estado	sangramento, hemorragia, sangue, pode durar
+amedrontado	Amedrontado	Estado	pânico, pavor, frightened, sombra, pode durar
+atordoado	Atordoado	Estado	stunned, luz, pode durar
+preso	Preso	Estado	constrição, entangle, raiz, natureza, pode durar
+marca_do_cacador	Marca do Caçador	Estado	hunter's mark, marcar o alvo, sangue, pode durar
+espada	Golpe de Espada	Arma	espada, machado, sword, axe, arma média, nauren corpo a corpo, vento
+duas_armas	Duas Armas	Arma	adaga, dagger, gládio, vento
+martelo	Golpe de Martelo	Arma	martelo, maça, mace, maul, warhammer, pancada, arma pesada, terra
+lanca	Estocada	Arma	lança, spear, rapier, glaive, arma de alcance, vento
+garras	Garras	Arma	garra, claw, mordida, bite, sangue
+arco	Flecha	Arma	arco, besta, bow, crossbow, flecha, nauren distância, vento, voa até o alvo
+arma_de_fogo	Tiro	Arma	pistola, mosquete, disparo, arma de fogo, fogo, voa até o alvo
+machado	Golpe de Machado	Arma	vento
+montante	Golpe de Montante	Arma	vento
+giro_de_lamina	Giro de Lâmina	Arma	vento
+punho	Soco	Arma	vento
+fera	Mordida	Arma	sangue
+chicotada	Chicotada	Arma	vento
+arremessada	Arma arremessada	Arma	vento, voa até o alvo
+smite	Golpe Divino	Arma	luz
+espada_flamejante	Espada Flamejante	Arma	golpe imbuído (fogo), arma incendiada, fogo
+bola	Bola (projétil e explosão)	Ataques mágicos	voa até o alvo
+missil	Projétil de energia	Ataques mágicos	voa até o alvo
+explosao	Explosão	Ataques mágicos	
+epica	Explosão épica	Ataques mágicos	
+meteoro	Meteoro	Ataques mágicos	voa até o alvo
+corrente	Corrente de raios	Ataques mágicos	
+raio_do_ceu	Raio que cai	Ataques mágicos	
+feixe	Feixe	Ataques mágicos	
+raio_reto	Raio em linha	Ataques mágicos	
+pilar	Pilar do céu	Ataques mágicos	
+cone	Cone (sopro)	Ataques mágicos	
+rugido	Rugido	Ataques mágicos	
+onda	Onda de choque	Ataques mágicos	
+espinhos	Espinhos do chão	Ataques mágicos	
+chuva	Chuva de golpes	Ataques mágicos	
+toque	Toque	Ataques mágicos	
+drenar	Drenar vida	Ataques mágicos	voa até o alvo
+olhar	Olhar	Ataques mágicos	voa até o alvo
+centelha	Estouro do elemento	Ataques mágicos	
+raio_em_fitas	Corrente de raios em fitas	Ataques mágicos	
+jato	Jato contínuo	Ataques mágicos	voa até o alvo
+geiser	Gêiser	Ataques mágicos	
+onda_gigante	Onda gigante	Ataques mágicos	voa até o alvo
+sol	Sol que explode	Ataques mágicos	
+morte	Caveira da morte	Ataques mágicos	
+mao	Mão gigante	Ataques mágicos	
+chuva_de_laminas	Chuva de lâminas	Ataques mágicos	
+fogos	Fogos de artifício	Ataques mágicos	
+nuvem	Nuvem e poça	Áreas e paredes	pode durar
+fumaca	Fumaça	Áreas e paredes	pode durar
+tornado	Redemoinho	Áreas e paredes	pode durar
+parede	Parede de labaredas	Áreas e paredes	pode durar
+parede_solida	Parede de blocos	Áreas e paredes	pode durar
+parede_energia	Parede de força	Áreas e paredes	pode durar
+muro	Anel de labaredas	Áreas e paredes	pode durar
+circulo	Círculo mágico	Áreas e paredes	pode durar
+fogueira	Fogueira	Áreas e paredes	
+terremoto	Terremoto	Áreas e paredes	pode durar
+enxame	Enxame	Áreas e paredes	pode durar
+laminas	Lâminas girando	Áreas e paredes	pode durar
+tentaculos	Tentáculos	Áreas e paredes	pode durar
+silencio	Silêncio	Áreas e paredes	pode durar
+armadilha	Glifo no chão	Áreas e paredes	pode durar
+portal	Portal	Áreas e paredes	pode durar
+gravidade	Peso esmagador	Áreas e paredes	
+santuario	Santuário	Áreas e paredes	pode durar
+lua	Luz da lua	Áreas e paredes	pode durar
+estado	Estado (leve)	Auras e estados	pode durar
+postura	Postura	Auras e estados	pode durar
+emanacao	Emanação (área)	Auras e estados	pode durar
+aura	Aura simples	Auras e estados	pode durar
+aura_epica	Aura épica	Auras e estados	pode durar
+brilho	Personagem brilhando	Auras e estados	pode durar
+escudo	Escudo em cúpula	Auras e estados	pode durar
+buff	Buff no token	Auras e estados	pode durar
+debuff	Debuff no token	Auras e estados	pode durar
+marca	Marca no alvo	Auras e estados	pode durar
+no_corpo	Tomado pelo elemento	Auras e estados	pode durar
+tonto	Atordoado	Auras e estados	pode durar
+correntes	Correntes	Auras e estados	pode durar
+raizes	Raízes que prendem	Auras e estados	pode durar
+gaiola	Gaiola de energia	Auras e estados	pode durar
+marionete	Fios de marionete	Auras e estados	pode durar
+prisao	Prisão em esfera	Auras e estados	pode durar
+sangrar	Sangramento	Auras e estados	pode durar
+asas	Asas	Auras e estados	pode durar
+conjuracao	Conjuração	Apoio e controle	
+cura	Cura	Apoio e controle	pode durar
+fortalecer	Fortalecer	Apoio e controle	pode durar
+protecao	Proteção (runas)	Apoio e controle	pode durar
+velocidade	Velocidade	Apoio e controle	pode durar
+inspiracao	Inspiração	Apoio e controle	pode durar
+voo	Voo	Apoio e controle	pode durar
+luminar	Luz no alto	Apoio e controle	pode durar
+detectar	Detectar	Apoio e controle	
+ilusao	Ilusão	Apoio e controle	pode durar
+tempo	Tempo	Apoio e controle	pode durar
+invocacao	Invocação	Apoio e controle	
+orbe	Orbe que paira	Apoio e controle	pode durar
+pocao	Poção	Apoio e controle	
+dissipar	Dissipar	Apoio e controle	
+teleporte	Teleporte	Apoio e controle	
+maldicao	Maldição	Apoio e controle	pode durar
+medo	Medo	Apoio e controle	pode durar
+sono	Sono	Apoio e controle	pode durar
+encanto	Encanto	Apoio e controle	pode durar
+cegueira	Cegueira	Apoio e controle	pode durar
+lentidao	Lentidão	Apoio e controle	pode durar
+confusao	Confusão	Apoio e controle	pode durar
+olho	Olho que vê longe	Apoio e controle	pode durar
+sorte	Dado da sorte	Apoio e controle	pode durar
+saber	Runas do saber	Apoio e controle	pode durar
+petalas	Pétalas ao vento	Apoio e controle	pode durar
+ressurgir	Ressurgir (fênix)	Apoio e controle	
+crescer	Crescer	Apoio e controle	pode durar
+encolher	Encolher	Apoio e controle	pode durar
+nivel	Subir de nível	Apoio e controle	
+forja	Forja	Apoio e controle	
+banir	Banimento	Apoio e controle	
+corte	Corte (espada)	Armas	
+corte_duplo	Corte duplo	Armas	
+pancada	Pancada (martelo)	Armas	
+perfura	Estocada (lança)	Armas	
+corte_de_cima	Corte de cima	Armas	
+giro	Golpe giratório	Armas	
+lamina_de_ar	Lâmina de ar	Armas	voa até o alvo
+machadada	Machadada	Armas	
+chicote	Chicote	Armas	
+mordida	Mordida	Armas	
+soco	Soco	Armas	
+arremesso	Arma arremessada	Armas	voa até o alvo
+investida	Investida	Armas	voa até o alvo
+golpe_divino	Golpe divino (smite)	Armas	
+aparar	Aparar	Armas	
+flecha	Flecha de luz	Armas	voa até o alvo
+tiro	Tiro	Armas	voa até o alvo
+rajada	Rajada de tiros	Armas	voa até o alvo
+corte_com_folhas	Corte com folhas	Armas	
+
+# ELEMENTOS: id, nome
+fogo	Fogo
+gelo	Gelo
+agua	Água
+acido	Ácido
+veneno	Veneno
+relampago	Relâmpago
+trovao	Trovão
+vento	Vento
+terra	Terra
+natureza	Natureza
+luz	Luz
+sombra	Sombra
+arcano	Arcano
+psiquico	Psíquico
+sangue	Sangue
+vazio	Vazio
+tinta	Tinta
+ruina	Ruína
+prisma	Prisma
+
+# TIPOS DE ARMA (flags.atlas3d.arma): id, nome
+adaga	Adaga
+espada_curta	Espada curta
+espada_longa	Espada longa
+montante	Montante
+rapieira	Rapieira
+cimitarra	Cimitarra
+katana	Katana
+machado	Machado
+machado_grande	Machado grande
+martelo	Martelo de guerra
+maca	Maça
+lanca	Lança
+tridente	Tridente
+alabarda	Alabarda
+foice	Foice
+cajado	Cajado
+arco	Arco
+clava	Clava
+mangual	Mangual
+picareta	Picareta de guerra
+glaive	Glaive
+foicinha	Foicinha
+azagaia	Azagaia
+varinha	Varinha
+besta	Besta
+besta_mao	Besta de mão
+pistola	Pistola
+mosquete	Mosquete
+funda	Funda
+zarabatana	Zarabatana
+chicote	Chicote
+garras	Garras
+chakram	Chakram
+escudo	Escudo
+tomo	Tomo
+orbe	Orbe
+
+# ENCANTOS DE ARMA: id, nome
+fogo	Flamejante
+gelo	Gélida
+relampago	Trovejante
+veneno	Peçonhenta
+abencoada	Abençoada
+amaldicoada	Amaldiçoada
+sombra	Sombria
+arcano	Arcana
+natureza	Silvestre
+agua	Das marés
+vazio	Do vazio
+psiquico	Psíquica
+estelar	Estelar
+espectral	Espectral
+acido	Corrosiva
+trovao	Ressonante
+vento	Dos ventos
+terra	Telúrica
+infernal	Infernal
+vampirica	Vampírica
+outonal	Outonal
+florida	Das cerejeiras
+runica	Rúnica
+
+# ARMAS PRONTAS (com = na frente): id, nome
+juramento	Juramento da Alvorada
+brasa	Brasa Viva
+inverno	Último Inverno
+penitencia	Penitência
+eco	Eco Partido
+presa	Presa da Víbora
+tempestade	Voz da Tempestade
+luar	Ceifa do Luar
+raiz	Raiz Antiga
+astrolabio	Astrolábio
+asas	Asas do Serafim
+mare	Coroa das Marés
+carrasco	Carrasco Rubro
+florete	Verso Arcano
+ancestral	Lâmina Ancestral
+sol	Lança do Sol
+serpente	Olho da Serpente
+aurora	Coração da Geleira
+baluarte	Baluarte da Aurora
+egide	Égide Infernal
+rajada	Beijo do Vendaval
+estopim	Estopim
+sentenca	Sentença
+tormenta	Língua do Trovão
+espinhal	Espinhal
+cometa	Cometa Cativo
+sino	Último Sino
+montanha	Ira da Montanha
+feras	Garras da Lua Rubra
+eclipse	Eclipse
+petalas	Mil Pétalas
+outono	Folha de Outono
+corrosao	Ferrugem Verde
+pacto	Pacto de Cinzas
+constelacao	Constelação
+segredos	Livro dos Segredos
+estrela	Estrela-guia
+faraona	Areias do Tempo
+
+# MOLDURAS DE TOKEN: id, nome
+deco-placas	Déco Placas
+deco-entalhe	Déco Entalhe
+deco-partido	Déco Partido
+deco-coroa	Déco Coroa
+deco-colchetes	Déco Colchetes
+picos-cardeais	Picos Cardeais
+estrela-foliada	Estrela Foliada
+triangulos-encaixados	Triângulos Encaixados
+dente-de-serra	Dente de Serra
+estrela-entrelacada	Estrela Entrelaçada
+trigo	Trigo
+aro-liso	Aro Liso
+aro-duplo	Aro Duplo
+contas	Contas
+corda	Corda
+serrilha	Serrilha
+octogono	Octógono
+losango	Losango
+hexagono	Hexágono
+grega	Grega
+triangulos	Triângulos
+sol-de-petalas	Sol de Pétalas
+estrela-octogonal	Estrela Octogonal
+bussola-deco	Bússola Déco
+segmentos	Segmentos
+prisma	Prisma
+leque	Leque
+zigurate	Zigurate
+relicario	Relicário
+portal-deco	Portal Déco
+louros	Louros
+flor-de-lis	Flor-de-lis
+estrela-de-lancas	Estrela de Lanças
+coroa-solar	Coroa Solar
+mandala	Mandala
+portal-arcano	Portal Arcano
+espinhos	Espinhos
+selo-real	Selo Real
+engrenagem	Engrenagem
+neon-estelar	Neon Estelar
+
+# PALETAS DE MOLDURA: id, nome
+ouro	Ouro
+ourolinha	Ouro claro
+prata	Prata
+branco	Branco
+bronze	Bronze
+cobre	Cobre
+obsidiana	Obsidiana
+esmeralda	Esmeralda
+rubi	Rubi
+arcano	Arcano
+neon	Neon
+
+# BASES DE TOKEN: id, nome
+vazada	Sem base, somente borda
+pedra	Disco simples
+talhada	Pedra talhada
+nobre	Metal e esmalte
+ruina	Ruína com musgo
+arcana	Círculo arcano

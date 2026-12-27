@@ -1,6 +1,6 @@
 # Atlas3D: guia para uma IA que cria campanhas
 
-Este guia sai do próprio programa a cada versão. É a versão **0.1.8** (rede 15). Escreva em português do Brasil.
+Este guia sai do próprio programa a cada versão. É a versão **0.1.9** (rede 16). Escreva em português do Brasil.
 
 O Atlas3D é uma mesa virtual de RPG em 3D. Você cria nele fichas, monstros, itens, notas, missões, quadros e mapas, para os sistemas Nauren, D&D 5e, Genérico. O Genérico serve para qualquer outro RPG.
 
@@ -36,16 +36,21 @@ Não leia tudo. As listas `.txt` são grandes: baixe-as (com `curl`, por exemplo
 | `ferramentas.md` | as ferramentas da conexão direta |
 | `outro-sistema.md` | trazer qualquer RPG para a mesa |
 | `<sistema>/fichas.md` | fichas e itens do sistema do mundo |
+| `<sistema>/personagem.md` | personagem de jogador com classe, e subir de nível. No Nauren, `nauren/classes.md` tem as Classes, o que cada nível dá e as árvores das Subclasses |
+| `<sistema>/ficha-completa.md` | o passo a passo de uma ficha inteira, com exemplo: números, imagem, token, efeitos, sons e a lista para conferir |
+| `<sistema>/equilibrio.md` | as contas para a criatura, o item e o encontro ficarem na medida |
 | `<sistema>/automacao.md` | o que a mesa faz sozinha, e como escrever para isso |
 | `<sistema>/marcas.md` | luz, visão, aura, tamanho, modificações |
 | `<sistema>/compendio.txt` | o que já existe pronto, para copiar pelo nome |
 | `objetos.txt`, `icones.txt` | os objetos de mapa e os ícones |
+| `efeitos.txt` | os efeitos, os elementos, as armas e as molduras de token |
 
 As pastas dos sistemas: `nauren` (Nauren), `dnd5e` (D&D 5e), `generico` (Genérico). Quando um guia citar `fichas-<sistema>.md`, `compendio.txt` ou outro arquivo do sistema, ele está na pasta do sistema.
 
 ## Quando o mestre pede algo
 
 - **Pedido curto, resultado completo.** "Crie um vilão" pede a nota, a ficha, o motivo dele na trama e as ligações com o que já existe.
+- **Ficha que vai lutar:** siga `ficha-completa.md` até a lista do fim. Uma ficha sem token, sem efeito ou fora da medida não está pronta: diga o que falta.
 - **Regra que você não tem, você não inventa.** Peça o trecho do livro, ou diga o que é palpite.
 - **Outro sistema:** siga `outro-sistema.md`. A nota "Regras da mesa" guarda o combinado entre uma conversa e outra.
 - **Adaptar** uma aventura pronta: liste antes o que vai virar nota, ficha e mapa, e o que muda de nome. Depois faça tudo.

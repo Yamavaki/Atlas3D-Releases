@@ -1,0 +1,505 @@
+# Habilidades de monstro prontas, para copiar pelo nome com {"compendio": nome}. família, nome, funções, nível mínimo
+Agarrar e Prender	Amarra à Distância	Suporte	3
+Agarrar e Prender	Aperto Constritor	Defensor, Atacante	3
+Agarrar e Prender	Corpo Adesivo	Defensor	1
+Agarrar e Prender	Esmagar a Presa	Atacante, Defensor	1
+Agarrar e Prender	Golpe Agarrador	Atacante, Defensor	1
+Agarrar e Prender	Pegada de Bando	Atacante	1
+Agarrar e Prender	Prisão do Solo	Suporte	1
+Agarrar e Prender	Suspender no Ar	Suporte	6
+Ambiente e Terreno	Abrir o Chão	Suporte, Atacante	1
+Ambiente e Terreno	Armadilha de Covil	Suporte, Defensor	1
+Ambiente e Terreno	Chão em Brasas	Suporte	1
+Ambiente e Terreno	Cortina de Sombras	Suporte	1
+Ambiente e Terreno	Muralha Erguida	Defensor	3
+Ambiente e Terreno	Muralha de Fogo Colorido	Defensor, Suporte	6
+Ambiente e Terreno	Solo de Espinhos de Tinta	Suporte, Defensor	1
+Ambiente e Terreno	Teia de Caça	Suporte	1
+Ambiente e Terreno	Terreno Hostil	Suporte	1
+Anticura	Ferida que Não Fecha	Atacante	3
+Ao Morrer	Colheita de Servos	Suporte	6
+Ao Morrer	Estouro Final	Atacante	1
+Ao Morrer	Fuga em Névoa	Suporte	6
+Ao Morrer	Golpe de Despedida	Atacante	3
+Ao Morrer	Legado Pestilento	Suporte	1
+Ao Morrer	Maldição do Algoz	Suporte	1
+Ao Morrer	Mordida Derradeira	Atacante	1
+Ao Morrer	Ninhada	Suporte	3
+Apoio e Cura	Arma Imbuída	Suporte, Atacante	1
+Apoio e Cura	Aura de Fervor	Suporte	1
+Apoio e Cura	Brado de Guerra	Suporte, Defensor	1
+Apoio e Cura	Bálsamo em Círculo	Suporte	1
+Apoio e Cura	Conciliábulo	Suporte	3
+Apoio e Cura	Dádiva Dupla	Suporte	1
+Apoio e Cura	Fôlego Partilhado	Suporte	1
+Apoio e Cura	Interpor-se	Defensor	1
+Apoio e Cura	Prece de Purificação	Suporte	3
+Apoio e Cura	Reerguer o Caído	Suporte	6
+Apoio e Cura	Remendo de Campo	Suporte	1
+Apoio e Cura	Sanguessuga Vital	Atacante, Suporte	1
+Apoio e Cura	Selo de Firmeza	Suporte	3
+Apoio e Cura	Égide Partilhada	Suporte, Defensor	1
+Ataques Naturais	Acoplar-se	Atacante	1
+Ataques Naturais	Arremesso Contra a Parede	Atacante	1
+Ataques Naturais	Açoite Deslocador	Suporte, Atacante	1
+Ataques Naturais	Bico Perfurante	Atacante	1
+Ataques Naturais	Chifrada	Atacante	1
+Ataques Naturais	Constrição	Atacante, Defensor	1
+Ataques Naturais	Devorar o Preso	Atacante	6
+Ataques Naturais	Frenesi	Atacante	1
+Ataques Naturais	Garras	Atacante	1
+Ataques Naturais	Garras Dilacerantes	Atacante	1
+Ataques Naturais	Garras de Rapina	Atacante, Defensor	1
+Ataques Naturais	Golpe Atordoante	Atacante, Defensor	1
+Ataques Naturais	Golpe Derrubador	Atacante, Defensor	1
+Ataques Naturais	Investida Selvagem	Atacante	1
+Ataques Naturais	Jogar a Presa	Atacante	1
+Ataques Naturais	Membro Extenso	Atacante	1
+Ataques Naturais	Mordida	Atacante, Defensor	1
+Ataques Naturais	Mordida Aterrorizante	Atacante	1
+Ataques Naturais	Mordida Prensora	Atacante, Defensor	1
+Ataques Naturais	Mordida Sanguessuga	Atacante	1
+Ataques Naturais	Pancada	Atacante, Defensor	1
+Ataques Naturais	Pisotear	Atacante	1
+Ataques Naturais	Queda Sobre a Presa	Atacante	1
+Ataques Naturais	Tentáculo Agarrador	Atacante, Defensor	1
+Ataques Naturais	Varrida de Cauda	Atacante	1
+Ataques Naturais Elementais	Ferrão Peçonhento	Atacante, Defensor	1
+Ataques Naturais Elementais	Garra Elétrica	Atacante, Defensor	1
+Ataques Naturais Elementais	Garra de Cristal	Atacante, Defensor	1
+Ataques Naturais Elementais	Golpe Radiante	Atacante, Defensor	1
+Ataques Naturais Elementais	Mordida Corrosiva	Atacante, Defensor	1
+Ataques Naturais Elementais	Punho Trovejante	Atacante, Defensor	1
+Ataques Naturais Elementais	Punho de Pedra	Atacante, Defensor	1
+Ataques Naturais Elementais	Tentáculo de Tinta	Atacante, Defensor	1
+Ataques Naturais Elementais	Toque Enlouquecedor	Atacante, Defensor	1
+Ataques Naturais Elementais	Toque Enregelante	Atacante, Defensor	1
+Ataques Naturais Elementais	Toque Incendiário	Atacante, Defensor	1
+Ataques Naturais Elementais	Toque Pútrido	Atacante, Defensor	1
+Ataques Naturais Elementais	Toque Sombrio	Atacante, Defensor	1
+Ataques Naturais Elementais	Toque do Vazio	Atacante, Defensor	1
+Ataques com Arma	Chicotada	Atacante	1
+Ataques com Arma	Golpe Desarmante	Atacante	1
+Ataques com Arma	Golpe Desequilibrante	Atacante	1
+Ataques com Arma	Golpe Desguarnecedor	Atacante	3
+Ataques com Arma	Golpe Devastador	Atacante	6
+Ataques com Arma	Golpe Provocador	Defensor	1
+Ataques com Arma	Golpe Repulsor	Defensor, Atacante	1
+Ataques com Arma	Golpe de Arma Pesada	Atacante	1
+Ataques com Arma	Golpe de Desfecho	Atacante	1
+Ataques com Arma	Golpe de Escudo	Defensor	1
+Ataques com Arma	Golpe de Haste	Atacante, Defensor	1
+Ataques com Arma	Golpe de Lâmina	Atacante, Defensor	1
+Ataques com Arma	Golpe que Abre a Guarda	Suporte, Atacante	1
+Ataques com Arma	Lâmina Envenenada	Atacante	1
+Ataques à Distância	Arma de Arremesso	Atacante	1
+Ataques à Distância	Arpão Puxador	Atacante, Defensor	1
+Ataques à Distância	Arremesso de Rocha	Atacante, Defensor	1
+Ataques à Distância	Arremesso pelo Pensamento	Suporte, Atacante	1
+Ataques à Distância	Clarão Ofuscante	Suporte	1
+Ataques à Distância	Cuspe Cegante	Atacante	1
+Ataques à Distância	Disparo Certeiro	Atacante	1
+Ataques à Distância	Disparo nas Pernas	Suporte, Atacante	1
+Ataques à Distância	Projétil de Pavor	Suporte, Atacante	1
+Ataques à Distância	Rede de Caça	Suporte	1
+Ataques à Distância	Ricochete	Atacante	3
+Ataques à Distância	Saraivada	Atacante	3
+Atordoar e Paralisar	Toque Paralisante	Suporte, Atacante	3
+Auras	Abraço Ardente	Atacante, Defensor	3
+Auras	Ar Rarefeito	Suporte	6
+Auras	Aura Abrasadora	Defensor, Suporte	1
+Auras	Aura Corrosiva	Defensor, Suporte	1
+Auras	Aura Estática	Defensor, Suporte	1
+Auras	Aura Glacial	Defensor, Suporte	1
+Auras	Aura Ofuscante	Defensor, Suporte	1
+Auras	Aura de Feridas Abertas	Defensor, Suporte	1
+Auras	Aura de Miasma	Defensor, Suporte	1
+Auras	Aura de Pavor	Defensor, Suporte	1
+Auras	Aura do Vazio	Defensor, Suporte	1
+Auras	Chão Pesado	Defensor, Suporte	1
+Auras	Murmúrio Enlouquecedor	Defensor, Suporte	1
+Auras	Presença Aterradora	Suporte	6
+Auras	Ruído Dissonante	Defensor, Suporte	1
+Auras	Semblante Mutável	Suporte	6
+Bando e Lacaios	Ataque em Bando	Atacante	1
+Bando e Lacaios	Cerco da Horda	Atacante	1
+Bando e Lacaios	Escudo de Carne	Defensor	1
+Bando e Lacaios	Fervor do Séquito	Suporte	1
+Bando e Lacaios	Lacaio de Um Golpe	Atacante	1
+Bando e Lacaios	Massa Crítica (Atordoado)	Atacante	3
+Bando e Lacaios	Massa Crítica (Caído)	Atacante	3
+Bando e Lacaios	Massa Crítica (Empurrão)	Atacante	3
+Bando e Lacaios	Massa Crítica (Envenenamento)	Atacante	3
+Bando e Lacaios	Muralha de Escudos	Defensor	1
+Bando e Lacaios	Promoção no Campo	Suporte	3
+Bando e Lacaios	Táticas de Bando	Atacante	1
+Chefes e Vilões	Bote Fora de Hora	Atacante	6
+Chefes e Vilões	Cabeças Renascentes	Atacante	11
+Chefes e Vilões	Coluna do Céu	Atacante	6
+Chefes e Vilões	Conjuração Relâmpago	Atacante, Suporte	11
+Chefes e Vilões	Crescendo de Rugidos	Suporte, Atacante	11
+Chefes e Vilões	Disparo Distante	Suporte	6
+Chefes e Vilões	Fúria Cega	Atacante	6
+Chefes e Vilões	Golpe na Brecha	Atacante	6
+Chefes e Vilões	Olhar Debilitante	Suporte, Atacante	6
+Chefes e Vilões	Onda de Choque	Atacante, Defensor	6
+Chefes e Vilões	Passagem Sombria	Suporte	6
+Chefes e Vilões	Pressão Crescente	Atacante	11
+Chefes e Vilões	Recusar a Queda	Defensor	11
+Chefes e Vilões	Recusar o Destino	Defensor	6
+Chefes e Vilões	Reflexo Amaldiçoado	Defensor	5
+Chefes e Vilões	Salto Fulgurante	Suporte	6
+Chefes e Vilões	Segunda Fase	Atacante	6
+Comando	Assalto Coordenado	Suporte	6
+Comando	Avançar Fileiras	Suporte	3
+Comando	Estandarte Vivo	Suporte	1
+Comando	Ordem de Ataque	Suporte	1
+Comando	Presença de Comando	Suporte	3
+Comando	Reposicionar Peça	Suporte	1
+Comando	Voz das Feras	Suporte	1
+Comando	Égide do Rebanho	Defensor, Suporte	1
+Covil e Região	Pulso do Covil	Suporte	6
+Dano Contínuo	Ferida Aberta	Atacante	1
+Dano Contínuo	Substância Aderente	Suporte	1
+Dano Contínuo	Veneno Debilitante	Atacante	1
+Defesas	Carapaça Súbita	Defensor, Suporte	1
+Defesas	Contorno Difuso	Defensor	6
+Defesas	Corpo Inabalável	Defensor	1
+Defesas	Corpo de Enxame	Defensor	1
+Defesas	Couro Endurecido	Defensor	1
+Defesas	Couro Escorregadio	Defensor	4
+Defesas	Dissolver-se em Névoa	Defensor, Suporte	3
+Defesas	Erguer Barricada	Defensor, Suporte	3
+Defesas	Fascínio Defensivo	Suporte	1
+Defesas	Fogo Amigo Contido	Suporte	1
+Defesas	Forma Encouraçada	Defensor	3
+Defesas	Forma Imutável	Defensor	1
+Defesas	Fundir-se às Sombras	Suporte, Atacante	1
+Defesas	Pele Antimágica	Defensor	6
+Defesas	Portador de Escudo	Defensor	1
+Defesas	Recusa em Cair	Defensor	6
+Defesas	Reflexos Apurados	Defensor, Atacante	1
+Defesas	Regeneração	Defensor	1
+Defesas	Sumir no Ar	Suporte	1
+Defesas	Vontade Férrea	Defensor	1
+Defesas	Vínculo de Dor	Defensor	6
+Defesas Reativas	Cisão	Defensor, Atacante	6
+Defesas Reativas	Couraça Espinhosa	Defensor	1
+Defesas Reativas	Couro Endurecido pela Dor	Defensor	1
+Defesas Reativas	Erguer-se Outra Vez	Defensor	3
+Defesas Reativas	Estouro de Esporos	Defensor	1
+Defesas Reativas	Pele Ardente	Defensor	1
+Defesas Reativas	Pele Carregada	Defensor	1
+Defesas Reativas	Pele Corrosiva	Defensor	1
+Defesas Reativas	Pele Espelhada	Defensor	1
+Defesas Reativas	Pele Gélida	Defensor	1
+Defesas Reativas	Pele Peçonhenta	Defensor	1
+Defesas Reativas	Pele de Tinta	Defensor	1
+Derrubar e Empurrar	Deslocar Inimigo	Suporte	3
+Derrubar e Empurrar	Empurrão Brutal	Defensor	1
+Derrubar e Empurrar	Escolha Cruel	Atacante	1
+Derrubar e Empurrar	Manter no Chão	Defensor	1
+Derrubar e Empurrar	Onda de Repulsão	Defensor	1
+Derrubar e Empurrar	Puxão de Longo Alcance	Defensor, Suporte	1
+Derrubar e Empurrar	Reposicionar à Força	Suporte, Defensor	1
+Derrubar e Empurrar	Tremor Derrubador	Defensor, Atacante	1
+Derrubar e Empurrar	Vórtice de Atração	Suporte	3
+Drenos	Drenar Essência	Atacante	1
+Drenos	Parasita Interno	Suporte	3
+Drenos	Roubar Destino	Suporte	6
+Drenos	Sorver Mana	Suporte	3
+Drenos	Sugar Vigor	Suporte	1
+Drenos e Execuções	Pulso Sugador de Cor	Atacante	6
+Drenos e Execuções	Sentença Incolor	Atacante	11
+Drenos e Execuções	Sorver Fôlego	Suporte	1
+Encanto e Controle	Canto Hipnótico	Suporte	6
+Encanto e Controle	Compulsão de Movimento	Suporte	1
+Encanto e Controle	Desnortear	Suporte	6
+Encanto e Controle	Névoa Sonífera	Suporte	1
+Encanto e Controle	Olhar Sedutor	Suporte	1
+Enfraquecer	Corrosão	Atacante, Suporte	1
+Enfraquecer	Desarmar	Defensor	1
+Enfraquecer	Golpe Debilitante	Suporte	1
+Enfraquecer	Quebrar a Guarda	Atacante	3
+Engolir, Possuir e Banir	Cobrir a Vítima	Defensor	3
+Engolir, Possuir e Banir	Engolir Inteiro	Atacante	6
+Engolir, Possuir e Banir	Exílio Momentâneo	Suporte	11
+Engolir, Possuir e Banir	Varrer e Envolver	Atacante, Defensor	3
+Explosões em Ponto	Bolha Cegante	Suporte	1
+Explosões em Ponto	Bolha Ácida	Atacante, Suporte	1
+Explosões em Ponto	Chuva de Estouros	Atacante	6
+Explosões em Ponto	Chuva de Pedras	Atacante, Suporte	1
+Explosões em Ponto	Coluna de Luz	Atacante, Suporte	1
+Explosões em Ponto	Delírio Coletivo	Atacante, Suporte	1
+Explosões em Ponto	Dilema do Acaso	Atacante	11
+Explosões em Ponto	Erupção que Prende	Suporte	1
+Explosões em Ponto	Esfera de Relâmpagos	Atacante, Suporte	1
+Explosões em Ponto	Esporos Cinzentos	Suporte	3
+Explosões em Ponto	Estilhaços de Gelo	Atacante, Suporte	1
+Explosões em Ponto	Estouro Prismático	Atacante, Suporte	1
+Explosões em Ponto	Estrondo Trovejante	Atacante, Suporte	1
+Explosões em Ponto	Explosão Flamejante	Atacante, Suporte	1
+Explosões em Ponto	Explosão de Brasa Viva	Atacante	6
+Explosões em Ponto	Grande Estrondo	Atacante, Suporte	6
+Explosões em Ponto	Grande Explosão Flamejante	Atacante, Suporte	6
+Explosões em Ponto	Implosão do Vazio	Atacante, Suporte	1
+Explosões em Ponto	Mancha de Tinta	Atacante, Suporte	1
+Explosões em Ponto	Mãos das Sombras	Atacante, Suporte	1
+Explosões em Ponto	Necrose em Massa	Atacante, Suporte	6
+Explosões em Ponto	Nevasca	Atacante, Suporte	6
+Explosões em Ponto	Noite Repentina	Atacante, Suporte	6
+Explosões em Ponto	Nuvem Peçonhenta	Atacante, Suporte	1
+Explosões em Ponto	Sino da Ruína	Atacante, Suporte	1
+Explosões em Ponto	Tempestade de Relâmpagos	Atacante, Suporte	6
+Explosões em Ponto	Tromba d'Água	Atacante, Suporte	1
+Gritos e Rugidos	Grito Estilhaçante	Atacante	6
+Gritos e Rugidos	Lamento que Esvazia	Suporte	3
+Gritos e Rugidos	Murmúrio de Ninar	Suporte	6
+Gritos e Rugidos	Rugido Aterrador	Suporte, Defensor	1
+Impactos no Chão e Colunas	Irromper da Terra	Atacante	1
+Impactos no Chão e Colunas	Pisão Sísmico	Atacante, Defensor	1
+Impactos no Chão e Colunas	Supernova Cromática	Atacante	16
+Impactos no Chão e Colunas	Tempestade que Arremessa	Atacante, Defensor	11
+Invocação	Arma Espectral	Atacante, Suporte	3
+Invocação	Chamar Reforços	Suporte	3
+Invocação	Construtos de Campo	Suporte	6
+Invocação	Erguer os Caídos	Suporte	6
+Invocação	Guardião Vinculado	Defensor	11
+Invocação	Membro Desgarrado	Suporte	6
+Invocação	Sacrifício do Servo	Atacante, Suporte	3
+Jatos e Linhas	Descarga de Relâmpago	Atacante, Suporte	1
+Jatos e Linhas	Estrondo em Linha	Atacante, Suporte	1
+Jatos e Linhas	Feixe Prismático	Atacante, Suporte	1
+Jatos e Linhas	Feixe Sombrio	Atacante, Suporte	1
+Jatos e Linhas	Feixe de Luz	Atacante, Suporte	1
+Jatos e Linhas	Fenda do Vazio	Atacante, Suporte	1
+Jatos e Linhas	Fissura Rochosa	Atacante, Suporte	1
+Jatos e Linhas	Grande Descarga de Relâmpago	Atacante, Suporte	6
+Jatos e Linhas	Jato Peçonhento	Atacante, Suporte	1
+Jatos e Linhas	Jato de Fogo	Atacante, Suporte	1
+Jatos e Linhas	Jato Ácido	Atacante, Suporte	1
+Jatos e Linhas	Lança Solar	Atacante, Suporte	6
+Jatos e Linhas	Raio Congelante	Atacante, Suporte	1
+Jatos e Linhas	Rasgo do Vazio	Atacante, Suporte	6
+Jatos e Linhas	Rastro de Tinta	Atacante, Suporte	1
+Jatos e Linhas	Rio de Chamas	Atacante, Suporte	6
+Jatos e Linhas	Torrente em Linha	Atacante, Suporte	1
+Lentidão e Exaustão	Campo de Lentidão	Suporte	3
+Lentidão e Exaustão	Cerco do Bando	Defensor	1
+Lentidão e Exaustão	Golpe Entorpecente	Atacante, Suporte	1
+Lentidão e Exaustão	Torpor	Suporte	1
+Magias Multialvo e em Cadeia	Aperto Coletivo	Atacante, Defensor	3
+Magias Multialvo e em Cadeia	Rajada de Estilhaços Prismáticos	Atacante	3
+Magias Multialvo e em Cadeia	Salto Cromático	Atacante	6
+Magias Multialvo e em Cadeia	Varredura Arcana	Atacante	3
+Magias de Ataque	Disparo de Pigmento	Atacante, Suporte	1
+Magias de Ataque	Golpe de Dobra	Suporte, Defensor	1
+Magias de Ataque	Lança que Atordoa	Suporte, Atacante	3
+Magias de Ataque	Olhar de Fascínio ou Pavor	Suporte	3
+Magias de Ataque	Punho Telecinético	Suporte	1
+Magias de Ataque	Raio Esfarelante	Atacante	11
+Magias de Ataque	Raio Repulsor	Atacante, Defensor	1
+Magias de Ataque	Toque de Carga Residual	Defensor, Atacante	1
+Maldições e Marcas	Fardo Amaldiçoado	Suporte	1
+Maldições e Marcas	Fenda na Aura	Suporte	3
+Maldições e Marcas	Marca do Predador	Suporte, Atacante	1
+Maldições e Marcas	Selo de Supressão	Suporte	11
+Maldições e Marcas	Sentença Marcada	Suporte	3
+Maldições e Marcas	Sinal de Punição	Suporte	1
+Mente e Medo	Grito que Abala	Suporte	1
+Mente e Medo	Medo que Fere	Atacante	1
+Mente e Medo	Olhar Aterrador	Suporte	1
+Mente e Medo	Paralisia do Terror	Suporte	6
+Mente e Medo	Presença Terrível	Suporte, Defensor	1
+Mente e Medo	Sussurros Enlouquecedores	Suporte	3
+Modificadores de Ataque	Ataque Surpresa	Atacante	1
+Modificadores de Ataque	Fluxo de Golpes	Atacante	1
+Modificadores de Ataque	Golpe Furtivo	Atacante	1
+Modificadores de Ataque	Golpe Imbuído	Atacante	1
+Modificadores de Ataque	Golpe Oportunista	Atacante	1
+Modificadores de Ataque	Golpe Preparado	Atacante	1
+Modificadores de Ataque	Golpe Revigorante	Atacante, Defensor	1
+Modificadores de Ataque	Golpe Tenaz	Atacante	1
+Modificadores de Ataque	Golpe Transbordante	Atacante, Defensor	1
+Modificadores de Ataque	Golpes Conjugados	Atacante	3
+Modificadores de Ataque	Pigmento Mutável	Atacante, Suporte	1
+Modificadores de Ataque	Sequência de Golpes	Atacante	1
+Movimento	Alçar Voo	Atacante	1
+Movimento	Arrancada	Atacante	1
+Movimento	Bote	Atacante	1
+Movimento	Carregar a Presa	Atacante, Defensor	1
+Movimento	Corpo Amorfo	Defensor	1
+Movimento	Corpo Etéreo	Atacante, Suporte	6
+Movimento	Desvanecer	Suporte	1
+Movimento	Disparada Predatória	Atacante	1
+Movimento	Emergir sob a Presa	Atacante	3
+Movimento	Engolfar na Passagem	Atacante, Defensor	3
+Movimento	Esgueirar nas Sombras	Atacante	1
+Movimento	Estouro em Linha	Atacante	1
+Movimento	Golpe e Fuga	Atacante	1
+Movimento	Investida Derrubadora	Atacante	3
+Movimento	Mergulho Rasante	Atacante	1
+Movimento	Passagem Cortante	Atacante	3
+Movimento	Passo de Aurora	Atacante, Suporte	1
+Movimento	Permuta	Suporte, Defensor	1
+Movimento	Queda Esmagadora	Atacante, Defensor	1
+Movimento	Rasante Esquivo	Atacante	1
+Movimento	Rastro Ardente	Atacante	1
+Movimento	Recuo Ágil	Atacante	1
+Movimento	Ruptura de Saída	Atacante	3
+Movimento	Salto Poderoso	Atacante	1
+Movimento	Salto ao Abate	Atacante	1
+Movimento	Troca Forçada	Defensor	1
+Natureza da Criatura	Corpo Inerte	Defensor	1
+Natureza da Criatura	Enxame	Defensor	1
+Natureza da Criatura	Ferida Contagiosa	Suporte	3
+Natureza da Criatura	Massa Rarefeita	Atacante, Defensor	1
+Natureza da Criatura	Membros Destacáveis	Defensor	6
+Natureza da Criatura	Mente Vazia	Defensor	1
+Natureza da Criatura	Véu Sensorial	Suporte, Atacante	1
+Ondas ao Redor de Si	Clarão Radiante	Atacante, Defensor	1
+Ondas ao Redor de Si	Engolfar	Atacante, Defensor	3
+Ondas ao Redor de Si	Explosão de Pavor	Suporte, Defensor	3
+Ondas ao Redor de Si	Grito Psíquico	Atacante, Defensor	1
+Ondas ao Redor de Si	Onda Atordoante	Defensor, Suporte	6
+Ondas ao Redor de Si	Onda Repulsora	Defensor	1
+Ondas ao Redor de Si	Onda Trovejante	Atacante, Defensor	1
+Ondas ao Redor de Si	Onda da Ruína	Atacante, Defensor	1
+Ondas ao Redor de Si	Onda de Geada	Atacante, Defensor	1
+Ondas ao Redor de Si	Onda de Maré	Atacante, Defensor	1
+Ondas ao Redor de Si	Onda de Tinta	Atacante, Defensor	1
+Ondas ao Redor de Si	Pulso Elétrico	Atacante, Defensor	1
+Ondas ao Redor de Si	Pulso Flamejante	Atacante, Defensor	1
+Ondas ao Redor de Si	Pulso Sombrio	Atacante, Defensor	1
+Ondas ao Redor de Si	Pulso do Vazio	Atacante, Defensor	1
+Ondas ao Redor de Si	Rajada Circular	Atacante, Defensor	1
+Ondas ao Redor de Si	Respingo Corrosivo	Atacante, Defensor	1
+Ondas ao Redor de Si	Tremor Rochoso	Atacante, Defensor	1
+Passivas de Combate	Abater e Avançar	Atacante	1
+Passivas de Combate	Bote do Predador	Atacante	1
+Passivas de Combate	Devorar o Caído	Atacante	1
+Passivas de Combate	Dor que Alimenta	Atacante	3
+Passivas de Combate	Embalo	Atacante	1
+Passivas de Combate	Faro de Sangue	Atacante	1
+Passivas de Combate	Fúria Acorrentada	Atacante	2
+Passivas de Combate	Fúria do Ferido	Atacante	1
+Passivas de Combate	Golpe Penetrante	Atacante	1
+Passivas de Combate	Golpe nas Sombras	Atacante	1
+Passivas de Combate	Instinto Certeiro	Atacante	1
+Passivas de Combate	Olho de Sentinela	Defensor	1
+Passivas de Combate	Pisoteador	Atacante	1
+Passivas de Combate	Presa Firme	Atacante	1
+Passivas de Combate	Rasgar a Guarda	Atacante	1
+Passivas de Combate	Reserva de Essência	Atacante	6
+Passivas de Combate	Sangue por Poder	Atacante	3
+Passivas de Combate	Sempre Alerta	Defensor	1
+Petrificar e Transformar	Olhar Petrificante	Suporte	6
+Petrificar e Transformar	Transmutar Forma	Suporte	11
+Prioridade e Provocação	Desafio Provocador	Defensor	1
+Prioridade e Provocação	Golpe que Tira o Reflexo	Atacante	3
+Projéteis e Raios	Bala de Água	Atacante, Suporte	1
+Projéteis e Raios	Centelha Elétrica	Atacante, Suporte	1
+Projéteis e Raios	Cuspe Ácido	Atacante, Suporte	1
+Projéteis e Raios	Dardo de Geada	Atacante, Suporte	1
+Projéteis e Raios	Disparo Trovejante	Atacante, Suporte	1
+Projéteis e Raios	Espinho Peçonhento	Atacante, Suporte	1
+Projéteis e Raios	Estilhaço Prismático	Atacante, Suporte	1
+Projéteis e Raios	Faísca Incendiária	Atacante, Suporte	1
+Projéteis e Raios	Fio do Vazio	Atacante, Suporte	1
+Projéteis e Raios	Glóbulo de Tinta	Atacante, Suporte	1
+Projéteis e Raios	Lâmina de Vento	Atacante, Suporte	1
+Projéteis e Raios	Pontada Mental	Atacante, Suporte	1
+Projéteis e Raios	Projétil Pútrido	Atacante, Suporte	1
+Projéteis e Raios	Seta Sombria	Atacante, Suporte	1
+Projéteis e Raios	Seta de Luz	Atacante, Suporte	1
+Reações	Anular Conjuração	Suporte	6
+Reações	Aparar	Defensor	1
+Reações	Augúrio	Suporte	3
+Reações	Contra-Investida	Defensor, Atacante	1
+Reações	Contragolpe de Casco	Defensor	4
+Reações	Desvio Enganoso	Suporte	6
+Reações	Escudo Reativo	Defensor	1
+Reações	Escudo Vivo	Defensor, Suporte	3
+Reações	Espelho Arcano	Defensor, Suporte	6
+Reações	Explosão Reativa	Defensor	1
+Reações	Fúria pela Queda	Atacante, Defensor	3
+Reações	Guardião Interposto	Defensor	1
+Reações	Ira Contida	Atacante	4
+Reações	Nuvem de Fuga	Suporte	1
+Reações	Passo de Fuga	Suporte, Atacante	1
+Reações	Purgar pela Dor	Defensor, Atacante	1
+Reações	Revide Imediato	Defensor, Atacante	1
+Reações	Toque Punitivo	Defensor	1
+Reações	Transferir Aflição	Suporte	6
+Reações	Vigília Constante	Defensor	3
+Reações	Égide sobre o Aliado	Suporte	1
+Sentidos	Calar a Voz	Suporte, Defensor	1
+Sentidos	Estrondo Ensurdecedor	Suporte	1
+Sentidos	Jato Cegante	Suporte	1
+Sentidos	Nuvem Cegante	Suporte	1
+Sentidos	Zona de Silêncio Arcano	Suporte	6
+Sopros e Cones	Bafo Corrosivo	Atacante	1
+Sopros e Cones	Bafo Gélido	Atacante	1
+Sopros e Cones	Bafo Pestilento	Atacante	1
+Sopros e Cones	Bafo de Brasas	Atacante	1
+Sopros e Cones	Bafo de Sono Pesado	Suporte	3
+Sopros e Cones	Bafo de Tinta	Atacante	1
+Sopros e Cones	Brado Trovejante	Atacante, Suporte	1
+Sopros e Cones	Gás que Trava	Suporte	6
+Sopros e Cones	Jorro de Água	Atacante, Suporte	1
+Sopros e Cones	Lamento Psíquico	Atacante, Suporte	1
+Sopros e Cones	Olhar Caleidoscópico	Suporte	1
+Sopros e Cones	Olhar que Calcifica	Suporte	6
+Sopros e Cones	Rajada de Cascalho	Atacante, Suporte	1
+Sopros e Cones	Sopro Arrastado	Suporte	1
+Sopros e Cones	Sopro Devastador de Fogo	Atacante, Suporte	6
+Sopros e Cones	Sopro Devastador de Gelo	Atacante, Suporte	6
+Sopros e Cones	Sopro Devastador de Relâmpago	Atacante, Suporte	6
+Sopros e Cones	Sopro Devastador de Ruína	Atacante, Suporte	6
+Sopros e Cones	Sopro Devastador de Sombras	Atacante, Suporte	6
+Sopros e Cones	Sopro Devastador do Vazio	Atacante, Suporte	6
+Sopros e Cones	Sopro Paralisante	Suporte	6
+Sopros e Cones	Sopro Peçonhento	Atacante, Suporte	1
+Sopros e Cones	Sopro Peçonhento Devastador	Atacante, Suporte	6
+Sopros e Cones	Sopro Prismático	Atacante, Suporte	1
+Sopros e Cones	Sopro Prismático Devastador	Atacante, Suporte	6
+Sopros e Cones	Sopro Radiante	Atacante, Suporte	1
+Sopros e Cones	Sopro Radiante Devastador	Atacante, Suporte	6
+Sopros e Cones	Sopro de Fogo	Atacante, Suporte	1
+Sopros e Cones	Sopro de Gelo	Atacante, Suporte	1
+Sopros e Cones	Sopro de Relâmpago	Atacante, Suporte	1
+Sopros e Cones	Sopro de Resina	Suporte	1
+Sopros e Cones	Sopro de Ruína	Atacante, Suporte	1
+Sopros e Cones	Sopro de Sombras	Atacante, Suporte	1
+Sopros e Cones	Sopro de Tinta	Atacante, Suporte	1
+Sopros e Cones	Sopro de Vendaval	Atacante, Suporte	1
+Sopros e Cones	Sopro do Vazio	Atacante, Suporte	1
+Sopros e Cones	Sopro Ácido	Atacante, Suporte	1
+Sopros e Cones	Sopro Ácido Devastador	Atacante, Suporte	6
+Transformação e Engano	Crescer e Encolher	Atacante, Defensor	3
+Transformação e Engano	Formas Alternadas	Atacante, Defensor	3
+Transformação e Engano	Fúria Bestial	Atacante	1
+Transformação e Engano	Passo Entre Véus	Suporte	6
+Transformação e Engano	Posturas de Combate	Atacante, Defensor	3
+Transformação e Engano	Véu de Ausência	Suporte	1
+Utilidade	Golpe de Assinatura	Suporte	1
+Utilidade	Golpe e Feitiço	Atacante, Suporte	1
+Utilidade	Lacaio	Atacante	1
+Utilidade	Ler a Alma	Suporte	1
+Utilidade	Livrar-se	Suporte	1
+Utilidade	Língua Ladra	Suporte	1
+Utilidade	Marca de Rastro	Suporte	1
+Utilidade	Moldura de Ambiente	Suporte	1
+Utilidade	Montaria de Batalha	Defensor, Suporte	1
+Utilidade	Repertório Inato	Suporte, Atacante	3
+Áreas Persistentes	Breu Faminto	Suporte, Defensor	1
+Áreas Persistentes	Campo de Geada	Suporte, Defensor	1
+Áreas Persistentes	Campo em Brasas	Suporte, Defensor	1
+Áreas Persistentes	Chuva Corrosiva	Suporte, Defensor	1
+Áreas Persistentes	Chão de Espinhos de Pedra	Suporte, Defensor	1
+Áreas Persistentes	Círculo Abrasador	Suporte, Defensor	1
+Áreas Persistentes	Lamaçal Pegajoso	Suporte, Defensor	1
+Áreas Persistentes	Névoa Tóxica	Suporte, Defensor	1
+Áreas Persistentes	Tempestade Errante	Suporte, Defensor	1
+Áreas Persistentes	Terreno Pútrido	Suporte, Defensor	1
+Áreas Persistentes	Vórtice Faminto	Suporte, Defensor	1

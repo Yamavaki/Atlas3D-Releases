@@ -28,6 +28,8 @@ Uma tocha, um lampião ou uma magia de luz ilumina o mapa em volta de quem a lev
 
 `"flags": {"atlas3d": {"tamanho": 3}}` na ficha: os tokens novos dela ocupam 3 por 3 casas (de 1 a 20). Sem isso, vale o que o sistema diz.
 
+A imagem, a moldura e a altura do token, os efeitos das Ações e a arma que aparece no golpe estão em "ficha-completa".
+
 ## Modificações de um item
 
 Botões que a pessoa liga e desliga antes de usar o item ("Golpe pesado", "Bala de prata"):
