@@ -1,0 +1,116 @@
+# mapa
+O mapa inteiro de uma vez: relevo, clima, água, povoado, muralha e masmorra
+- relevo (Relevo): "montanhas", "cordilheira", "serra", "morros", "inselberg", "vulcao", "geleira", "planalto", "planicie", "depressao", "vale", "colinas", "cerrado", "sertao", "dunas", "pantano", "brejo", "turfeira", "pantano_macabro" (Pântano macabro), "lago", "penhascos", "escarpa", "canion", "chapada", "cuesta", "dolina", "cratera", "acidentado", "costa", "falesias", "peninsula", "cabo", "ilha", "arquipelago", "atol", "baia", "golfo", "enseada", "estuario", "delta", "restinga" (Restinga e laguna), "mangue", "icebergs", "mar_congelado" (Mar congelado), "fiorde", "plataforma" (Plataforma continental), "talude", "abissal" (Planície abissal), "dorsal" (Dorsal oceânica), "fossa" (Fossa oceânica). Forma do terreno
+- clima (Clima): "temperado", "outono", "alpino" (Montanha fria), "neve", "deserto", "arido" (Terras áridas), "selva", "tropical" (Praia tropical), "pantano", "brejo", "mangue", "turfeira", "pantano_macabro" (Pântano macabro), "gelo" (Gelo eterno), "cerrado", "sertao", "vulcanico", "encantado" (Floresta mágica), "sombrio" (Terras sombrias), "submerso" (Fundo do mar), "abissal" (Fundo escuro). Define solo, vegetação, água e tempo
+- geologia (Pedra): "granito", "calcario", "ardosia", "xisto", "musgosa" (Rocha com musgo), "liquen" (Rocha com líquen), "arenito" (Arenito vermelho), "arenito_dourado" (Arenito dourado), "barro", "basalto", "lava_fria" (Lava fria), "rachada" (Rocha rachada), "gelo" (Geleira). Rocha dos paredões
+- aguas (Água): "seco" (Sem água doce), "rio" (Rio com ponte), "corregos", "lago", "lagoas", "tudo" (Rio, córregos e lago). Rios, córregos e lagos
+- mistura (Misturar com): "montanhas", "cordilheira", "serra", "morros", "inselberg", "vulcao", "geleira", "planalto", "planicie", "depressao", "vale", "colinas", "cerrado", "sertao", "dunas", "pantano", "brejo", "turfeira", "pantano_macabro" (Pântano macabro), "lago", "penhascos", "escarpa", "canion", "chapada", "cuesta", "dolina", "cratera", "acidentado", "costa", "falesias", "peninsula", "cabo", "ilha", "arquipelago", "atol", "baia", "golfo", "enseada", "estuario", "delta", "restinga" (Restinga e laguna), "mangue", "icebergs", "mar_congelado" (Mar congelado), "fiorde", "plataforma" (Plataforma continental), "talude", "abissal" (Planície abissal), "dorsal" (Dorsal oceânica), "fossa" (Fossa oceânica). Combina uma segunda forma de terreno
+- altura_m (Altura): de 0 a 80 m. Diferença entre o ponto mais baixo e o mais alto
+- detalhe (Detalhe): de 0 a 1, normal 0.5. Irregularidade do solo
+- erosao (Erosão): de 0 a 1.5. Erosão das encostas
+- estratos (Camadas da rocha): de 0 a 2, normal 1. Paredões em camadas
+- direcao (Direção): de 0 a 355°. Direção da forma
+- rios (Rios): de 0 a 3. Quantidade de rios
+- corregos (Córregos): de 0 a 6. Riachos que alimentam rios e lagos
+- lagoas (Lagos): de 0 a 4. Lagos nas áreas baixas
+- alagado (Alagado): de 0 a 0.9. Área alagada em pântanos
+- largura_rio (Largura da água): de 0.5 a 3×, normal 1
+- pontes_velhas (Pontes velhas): de 0 a 1, normal 0.35. 0: novas · 1: muito danificadas, ainda transitáveis
+- gelo (Congelado): de 0 a 1. Parte da água congelada e transitável
+- nevoa (Névoa baixa): de 0 a 1. Neblina próxima ao solo
+- clareiras (Clareiras): de 0 a 6, normal 3. Áreas planas para combate e construções
+- marcos (Locais únicos): de 0 a 8. Locais únicos, como círculos de pedra e ossadas
+- plantas (Árvores): de 0 a 2×, normal 1
+- relva (Relva): de 0 a 2×, normal 1
+- pedras (Pedras): de 0 a 2×, normal 1
+- cogumelos (Cogumelos): de 0 a 2×, normal 1
+- cascalho (Cascalho): de 0 a 2×, normal 1. Na base dos paredões e nas encostas
+- terra (Solo exposto): de 0 a 2×, normal 1
+- manchas (Manchas): de 0 a 2×, normal 1. Variação da grama
+- umidade (Umidade): de 0 a 2×, normal 1. Musgo e lama próximos à água
+- neve (Neve nos picos): de 0 a 2×, normal 1
+- povoado (Tamanho): "nenhum", "sitio", "vila", "bairro" (Bairro de cidade). De um sítio a um bairro
+- tema (Povo e estilo): "campones", "vila" (Vila medieval), "nobre", "castelo", "sombrio", "enxaimel" (Enxaimel alemão), "gotico" (Gótico francês), "tudor" (Inglês Tudor), "alsaciano" (Alsaciano colorido), "normando", "cotswold" (Chalé inglês de pedra), "flamengo" (Flamengo de tijolo), "hanseatico" (Hanseático, gótico de tijolo), "alpino", "escoces" (Escocês, casa-torre), "saxao" (Saxão, casa comprida), "fronteira" (Fortim de troncos), "toscano" (Italiano, cidade de torres), "veneziano", "iberico", "romanico", "pescadores" (Vila de pescadores), "burgues" (Burguês rico), "brejo" (Vila de brejo, sobre barro), "elfico", "anao", "orc", "goblin", "halfling" (Pequenino), "gnomo", "drow", "infernal" (Tiefling e infernal), "draconato", "feerico" (Feérico e firbolg), "tritao" (Tritão e povo do mar), "celestial" (Aasimar e celestial), "golias" (Golias e gigantes), "gith" (Gith e astral), "reptiliano" (Povo lagarto e yuan-ti), "mortovivo" (Mortos-vivos e vampiros), "orc_torre" (Orc, torres de toras), "orc_couro" (Orc, tendas de couro), "orc_cidadela" (Orc, cidadela de rocha), "anao_montanha" (Anão, salão da montanha), "anao_ouro" (Anão, capital dourada), "anao_aldeia" (Anão, aldeia da encosta), "elfo_alto" (Alto elfo, cidade branca), "elfo_aguas" (Elfo das cascatas, cúpulas), "elfo_floresta" (Elfo da floresta), "elfo_ruina" (Elfo antigo, coberto de mato), "miconideo" (Povo cogumelo), "aarakocra" (Aarakocra, povo pássaro), "kobold", "minotauro", "gnoll", "tabaxi", "centauro", "forjado", "genasi", "duergar" (Duergar, anão cinzento), "tortle" (Tortle, povo tartaruga), "canais" (Cidade dos canais), "reino_branco" (Reino branco), "imperio_ferro" (Império de ferro), "porto_pirata" (Porto pirata), "gente_miuda" (Povo pequeno), "norte_gelado" (Norte gelado), "ilhas_nevoa" (Ilhas da névoa), "jardins_vento" (Jardins do vento), "montanha_estrelas" (Montanha das estrelas), "cid_gotica" (Cidade gótica), "cid_vampirica" (Cidade vampírica), "cid_progresso" (Cidade do progresso), "cid_baixo" (Cidade de baixo), "cid_deco" (Cidade art déco), "oriental", "nordico", "deserto", "japones", "chines", "arabe" (Árabe e mourisco), "egipcio", "indiano", "russo" (Russo e eslavo), "celta", "maia" (Maia e asteca), "romano", "grego", "mediterraneo", "espanhol" (Colonial espanhol), "bizantino", "vitoriano", "gelo" (Palácio de gelo), "cristal" (Palácio de cristal), "doces" (Casa de doces), "ossos" (Fortaleza de ossos), "astral" (Astral, fora do mundo), "queimado". Define casas, móveis e ruas
+- defesa (Defesa): "nenhuma" (Aberto), "palicada", "muralha", "fortaleza" (Muralha de fortaleza), "ruina" (Muralha em ruínas). Muralha ou cerca do povoado
+- cidade.riqueza (Economia): "Do local" (o normal), 0 (Pobre), 1 (Comum), 2 (Nobre), 3 (Real). Define construções, calçamento e interiores
+- capricho (Detalhe): 0 (Simples), "Normal" (o normal), 2 (Rico). Nível de ornamentação das construções
+- cidade.detalhes (Objetos soltos): de 0 a 1, normal 0.6. Pratos, livros, velas e outros itens sobre os móveis
+- cidade.variedade (Variação): de 0 a 1, normal 0.6. Diferenças entre móveis do mesmo tipo
+- cidade.bagunca (Bagunça): de 0 a 1, normal 0.2. De organizada a revirada
+- cidade.luz (Luzes acesas): de 0 a 2×, normal 1. Velas, lampiões e lareiras
+- cidade.estado (Estado): "Definido por casa" (o normal), 0 (Inteiras), 1 (Gastas), 2 (Em ruínas). Estado de conservação das casas
+- cidade.casas (Máximo de casas): de 0 a 40, normal 0. 0: sem limite
+- cidade.interiores (Nível de detalhe): "equilibrado" (Variado), "leve" (Poucas com interior), "fora" (Somente exterior), "vazia" (Todas sem móveis), "porcento" (Escolher a porcentagem), "casas" (Escolher quantas casas). Menos interiores melhoram o desempenho. Pode ser alterado em cada casa
+- cidade.traco (Traçado): "Do povo" (o normal), "rua" (Ao longo da estrada), "roda" (Ao redor da praça), "solta" (Espalhada entre as roças), "duas" (Na encruzilhada). Distribuição das casas
+- cidade.sitios (Construções): "Sem limite" (o normal), 3 (3 casas), 5 (5 casas), 8 (8 casas), 12 (12 casas). Máximo de casas da vila
+- cidade.porte (Tamanho do sítio): "Aleatório" (o normal), "quintal" (Casa com quintal), "sitio", "fazenda". Quantidade de construções e plantações
+- cidade.rocas (Roças): 1.6 (Muitas), "Normal" (o normal), 0.4 (Poucas), 0 (Nenhuma). Plantações típicas do povo
+- cidade.roca (Plantação): "Do povo" (o normal), "trigo" (Trigal), "cevada" (Cevada verde), "milho" (Milharal), "girassol" (Campo de girassóis), "videira" (Vinhedo), "repolho" (Roça de repolho), "abobora" (Roça de abóbora), "raizes" (Roça de cenoura e nabo), "lavanda" (Campo de lavanda), "ervas" (Campo de ervas), "feijao" (Feijoal na estaca), "arroz" (Arrozal), "algodao" (Algodoal), "agave" (Agaves em fila), "cogumelo" (Canteiros de cogumelos), "luminoso" (Cogumelos de luz), "flores" (Campo de flores), "papiro" (Papiros), "seca" (Roça morta), "alga" (Canteiros de algas), "cristal" (Canteiros de cristal). Cultivo dos campos
+- cidade.bichos (Bichos): 1.5 (Muitos), "Normal" (o normal), 0.5 (Poucos), 0 (Nenhum). Animais nos currais e soltos
+- cidade.cercado (Cercas): "Com cercas" (o normal), false (Sem cercas). Cercas entre os lotes
+- cidade.verde_vila (Vegetação): 1.7 (Muito verde), "Normal" (o normal), 0.3 (Limpo). Árvores, arbustos e vegetação rasteira
+- cidade.tracado (Traçado): "Do bairro" (o normal), "organico" (Seguindo o terreno), "reto" (Ruas retas, plano), "torto" (Ruas tortas, plano), "anel" (Em anel). Traçado das ruas
+- cidade.praca (Centro): "Do bairro" (o normal), "" (Sem praça), "praca" (Praça com fonte), "praca_jardim" (Praça ajardinada), "feira", "poco_coberto" (Poço coberto), "coreto", "campo_treino" (Campo de treino). Espaço central do bairro
+- cidade.desnivel (Desnível): de 0 a 4 m. Quanto uma rua fica acima da outra: muros de arrimo, rampas, escadarias e ladeiras
+- cidade.penhasco (Cidade alta): de 0 a 12 m. Um penhasco separa a cidade baixa da alta, com ladeira para as carroças e escadaria
+- cidade.canal (Canal): de 0 a 1. Um canal com cais e pontes no meio de uma das ruas
+- cidade.becos (Becos): de 0 a 2. Quantas vielas e escadarias cortam os quarteirões
+- cidade.ondas (Curvas): de 0 a 1.6. Ruas retas ou bem sinuosas
+- cidade.rua_m (Largura da rua): de 2.6 a 9 m. A rua principal; as outras acompanham
+- cidade.sobre_rua (Casas sobre a rua): de 0 a 4. Casas sobre arcos de pedra, com passagem por baixo
+- cidade.portal (Portal na entrada): de 0 a 1. Chance de portal em cada entrada do bairro
+- cidade.frente (Calçada): de 0.6 a 4 m. O passeio entre a rua e as casas
+- cidade.colado (Casas juntas): de 0 a 1. De casas soltas a paredes coladas
+- cidade.jardins (Jardins): de 0 a 1. Quantas casas têm murinho, portão e jardim na frente
+- cidade.verde (Verde): de 0 a 1. Árvores, hortas e quintais
+- cidade.movimento (Movimento): de 0 a 1. Carroças, bancas e cargas nas ruas
+- cidade.gasto_chao (Chão gasto): de 0 a 1. Terra, falhas e lama no calçamento
+- masmorra (Tamanho): "nenhuma", "curta", "media", "grande", "enorme", "caverna", "mista" (Masmorra e cavernas), "vila" (Vila subterrânea). Estrutura sob o mapa
+- tema_masmorra (Tema): "pedra" (Somente pedra), "congelada", "plantas" (Tomada pelas plantas), "lava", "infernal", "cristal", "estelar" (Entre mundos), "ossos" (Ossário), "fungos", "alagada", "deserto" (Enterrada na areia), "sagrada", "aranhas" (Ninho de aranhas), "ana" (Dos anões), "doce" (Casa de doces). Define materiais, luz e criaturas
+- chegada (Entrada): "escada" (Escadaria com portal), "caverna" (Boca de caverna), "casa" (Casa com porão), "ruina" (Templo, cripta ou torre). Acesso a partir da superfície
+- dungeon.conteudo (Conteúdo): "Automático pelo tamanho" (o normal), "masmorra" (Somente masmorra), "misto" (Masmorra e cavernas), "tudo" (Masmorra, cavernas e construções), "caverna" (Principalmente cavernas), "vila" (Vila subterrânea). Inclui cavernas na masmorra
+- dungeon.andares (Andares): "Gera" (o normal), 1 (Um), 2 (Dois), 3 (Três), 4 (Quatro). Andares sobrepostos, ligados por escadas e túneis
+- dungeon.quem (Ocupação): "Aleatório" (o normal), "vazia" (Ninguém (abandonada)), "criaturas" (Criaturas do escuro), "parte" (Um grupo em parte dela), "gente" (Humanoides (guardas, culto, bandidos)). Define as tochas acesas
+- dungeon.tema_caverna (Caverna): "Automático pelo tema" (o normal), "natural", "cogumelos", "cristais", "vulcanica", "gelo", "ana" (Anões), "aquatica", "aranhas", "covil", "raizes". Rocha, vegetação e luz das cavernas
+- dungeon.tracado (Traçado): "Aleatório" (o normal), "livre" (Orgânica), "classica", "blocos", "cripta", "labirinto", "templo" (Templo em anel). Organização de salas e corredores
+- dungeon.estilo (Estilo): "Aleatório" (o normal), "classica" (Pedra clara), "cripta", "catedral", "esgoto", "templo" (Templo do deserto), "fortaleza", "forja" (Forja de lava), "antiga" (Ruína alagada). Arcos, pilares, abóbadas e pedra
+- dungeon.cantos (Quinas): "Aleatório" (o normal), "reto" (Retos), "chanfro" (Cortados), "curva" (Curvos). Cantos dos corredores
+- dungeon.pilares (Pilares): "Aleatório" (o normal), "estilo" (Do estilo), "desenhado" (Desenhados (um para cada dungeon)). Do estilo ou personalizado
+- dungeon.passo_andar (Entre andares): 6 (Perto (6 m)), "Normal (7 m)" (o normal), 9 (Longe (9 m)). Distância vertical entre andares
+- dungeon.riqueza (Economia): 0 (Pobre), "Comum" (o normal), 2 (Nobre), 3 (Real). Define os móveis
+- dungeon.trancas (Sala do chefe): "Trancada, com chave" (o normal), false (Aberta). A chave fica em outra sala
+- dungeon.cheio (Quantidade de salas): de 0 a 1. Quantidade de salas por área
+- dungeon.tamanho_salas (Tamanho das salas): de 0 a 1. Tamanho médio das salas
+- dungeon.formas (Formas diferentes): de 0 a 1. Proporção de salas não retangulares
+- dungeon.organico (Formas tortas e curvas): de 0 a 1. Irregularidade das paredes
+- dungeon.giradas (Salas em ângulo): de 0 a 1. Proporção de salas rotacionadas
+- dungeon.cavernas (Quanto de caverna): de 0 a 1. Proporção de salas em caverna
+- dungeon.obras (Construções lá dentro): de 0 a 1. Templos, criptas e locais de ritual na rocha
+- dungeon.voltas (Caminhos alternativos): de 0 a 1. Rotas alternativas entre salas
+- dungeon.portas (Portas): de 0 a 1. Proporção de portas em relação a arcos
+- dungeon.segredos (Segredos): de 0 a 1. Portas e passagens secretas
+- dungeon.desniveis (Desníveis): de 0 a 1. Salas mais altas ou mais baixas, com degraus
+- dungeon.fossos (Fossos e poços): de 0 a 1. Fossos, poços e valas
+- dungeon.ruina (Ruína): de 0 a 1. Paredes e tetos desabados
+- dungeon.unicos (Detalhes únicos): de 0 a 1. Ponte sobre fosso, ilha, pirâmide, cúpula aberta...
+- dungeon.moveis (Mobília): de 0 a 1. Quantidade de móveis
+- dungeon.variedade (Variação dos móveis): de 0 a 1. Diferenças entre móveis do mesmo tipo
+- dungeon.armadilhas (Armadilhas): de 0 a 1. Armadilhas nos corredores e salas
+- dungeon.tecidos (Tapetes e bandeiras): de 0 a 1. Tapetes, toalhas e estandartes com brasão
+- dungeon.luz (Luz): de 0 a 1. Tochas e braseiros acesos
+- sem (Não gerar): "terreno" (Relevo), "agua", "plantas" (Plantas e pedras), "estradas", "povoado", "muralha", "masmorra". Partes que ficam de fora (uma lista)
+- semente (Semente): de 1 a 99999. Outro número, outro desenho com as mesmas escolhas; sem ela, é sorteada
+
+Vão em `opcoes`, no `gerar`. O valor entre aspas é o que se escreve; entre parênteses, o nome na tela. O que faltar é sorteado ou fica no normal.
+
+## Só com certas escolhas
+
+- com cidade.interiores = porcento: cidade.int_alto (Alto): de 0 a 100%, normal 0. Tudo: móveis, objetos soltos, quadros e tecidos
+- com cidade.interiores = porcento: cidade.int_medio (Médio): de 0 a 100%, normal 0. Maioria dos móveis, com menos decoração
+- com cidade.interiores = porcento: cidade.int_baixo (Baixo): de 0 a 100%, normal 0. Móveis essenciais e luzes
+- com cidade.interiores = porcento: cidade.int_vazia (Sem móveis): de 0 a 100%, normal 0. Paredes, portas e escadas, sem móveis nem luzes
+- com cidade.interiores = porcento, cidade.interiores = casas: cidade.int_resto (Demais casas): "Somente exterior" (o normal), "vazia" (Sem móveis), "baixo", "medio", "alto". Nível das demais casas
+- com cidade.interiores = casas: cidade.num_alto (Alto): de 0 a 40, normal 0. Tudo: móveis, objetos soltos, quadros e tecidos
+- com cidade.interiores = casas: cidade.num_medio (Médio): de 0 a 40, normal 0. Maioria dos móveis, com menos decoração
+- com cidade.interiores = casas: cidade.num_baixo (Baixo): de 0 a 40, normal 0. Móveis essenciais e luzes
+- com cidade.interiores = casas: cidade.num_vazia (Sem móveis): de 0 a 40, normal 0. Paredes, portas e escadas, sem móveis nem luzes
