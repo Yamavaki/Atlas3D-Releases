@@ -1,0 +1,4290 @@
+# ficha ou item, tipo, nome
+ficha	character	Akra
+ficha	character	Akra
+ficha	character	Akra
+ficha	character	Akra
+ficha	character	Akra (Dragonborn Cleric)
+ficha	character	Aoth
+ficha	character	Aoth
+ficha	character	Aoth
+ficha	character	Aoth
+ficha	character	Aoth (Human Druid)
+ficha	character	Beiro
+ficha	character	Beiro
+ficha	character	Beiro
+ficha	character	Beiro
+ficha	character	Beiro (Half-Elf Bard)
+ficha	character	Krusk
+ficha	character	Krusk
+ficha	character	Krusk
+ficha	character	Krusk
+ficha	character	Krusk (Half-Orc Paladin)
+ficha	character	Merric
+ficha	character	Merric
+ficha	character	Merric
+ficha	character	Merric
+ficha	character	Merric (Halfling Barbarian)
+ficha	character	Morthos
+ficha	character	Morthos
+ficha	character	Morthos
+ficha	character	Morthos
+ficha	character	Morthos (Tiefling Sorcerer)
+ficha	character	Perrin
+ficha	character	Perrin
+ficha	character	Perrin
+ficha	character	Perrin
+ficha	character	Perrin (Halfling Monk)
+ficha	character	Quillathe
+ficha	character	Quillathe
+ficha	character	Quillathe
+ficha	character	Quillathe
+ficha	character	Quillathe (Elf Ranger)
+ficha	character	Randal
+ficha	character	Randal
+ficha	character	Randal
+ficha	character	Randal
+ficha	character	Randal (Human Fighter)
+ficha	character	Riswynn
+ficha	character	Riswynn
+ficha	character	Riswynn
+ficha	character	Riswynn
+ficha	character	Riswynn (Dwarf Rogue)
+ficha	character	Sefris
+ficha	character	Sefris
+ficha	character	Sefris
+ficha	character	Sefris
+ficha	character	Sefris (Half-Elf Warlock)
+ficha	character	Zanna
+ficha	character	Zanna
+ficha	character	Zanna
+ficha	character	Zanna
+ficha	character	Zanna (Gnome Wizard)
+ficha	npc	Aboleth
+ficha	npc	Aboleth
+ficha	npc	Acolyte
+ficha	npc	Adult Black Dragon
+ficha	npc	Adult Black Dragon
+ficha	npc	Adult Blue Dragon
+ficha	npc	Adult Blue Dragon
+ficha	npc	Adult Brass Dragon
+ficha	npc	Adult Brass Dragon
+ficha	npc	Adult Bronze Dragon
+ficha	npc	Adult Bronze Dragon
+ficha	npc	Adult Copper Dragon
+ficha	npc	Adult Copper Dragon
+ficha	npc	Adult Gold Dragon
+ficha	npc	Adult Gold Dragon
+ficha	npc	Adult Green Dragon
+ficha	npc	Adult Green Dragon
+ficha	npc	Adult Red Dragon
+ficha	npc	Adult Red Dragon
+ficha	npc	Adult Silver Dragon
+ficha	npc	Adult Silver Dragon
+ficha	npc	Adult White Dragon
+ficha	npc	Adult White Dragon
+ficha	npc	Air Elemental
+ficha	npc	Air Elemental
+ficha	npc	Allosaurus
+ficha	npc	Ancient Black Dragon
+ficha	npc	Ancient Black Dragon
+ficha	npc	Ancient Blue Dragon
+ficha	npc	Ancient Blue Dragon
+ficha	npc	Ancient Brass Dragon
+ficha	npc	Ancient Brass Dragon
+ficha	npc	Ancient Bronze Dragon
+ficha	npc	Ancient Bronze Dragon
+ficha	npc	Ancient Copper Dragon
+ficha	npc	Ancient Copper Dragon
+ficha	npc	Ancient Gold Dragon
+ficha	npc	Ancient Gold Dragon
+ficha	npc	Ancient Green Dragon
+ficha	npc	Ancient Green Dragon
+ficha	npc	Ancient Red Dragon
+ficha	npc	Ancient Red Dragon
+ficha	npc	Ancient Silver Dragon
+ficha	npc	Ancient Silver Dragon
+ficha	npc	Ancient White Dragon
+ficha	npc	Ancient White Dragon
+ficha	npc	Androsphinx
+ficha	npc	Animated Armor
+ficha	npc	Animated Armor
+ficha	npc	Animated Flying Sword
+ficha	npc	Animated Rug of Smothering
+ficha	npc	Ankheg
+ficha	npc	Ankheg
+ficha	npc	Ankylosaurus
+ficha	npc	Ape
+ficha	npc	Ape
+ficha	npc	Arcane Eye
+ficha	npc	Arcane Eye
+ficha	npc	Arcane Hand
+ficha	npc	Arcane Hand
+ficha	npc	Arcane Sword
+ficha	npc	Arcane Sword
+ficha	npc	Archelon
+ficha	npc	Archmage
+ficha	npc	Archmage
+ficha	npc	Assassin
+ficha	npc	Assassin
+ficha	npc	Avatar of Death
+ficha	npc	Avatar of Death
+ficha	npc	Awakened Shrub
+ficha	npc	Awakened Shrub
+ficha	npc	Awakened Tree
+ficha	npc	Awakened Tree
+ficha	npc	Axe Beak
+ficha	npc	Axe Beak
+ficha	npc	Azer
+ficha	npc	Azer Sentinel
+ficha	npc	Baboon
+ficha	npc	Baboon
+ficha	npc	Badger
+ficha	npc	Badger
+ficha	npc	Balor
+ficha	npc	Balor
+ficha	npc	Bandit
+ficha	npc	Bandit
+ficha	npc	Bandit Captain
+ficha	npc	Bandit Captain
+ficha	npc	Barbed Devil
+ficha	npc	Barbed Devil
+ficha	npc	Basilisk
+ficha	npc	Basilisk
+ficha	npc	Bat
+ficha	npc	Bat
+ficha	npc	Bearded Devil
+ficha	npc	Bearded Devil
+ficha	npc	Behir
+ficha	npc	Behir
+ficha	npc	Berserker
+ficha	npc	Berserker
+ficha	npc	Black Bear
+ficha	npc	Black Bear
+ficha	npc	Black Dragon Wyrmling
+ficha	npc	Black Dragon Wyrmling
+ficha	npc	Black Pudding
+ficha	npc	Black Pudding
+ficha	npc	Blink Dog
+ficha	npc	Blink Dog
+ficha	npc	Blood Hawk
+ficha	npc	Blood Hawk
+ficha	npc	Blue Dragon Wyrmling
+ficha	npc	Blue Dragon Wyrmling
+ficha	npc	Boar
+ficha	npc	Boar
+ficha	npc	Bone Devil
+ficha	npc	Bone Devil
+ficha	npc	Brass Dragon Wyrmling
+ficha	npc	Brass Dragon Wyrmling
+ficha	npc	Bronze Dragon Wyrmling
+ficha	npc	Bronze Dragon Wyrmling
+ficha	npc	Brown Bear
+ficha	npc	Brown Bear
+ficha	npc	Bugbear
+ficha	npc	Bugbear Stalker
+ficha	npc	Bugbear Warrior
+ficha	npc	Bulette
+ficha	npc	Bulette
+ficha	npc	Camel
+ficha	npc	Camel
+ficha	npc	Carpet of Flying (3 by 5 ft.)
+ficha	npc	Carpet of Flying (4 by 6 ft.)
+ficha	npc	Carpet of Flying (5 by 7 ft.)
+ficha	npc	Carpet of Flying (6 by 9 ft.)
+ficha	npc	Cat
+ficha	npc	Cat
+ficha	npc	Celestial Steed
+ficha	npc	Centaur
+ficha	npc	Centaur Trooper
+ficha	npc	Chain Devil
+ficha	npc	Chain Devil
+ficha	npc	Chimera
+ficha	npc	Chimera
+ficha	npc	Chuul
+ficha	npc	Chuul
+ficha	npc	Clay Golem
+ficha	npc	Clay Golem
+ficha	npc	Cloaker
+ficha	npc	Cloaker
+ficha	npc	Cloud Giant
+ficha	npc	Cloud Giant
+ficha	npc	Cockatrice
+ficha	npc	Cockatrice
+ficha	npc	Commoner
+ficha	npc	Commoner
+ficha	npc	Conjured Air Elemental
+ficha	npc	Conjured Animals
+ficha	npc	Conjured Earth Elemental
+ficha	npc	Conjured Fey
+ficha	npc	Conjured Fire Elemental
+ficha	npc	Conjured Water Elemental
+ficha	npc	Constrictor Snake
+ficha	npc	Constrictor Snake
+ficha	npc	Copper Dragon Wyrmling
+ficha	npc	Copper Dragon Wyrmling
+ficha	npc	Couatl
+ficha	npc	Couatl
+ficha	npc	Crab
+ficha	npc	Crab
+ficha	npc	Crocodile
+ficha	npc	Crocodile
+ficha	npc	Cult Fanatic
+ficha	npc	Cultist
+ficha	npc	Cultist
+ficha	npc	Cultist Fanatic
+ficha	npc	Dancing Light (Medium)
+ficha	npc	Dancing Light (Tiny)
+ficha	npc	Dancing Lights (medium)
+ficha	npc	Dancing Lights (tiny)
+ficha	npc	Dancing Sword
+ficha	npc	Darkmantle
+ficha	npc	Darkmantle
+ficha	npc	Death Dog
+ficha	npc	Death Dog
+ficha	npc	Deep Gnome
+ficha	npc	Deer
+ficha	npc	Deer
+ficha	npc	Deva
+ficha	npc	Deva
+ficha	npc	Dire Wolf
+ficha	npc	Dire Wolf
+ficha	npc	Djinni
+ficha	npc	Djinni
+ficha	npc	Doppelganger
+ficha	npc	Doppelganger
+ficha	npc	Draconic Spirit
+ficha	npc	Draft Horse
+ficha	npc	Draft Horse
+ficha	npc	Dragon Turtle
+ficha	npc	Dragon Turtle
+ficha	npc	Dretch
+ficha	npc	Dretch
+ficha	npc	Drider
+ficha	npc	Drider
+ficha	npc	Drow
+ficha	npc	Druid
+ficha	npc	Druid
+ficha	npc	Dryad
+ficha	npc	Dryad
+ficha	npc	Duergar
+ficha	npc	Duplicate
+ficha	npc	Dust Mephit
+ficha	npc	Dust Mephit
+ficha	npc	Eagle
+ficha	npc	Eagle
+ficha	npc	Earth Elemental
+ficha	npc	Earth Elemental
+ficha	npc	Efreeti
+ficha	npc	Efreeti
+ficha	npc	Elephant
+ficha	npc	Elephant
+ficha	npc	Elk
+ficha	npc	Elk
+ficha	npc	Erinyes
+ficha	npc	Erinyes
+ficha	npc	Ettercap
+ficha	npc	Ettercap
+ficha	npc	Ettin
+ficha	npc	Ettin
+ficha	npc	Faithful Hound
+ficha	npc	Faithful Hound
+ficha	npc	Fey Steed
+ficha	npc	Fiend Steed
+ficha	npc	Fire Elemental
+ficha	npc	Fire Elemental
+ficha	npc	Fire Giant
+ficha	npc	Fire Giant
+ficha	npc	Flaming Sphere
+ficha	npc	Flaming Sphere
+ficha	npc	Flesh Golem
+ficha	npc	Flesh Golem
+ficha	npc	Floating Disk
+ficha	npc	Floating Whip
+ficha	npc	Flying Snake
+ficha	npc	Flying Snake
+ficha	npc	Flying Sword
+ficha	npc	Frog
+ficha	npc	Frog
+ficha	npc	Frost Giant
+ficha	npc	Frost Giant
+ficha	npc	Gargoyle
+ficha	npc	Gargoyle
+ficha	npc	Gelatinous Cube
+ficha	npc	Gelatinous Cube
+ficha	npc	Ghast
+ficha	npc	Ghast
+ficha	npc	Ghost
+ficha	npc	Ghost
+ficha	npc	Ghoul
+ficha	npc	Ghoul
+ficha	npc	Giant Ape
+ficha	npc	Giant Ape
+ficha	npc	Giant Badger
+ficha	npc	Giant Badger
+ficha	npc	Giant Bat
+ficha	npc	Giant Bat
+ficha	npc	Giant Boar
+ficha	npc	Giant Boar
+ficha	npc	Giant Centipede
+ficha	npc	Giant Centipede
+ficha	npc	Giant Centipede
+ficha	npc	Giant Constrictor Snake
+ficha	npc	Giant Constrictor Snake
+ficha	npc	Giant Crab
+ficha	npc	Giant Crab
+ficha	npc	Giant Crocodile
+ficha	npc	Giant Crocodile
+ficha	npc	Giant Eagle
+ficha	npc	Giant Eagle
+ficha	npc	Giant Elk
+ficha	npc	Giant Elk
+ficha	npc	Giant Fire Beetle
+ficha	npc	Giant Fire Beetle
+ficha	npc	Giant Fly
+ficha	npc	Giant Fly
+ficha	npc	Giant Frog
+ficha	npc	Giant Frog
+ficha	npc	Giant Goat
+ficha	npc	Giant Goat
+ficha	npc	Giant Hyena
+ficha	npc	Giant Hyena
+ficha	npc	Giant Insect
+ficha	npc	Giant Lizard
+ficha	npc	Giant Lizard
+ficha	npc	Giant Octopus
+ficha	npc	Giant Octopus
+ficha	npc	Giant Owl
+ficha	npc	Giant Owl
+ficha	npc	Giant Poisonous Snake
+ficha	npc	Giant Rat
+ficha	npc	Giant Rat
+ficha	npc	Giant Rat (Diseased)
+ficha	npc	Giant Scorpion
+ficha	npc	Giant Scorpion
+ficha	npc	Giant Sea Horse
+ficha	npc	Giant Seahorse
+ficha	npc	Giant Shark
+ficha	npc	Giant Shark
+ficha	npc	Giant Spider
+ficha	npc	Giant Spider
+ficha	npc	Giant Spider
+ficha	npc	Giant Toad
+ficha	npc	Giant Toad
+ficha	npc	Giant Venomous Snake
+ficha	npc	Giant Vulture
+ficha	npc	Giant Vulture
+ficha	npc	Giant Wasp
+ficha	npc	Giant Wasp
+ficha	npc	Giant Wasp
+ficha	npc	Giant Weasel
+ficha	npc	Giant Weasel
+ficha	npc	Giant Wolf Spider
+ficha	npc	Giant Wolf Spider
+ficha	npc	Gibbering Mouther
+ficha	npc	Gibbering Mouther
+ficha	npc	Glabrezu
+ficha	npc	Glabrezu
+ficha	npc	Gladiator
+ficha	npc	Gladiator
+ficha	npc	Gnoll
+ficha	npc	Gnoll Warrior
+ficha	npc	Goat
+ficha	npc	Goat
+ficha	npc	Goat of Traveling
+ficha	npc	Goblin
+ficha	npc	Goblin Boss
+ficha	npc	Goblin Minion
+ficha	npc	Goblin Warrior
+ficha	npc	Gold Dragon Wyrmling
+ficha	npc	Gold Dragon Wyrmling
+ficha	npc	Gorgon
+ficha	npc	Gorgon
+ficha	npc	Gray Ooze
+ficha	npc	Gray Ooze
+ficha	npc	Green Dragon Wyrmling
+ficha	npc	Green Dragon Wyrmling
+ficha	npc	Green Hag
+ficha	npc	Green Hag
+ficha	npc	Grick
+ficha	npc	Grick
+ficha	npc	Griffon
+ficha	npc	Griffon
+ficha	npc	Grimlock
+ficha	npc	Grimlock
+ficha	npc	Guard
+ficha	npc	Guard
+ficha	npc	Guard Captain
+ficha	npc	Guardian Naga
+ficha	npc	Guardian Naga
+ficha	npc	Guardian of Faith
+ficha	npc	Guardian of Faith
+ficha	npc	Gynosphinx
+ficha	npc	Half-Dragon
+ficha	npc	Half-Red Dragon Veteran
+ficha	npc	Harpy
+ficha	npc	Harpy
+ficha	npc	Hawk
+ficha	npc	Hawk
+ficha	npc	Hell Hound
+ficha	npc	Hell Hound
+ficha	npc	Hezrou
+ficha	npc	Hezrou
+ficha	npc	Hill Giant
+ficha	npc	Hill Giant
+ficha	npc	Hippogriff
+ficha	npc	Hippogriff
+ficha	npc	Hippopotamus
+ficha	npc	Hobgoblin
+ficha	npc	Hobgoblin Captain
+ficha	npc	Hobgoblin Warrior
+ficha	npc	Homunculus
+ficha	npc	Homunculus
+ficha	npc	Horned Devil
+ficha	npc	Horned Devil
+ficha	npc	Huge Animated Object
+ficha	npc	Huge Animated Object
+ficha	npc	Hunter Shark
+ficha	npc	Hunter Shark
+ficha	npc	Hydra
+ficha	npc	Hydra
+ficha	npc	Hyena
+ficha	npc	Hyena
+ficha	npc	Ice Devil
+ficha	npc	Ice Devil
+ficha	npc	Ice Mephit
+ficha	npc	Ice Mephit
+ficha	npc	Illusory Creature
+ficha	npc	Illusory Creature
+ficha	npc	Illusory Object
+ficha	npc	Illusory Phenomenon
+ficha	npc	Imp
+ficha	npc	Imp
+ficha	npc	Incubus
+ficha	npc	Invisible Sensor
+ficha	npc	Invisible Stalker
+ficha	npc	Invisible Stalker
+ficha	npc	Iron Golem
+ficha	npc	Iron Golem
+ficha	npc	Jackal
+ficha	npc	Jackal
+ficha	npc	Killer Whale
+ficha	npc	Killer Whale
+ficha	npc	Knight
+ficha	npc	Knight
+ficha	npc	Kobold
+ficha	npc	Kobold Warrior
+ficha	npc	Kraken
+ficha	npc	Kraken
+ficha	npc	Lamia
+ficha	npc	Lamia
+ficha	npc	Large Animated Object
+ficha	npc	Large Animated Object
+ficha	npc	Lemure
+ficha	npc	Lemure
+ficha	npc	Lich
+ficha	npc	Lich
+ficha	npc	Light
+ficha	npc	Lion
+ficha	npc	Lion
+ficha	npc	Lizard
+ficha	npc	Lizard
+ficha	npc	Lizardfolk
+ficha	npc	Mage
+ficha	npc	Mage
+ficha	npc	Mage Hand
+ficha	npc	Mage Hand
+ficha	npc	Magma Mephit
+ficha	npc	Magma Mephit
+ficha	npc	Magmin
+ficha	npc	Magmin
+ficha	npc	Mammoth
+ficha	npc	Mammoth
+ficha	npc	Manticore
+ficha	npc	Manticore
+ficha	npc	Marilith
+ficha	npc	Marilith
+ficha	npc	Mastiff
+ficha	npc	Mastiff
+ficha	npc	Medium Animated Object
+ficha	npc	Medium Animated Object
+ficha	npc	Medusa
+ficha	npc	Medusa
+ficha	npc	Merfolk
+ficha	npc	Merfolk Skirmisher
+ficha	npc	Merrow
+ficha	npc	Merrow
+ficha	npc	Mimic
+ficha	npc	Mimic
+ficha	npc	Minotaur
+ficha	npc	Minotaur Skeleton
+ficha	npc	Minotaur Skeleton
+ficha	npc	Minotaur of Baphomet
+ficha	npc	Mule
+ficha	npc	Mule
+ficha	npc	Mummy
+ficha	npc	Mummy
+ficha	npc	Mummy Lord
+ficha	npc	Mummy Lord
+ficha	npc	Nalfeshnee
+ficha	npc	Nalfeshnee
+ficha	npc	Night Hag
+ficha	npc	Night Hag
+ficha	npc	Nightmare
+ficha	npc	Nightmare
+ficha	npc	Noble
+ficha	npc	Noble
+ficha	npc	Ochre Jelly
+ficha	npc	Ochre Jelly
+ficha	npc	Octopus
+ficha	npc	Octopus
+ficha	npc	Ogre
+ficha	npc	Ogre
+ficha	npc	Ogre Zombie
+ficha	npc	Ogre Zombie
+ficha	npc	Oni
+ficha	npc	Oni
+ficha	npc	Orc
+ficha	npc	Otherworldly Steed
+ficha	npc	Otyugh
+ficha	npc	Otyugh
+ficha	npc	Owl
+ficha	npc	Owl
+ficha	npc	Owlbear
+ficha	npc	Owlbear
+ficha	npc	Panther
+ficha	npc	Panther
+ficha	npc	Pegasus
+ficha	npc	Pegasus
+ficha	npc	Phantom Steed
+ficha	npc	Phase Spider
+ficha	npc	Phase Spider
+ficha	npc	Piranha
+ficha	npc	Pirate
+ficha	npc	Pirate Captain
+ficha	npc	Pit Fiend
+ficha	npc	Pit Fiend
+ficha	npc	Planetar
+ficha	npc	Planetar
+ficha	npc	Plesiosaurus
+ficha	npc	Plesiosaurus
+ficha	npc	Poisonous Snake
+ficha	npc	Polar Bear
+ficha	npc	Polar Bear
+ficha	npc	Pony
+ficha	npc	Pony
+ficha	npc	Priest
+ficha	npc	Priest
+ficha	npc	Priest Acolyte
+ficha	npc	Pseudodragon
+ficha	npc	Pseudodragon
+ficha	npc	Pteranodon
+ficha	npc	Purple Worm
+ficha	npc	Purple Worm
+ficha	npc	Quasit
+ficha	npc	Quasit
+ficha	npc	Quipper
+ficha	npc	Rakshasa
+ficha	npc	Rakshasa
+ficha	npc	Rat
+ficha	npc	Rat
+ficha	npc	Raven
+ficha	npc	Raven
+ficha	npc	Red Dragon Wyrmling
+ficha	npc	Red Dragon Wyrmling
+ficha	npc	Reef Shark
+ficha	npc	Reef Shark
+ficha	npc	Remorhaz
+ficha	npc	Remorhaz
+ficha	npc	Rhinoceros
+ficha	npc	Rhinoceros
+ficha	npc	Riding Horse
+ficha	npc	Riding Horse
+ficha	npc	Roc
+ficha	npc	Roc
+ficha	npc	Roper
+ficha	npc	Roper
+ficha	npc	Rug of Smothering
+ficha	npc	Rust Monster
+ficha	npc	Rust Monster
+ficha	npc	Saber-Toothed Tiger
+ficha	npc	Saber-Toothed Tiger
+ficha	npc	Sahuagin
+ficha	npc	Sahuagin Warrior
+ficha	npc	Salamander
+ficha	npc	Salamander
+ficha	npc	Satyr
+ficha	npc	Satyr
+ficha	npc	Scorpion
+ficha	npc	Scorpion
+ficha	npc	Scout
+ficha	npc	Scout
+ficha	npc	Sea Hag
+ficha	npc	Sea Hag
+ficha	npc	Sea Horse
+ficha	npc	Seahorse
+ficha	npc	Secret Chest
+ficha	npc	Shadow
+ficha	npc	Shadow
+ficha	npc	Shambling Mound
+ficha	npc	Shambling Mound
+ficha	npc	Shield Guardian
+ficha	npc	Shield Guardian
+ficha	npc	Shrieker
+ficha	npc	Shrieker Fungus
+ficha	npc	Silver Dragon Wyrmling
+ficha	npc	Silver Dragon Wyrmling
+ficha	npc	Skeleton
+ficha	npc	Skeleton
+ficha	npc	Small Animated Object
+ficha	npc	Small Animated Object
+ficha	npc	Solar
+ficha	npc	Solar
+ficha	npc	Specter
+ficha	npc	Specter
+ficha	npc	Sphinx of Lore
+ficha	npc	Sphinx of Valor
+ficha	npc	Sphinx of Wonder
+ficha	npc	Spider
+ficha	npc	Spider
+ficha	npc	Spirit Naga
+ficha	npc	Spirit Naga
+ficha	npc	Spiritual Weapon
+ficha	npc	Spiritual Weapon
+ficha	npc	Sprite
+ficha	npc	Sprite
+ficha	npc	Spy
+ficha	npc	Spy
+ficha	npc	Steam Mephit
+ficha	npc	Steam Mephit
+ficha	npc	Stirge
+ficha	npc	Stirge
+ficha	npc	Stone Giant
+ficha	npc	Stone Giant
+ficha	npc	Stone Golem
+ficha	npc	Stone Golem
+ficha	npc	Storm Giant
+ficha	npc	Storm Giant
+ficha	npc	Succubus
+ficha	npc	Succubus/Incubus
+ficha	npc	Swarm of Bats
+ficha	npc	Swarm of Bats
+ficha	npc	Swarm of Beetles
+ficha	npc	Swarm of Centipedes
+ficha	npc	Swarm of Crawling Claws
+ficha	npc	Swarm of Insects
+ficha	npc	Swarm of Insects
+ficha	npc	Swarm of Piranhas
+ficha	npc	Swarm of Poisonous Snakes
+ficha	npc	Swarm of Quippers
+ficha	npc	Swarm of Rats
+ficha	npc	Swarm of Rats
+ficha	npc	Swarm of Ravens
+ficha	npc	Swarm of Ravens
+ficha	npc	Swarm of Spiders
+ficha	npc	Swarm of Venomous Snakes
+ficha	npc	Swarm of Wasps
+ficha	npc	Tarrasque
+ficha	npc	Tarrasque
+ficha	npc	Thug
+ficha	npc	Tiger
+ficha	npc	Tiger
+ficha	npc	Tiny Animated Object
+ficha	npc	Tiny Animated Object
+ficha	npc	Tough
+ficha	npc	Tough Boss
+ficha	npc	Treant
+ficha	npc	Treant
+ficha	npc	Tribal Warrior
+ficha	npc	Triceratops
+ficha	npc	Triceratops
+ficha	npc	Troll
+ficha	npc	Troll
+ficha	npc	Troll Limb
+ficha	npc	Tyrannosaurus Rex
+ficha	npc	Tyrannosaurus Rex
+ficha	npc	Unicorn
+ficha	npc	Unicorn
+ficha	npc	Unseen Servant
+ficha	npc	Unseen Servant
+ficha	npc	Vampire
+ficha	npc	Vampire
+ficha	npc	Vampire Familiar
+ficha	npc	Vampire Spawn
+ficha	npc	Vampire Spawn
+ficha	npc	Venomous Snake
+ficha	npc	Veteran
+ficha	npc	Violet Fungus
+ficha	npc	Violet Fungus
+ficha	npc	Vrock
+ficha	npc	Vrock
+ficha	npc	Vulture
+ficha	npc	Vulture
+ficha	npc	Warhorse
+ficha	npc	Warhorse
+ficha	npc	Warhorse Skeleton
+ficha	npc	Warhorse Skeleton
+ficha	npc	Warrior Infantry
+ficha	npc	Warrior Veteran
+ficha	npc	Water Elemental
+ficha	npc	Water Elemental
+ficha	npc	Weasel
+ficha	npc	Weasel
+ficha	npc	Werebear
+ficha	npc	Werebear
+ficha	npc	Wereboar
+ficha	npc	Wereboar
+ficha	npc	Wererat
+ficha	npc	Wererat
+ficha	npc	Weretiger
+ficha	npc	Weretiger
+ficha	npc	Werewolf
+ficha	npc	Werewolf
+ficha	npc	White Dragon Wyrmling
+ficha	npc	White Dragon Wyrmling
+ficha	npc	Wight
+ficha	npc	Wight
+ficha	npc	Will-o'-Wisp
+ficha	npc	Will-o'-Wisp
+ficha	npc	Winter Wolf
+ficha	npc	Winter Wolf
+ficha	npc	Wolf
+ficha	npc	Wolf
+ficha	npc	Worg
+ficha	npc	Worg
+ficha	npc	Wraith
+ficha	npc	Wraith
+ficha	npc	Wyvern
+ficha	npc	Wyvern
+ficha	npc	Xorn
+ficha	npc	Xorn
+ficha	npc	Young Black Dragon
+ficha	npc	Young Black Dragon
+ficha	npc	Young Blue Dragon
+ficha	npc	Young Blue Dragon
+ficha	npc	Young Brass Dragon
+ficha	npc	Young Brass Dragon
+ficha	npc	Young Bronze Dragon
+ficha	npc	Young Bronze Dragon
+ficha	npc	Young Copper Dragon
+ficha	npc	Young Copper Dragon
+ficha	npc	Young Gold Dragon
+ficha	npc	Young Gold Dragon
+ficha	npc	Young Green Dragon
+ficha	npc	Young Green Dragon
+ficha	npc	Young Red Dragon
+ficha	npc	Young Red Dragon
+ficha	npc	Young Silver Dragon
+ficha	npc	Young Silver Dragon
+ficha	npc	Young White Dragon
+ficha	npc	Young White Dragon
+ficha	npc	Zombie
+ficha	npc	Zombie
+ficha	vehicle	Airship
+ficha	vehicle	Apparatus of the Crab
+ficha	vehicle	Galley
+ficha	vehicle	Keelboat
+ficha	vehicle	Longship
+ficha	vehicle	Rowboat
+ficha	vehicle	Sailing Ship
+ficha	vehicle	Warship
+item	background	Acolyte
+item	background	Acolyte
+item	background	Criminal
+item	background	Sage
+item	background	Soldier
+item	class	Barbarian
+item	class	Barbarian
+item	class	Bard
+item	class	Bard
+item	class	Cleric
+item	class	Cleric
+item	class	Druid
+item	class	Druid
+item	class	Fighter
+item	class	Fighter
+item	class	Monk
+item	class	Monk
+item	class	Paladin
+item	class	Paladin
+item	class	Ranger
+item	class	Ranger
+item	class	Rogue
+item	class	Rogue
+item	class	Sorcerer
+item	class	Sorcerer
+item	class	Warlock
+item	class	Warlock
+item	class	Wizard
+item	class	Wizard
+item	consumable	Acid
+item	consumable	Acid (vial)
+item	consumable	Alchemist's Fire
+item	consumable	Alchemist's Fire
+item	consumable	Alchemy Jug
+item	consumable	Ammunition of Slaying
+item	consumable	Ammunition, +1, +2, or +3
+item	consumable	Antitoxin
+item	consumable	Antitoxin
+item	consumable	Apparatus of the Crab
+item	consumable	Arrow
+item	consumable	Arrow +1
+item	consumable	Arrow +2
+item	consumable	Arrow +3
+item	consumable	Arrow of Slaying
+item	consumable	Arrows
+item	consumable	Assassin's Blood
+item	consumable	Assassin's Blood
+item	consumable	Bag of Beans
+item	consumable	Bag of Tricks (Grey)
+item	consumable	Bag of Tricks (Rust)
+item	consumable	Bag of Tricks (Tan)
+item	consumable	Balance
+item	consumable	Ball Bearings
+item	consumable	Ball Bearings
+item	consumable	Ball Bearings
+item	consumable	Ball Bearings
+item	consumable	Basic Poison
+item	consumable	Bead of Force
+item	consumable	Bead of Force
+item	consumable	Bead of Nourishment
+item	consumable	Block and Tackle
+item	consumable	Blowgun Needle
+item	consumable	Bolt of Slaying
+item	consumable	Bolts
+item	consumable	Bowl of Commanding Water Elementals
+item	consumable	Brass Horn of Valhalla
+item	consumable	Brazier of Commanding Fire Elementals
+item	consumable	Bronze Horn of Valhalla
+item	consumable	Broom of Flying
+item	consumable	Bullets, Firearm
+item	consumable	Bullets, Sling
+item	consumable	Bullseye Lantern
+item	consumable	Bullseye Lantern
+item	consumable	Burnt Othur Fumes
+item	consumable	Burnt Othur Fumes
+item	consumable	Caltrops
+item	consumable	Caltrops
+item	consumable	Caltrops
+item	consumable	Candle
+item	consumable	Candle
+item	consumable	Candle
+item	consumable	Candle
+item	consumable	Candle
+item	consumable	Candle
+item	consumable	Candle of Invocation
+item	consumable	Candle of Invocation
+item	consumable	Carpet of Flying (3x5)
+item	consumable	Carpet of Flying (4x6)
+item	consumable	Carpet of Flying (5x7)
+item	consumable	Carpet of Flying (6x9)
+item	consumable	Censer of Controlling Air Elementals
+item	consumable	Chain
+item	consumable	Chain (10 feet)
+item	consumable	Chime of Opening
+item	consumable	Climber's Kit
+item	consumable	Comet
+item	consumable	Crawler Mucus
+item	consumable	Crawler Mucus
+item	consumable	Crossbow Bolt
+item	consumable	Crossbow Bolt +1
+item	consumable	Crossbow Bolt +2
+item	consumable	Crossbow Bolt +3
+item	consumable	Crystal Ball
+item	consumable	Crystal Ball of Mind Reading
+item	consumable	Crystal Ball of Telepathy
+item	consumable	Crystal Ball of True Seeing
+item	consumable	Cube of Force
+item	consumable	Cubic Gate
+item	consumable	Decanter of Endless Water
+item	consumable	Deck of Illusions
+item	consumable	Deck of Many Things
+item	consumable	Dimensional Shackles
+item	consumable	Donjon
+item	consumable	Drow Poison
+item	consumable	Dust of Disappearance
+item	consumable	Dust of Disappearance
+item	consumable	Dust of Dryness
+item	consumable	Dust of Dryness
+item	consumable	Dust of Sneezing and Choking
+item	consumable	Dust of Sneezing and Choking
+item	consumable	Efreeti Bottle
+item	consumable	Efreeti Bottle
+item	consumable	Elemental Gem
+item	consumable	Elemental Gem (Blue Sapphire)
+item	consumable	Elemental Gem (Emerald)
+item	consumable	Elemental Gem (Red Corundum)
+item	consumable	Elemental Gem (Yellow Diamond)
+item	consumable	Elemental Gem of Air
+item	consumable	Elemental Gem of Earth
+item	consumable	Elemental Gem of Fire
+item	consumable	Elemental Gem of Water
+item	consumable	Elixir of Health
+item	consumable	Essence of Ether
+item	consumable	Essence of Ether
+item	consumable	Euryale
+item	consumable	Eversmoking Bottle
+item	consumable	Fates
+item	consumable	Feather Token
+item	consumable	Feather Token (Anchor)
+item	consumable	Feather Token (Bird)
+item	consumable	Feather Token (Fan)
+item	consumable	Feather Token (Swan Boat)
+item	consumable	Feather Token (Tree)
+item	consumable	Feather Token (Whip)
+item	consumable	Feather Token Anchor
+item	consumable	Feather Token Bird
+item	consumable	Feather Token Fan
+item	consumable	Feather Token Swan Boat
+item	consumable	Feather Token Tree
+item	consumable	Feather Token Whip
+item	consumable	Feed
+item	consumable	Figurine of Wondrous Power (Bronze Griffon)
+item	consumable	Figurine of Wondrous Power (Ebony Fly)
+item	consumable	Figurine of Wondrous Power (Golden Lions)
+item	consumable	Figurine of Wondrous Power (Ivory Goat of Terror)
+item	consumable	Figurine of Wondrous Power (Ivory Goat of Travail)
+item	consumable	Figurine of Wondrous Power (Ivory Goat of Traveling)
+item	consumable	Figurine of Wondrous Power (Marble Elephant)
+item	consumable	Figurine of Wondrous Power (Obsidian Steed)
+item	consumable	Figurine of Wondrous Power (Onyx Dog)
+item	consumable	Figurine of Wondrous Power (Serpentine Owl)
+item	consumable	Figurine of Wondrous Power (Silver Raven)
+item	consumable	Flames
+item	consumable	Flask of Holy Water
+item	consumable	Folding Boat
+item	consumable	Fool
+item	consumable	Gem
+item	consumable	Gem of Brightness
+item	consumable	Gem of Seeing
+item	consumable	Healer's Kit
+item	consumable	Healer's Kit
+item	consumable	Hempen Rope (50 ft.)
+item	consumable	Hempen Rope (50 ft.)
+item	consumable	Hempen Rope (50 ft.)
+item	consumable	Hempen Rope (50 ft.)
+item	consumable	Holy Water
+item	consumable	Holy Water
+item	consumable	Hooded Lantern
+item	consumable	Hooded Lantern
+item	consumable	Hooded Lantern
+item	consumable	Horn of Blasting
+item	consumable	Horseshoes of Speed
+item	consumable	Horseshoes of a Zephyr
+item	consumable	Hunting Trap
+item	consumable	Hunting Trap
+item	consumable	Ink
+item	consumable	Ink
+item	consumable	Ink
+item	consumable	Instant Fortress
+item	consumable	Iron Bands of Binding
+item	consumable	Iron Flask
+item	consumable	Iron Horn of Valhalla
+item	consumable	Iron Spike
+item	consumable	Jester
+item	consumable	Key
+item	consumable	Knight
+item	consumable	Lamp
+item	consumable	Lamp
+item	consumable	Lantern of Revealing
+item	consumable	Lock
+item	consumable	Magical Berries
+item	consumable	Malice
+item	consumable	Malice
+item	consumable	Manacles
+item	consumable	Manacles
+item	consumable	Manual of Bodily Health
+item	consumable	Manual of Gainful Exercise
+item	consumable	Manual of Golems
+item	consumable	Manual of Quickness of Action
+item	consumable	Marvelous Pigments
+item	consumable	Midnight Tears
+item	consumable	Midnight Tears
+item	consumable	Mirror of Life Trapping
+item	consumable	Moon
+item	consumable	Necklace of Fireballs
+item	consumable	Needles
+item	consumable	Oil
+item	consumable	Oil
+item	consumable	Oil
+item	consumable	Oil
+item	consumable	Oil
+item	consumable	Oil
+item	consumable	Oil
+item	consumable	Oil Flask
+item	consumable	Oil Flask
+item	consumable	Oil Flask
+item	consumable	Oil of Etherealness
+item	consumable	Oil of Etherealness
+item	consumable	Oil of Sharpness
+item	consumable	Oil of Sharpness
+item	consumable	Oil of Slipperiness
+item	consumable	Oil of Slipperiness
+item	consumable	Oil of Taggit
+item	consumable	Oil of Taggit
+item	consumable	Pale Tincture
+item	consumable	Pale Tincture
+item	consumable	Pearl of Power
+item	consumable	Philter of Love
+item	consumable	Philter of Love
+item	consumable	Pipes of Haunting
+item	consumable	Pipes of the Sewers
+item	consumable	Piton
+item	consumable	Piton
+item	consumable	Piton
+item	consumable	Poison, Basic
+item	consumable	Portable Hole
+item	consumable	Portable Ram
+item	consumable	Potion of Acid Resistance
+item	consumable	Potion of Animal Friendship
+item	consumable	Potion of Animal Friendship
+item	consumable	Potion of Clairvoyance
+item	consumable	Potion of Clairvoyance
+item	consumable	Potion of Climbing
+item	consumable	Potion of Climbing
+item	consumable	Potion of Cloud Giant Strength
+item	consumable	Potion of Cold Resistance
+item	consumable	Potion of Diminution
+item	consumable	Potion of Diminution
+item	consumable	Potion of Fire Giant Strength
+item	consumable	Potion of Fire Resistance
+item	consumable	Potion of Flying
+item	consumable	Potion of Flying
+item	consumable	Potion of Force Resistance
+item	consumable	Potion of Frost Giant Strength
+item	consumable	Potion of Gaseous Form
+item	consumable	Potion of Gaseous Form
+item	consumable	Potion of Giant Strength
+item	consumable	Potion of Giant Strength (Cloud)
+item	consumable	Potion of Giant Strength (Fire)
+item	consumable	Potion of Giant Strength (Frost)
+item	consumable	Potion of Giant Strength (Hill)
+item	consumable	Potion of Giant Strength (Stone)
+item	consumable	Potion of Giant Strength (Storm)
+item	consumable	Potion of Greater Healing
+item	consumable	Potion of Growth
+item	consumable	Potion of Growth
+item	consumable	Potion of Healing
+item	consumable	Potion of Healing
+item	consumable	Potion of Healing
+item	consumable	Potion of Healing (Greater)
+item	consumable	Potion of Healing (Superior)
+item	consumable	Potion of Healing (Supreme)
+item	consumable	Potion of Heroism
+item	consumable	Potion of Heroism
+item	consumable	Potion of Hill Giant Strength
+item	consumable	Potion of Invisibility
+item	consumable	Potion of Invisibility
+item	consumable	Potion of Invulnerability
+item	consumable	Potion of Lightning Resistance
+item	consumable	Potion of Longevity
+item	consumable	Potion of Mind Reading
+item	consumable	Potion of Mind Reading
+item	consumable	Potion of Necrotic Resistance
+item	consumable	Potion of Poison
+item	consumable	Potion of Poison
+item	consumable	Potion of Poison Resistance
+item	consumable	Potion of Psychic Resistance
+item	consumable	Potion of Radiant Resistance
+item	consumable	Potion of Resistance
+item	consumable	Potion of Speed
+item	consumable	Potion of Speed
+item	consumable	Potion of Stone Giant Strength
+item	consumable	Potion of Storm Giant Strength
+item	consumable	Potion of Superior Healing
+item	consumable	Potion of Supreme Healing
+item	consumable	Potion of Thunder Resistance
+item	consumable	Potion of Vitality
+item	consumable	Potion of Water Breathing
+item	consumable	Potion of Water Breathing
+item	consumable	Purple Worm Poison
+item	consumable	Purple Worm Poison
+item	consumable	Puzzle
+item	consumable	Rations
+item	consumable	Rations
+item	consumable	Rations
+item	consumable	Rations
+item	consumable	Rations
+item	consumable	Rations
+item	consumable	Rations
+item	consumable	Rations
+item	consumable	Rations
+item	consumable	Rations
+item	consumable	Rations
+item	consumable	Rations
+item	consumable	Restorative Ointment
+item	consumable	Rogue
+item	consumable	Rope
+item	consumable	Rope
+item	consumable	Rope
+item	consumable	Rope
+item	consumable	Rope of Climbing
+item	consumable	Rope of Entanglement
+item	consumable	Ruin
+item	consumable	Sage
+item	consumable	Scarab of Protection
+item	consumable	Scroll
+item	consumable	Serpent Venom
+item	consumable	Serpent Venom
+item	consumable	Silk Rope (50 ft.)
+item	consumable	Silver Horn of Valhalla
+item	consumable	Skull
+item	consumable	Sling Bullet
+item	consumable	Sling Bullet +1
+item	consumable	Sling Bullet +2
+item	consumable	Sling Bullet +3
+item	consumable	Sling Bullet of Slaying
+item	consumable	Sovereign Glue
+item	consumable	Spell Scroll
+item	consumable	Spell Scroll 1st Level
+item	consumable	Spell Scroll 2nd Level
+item	consumable	Spell Scroll 3rd Level
+item	consumable	Spell Scroll 4th Level
+item	consumable	Spell Scroll 5th Level
+item	consumable	Spell Scroll 6th Level
+item	consumable	Spell Scroll 7th Level
+item	consumable	Spell Scroll 8th Level
+item	consumable	Spell Scroll 9th Level
+item	consumable	Spell Scroll Cantrip
+item	consumable	Spell Scroll, 1st Level
+item	consumable	Spell Scroll, 2nd Level
+item	consumable	Spell Scroll, 3rd Level
+item	consumable	Spell Scroll, 4th Level
+item	consumable	Spell Scroll, 5th Level
+item	consumable	Spell Scroll, 6th Level
+item	consumable	Spell Scroll, 7th Level
+item	consumable	Spell Scroll, 8th Level
+item	consumable	Spell Scroll, 9th Level
+item	consumable	Spell Scroll, Cantrip
+item	consumable	Spell Scroll, Cantrip
+item	consumable	Spell Scroll, Level 1
+item	consumable	Sphere of Annihilation
+item	consumable	Spider's Sting
+item	consumable	Star
+item	consumable	Stone of Controlling Earth Elementals
+item	consumable	Sun
+item	consumable	Talisman of Pure Good
+item	consumable	Talisman of Ultimate Evil
+item	consumable	Talons
+item	consumable	Throne
+item	consumable	Tome of Clear Thought
+item	consumable	Tome of Leadership and Influence
+item	consumable	Tome of Understanding
+item	consumable	Torch
+item	consumable	Torch
+item	consumable	Torch
+item	consumable	Torch
+item	consumable	Torch
+item	consumable	Torch
+item	consumable	Torpor
+item	consumable	Torpor
+item	consumable	Truth Serum
+item	consumable	Truth Serum
+item	consumable	Universal Solvent
+item	consumable	Void
+item	consumable	Water (Pint)
+item	consumable	Water (Pint)
+item	consumable	Water (Pint)
+item	consumable	Water (Pint)
+item	consumable	Water (Pint)
+item	consumable	Water (Pint)
+item	consumable	Water, fresh (Pint)
+item	consumable	Water, salt (Pint)
+item	consumable	Waterskin
+item	consumable	Waterskin
+item	consumable	Waterskin
+item	consumable	Waterskin
+item	consumable	Waterskin
+item	consumable	Waterskin
+item	consumable	Well of Many Worlds
+item	consumable	Wind Fan
+item	consumable	Wyvern Poison
+item	consumable	Wyvern Poison
+item	container	Alms Box
+item	container	Alms Box
+item	container	Backpack
+item	container	Backpack
+item	container	Bag of Devouring
+item	container	Bag of Devouring
+item	container	Bag of Holding
+item	container	Bag of Holding
+item	container	Barrel
+item	container	Barrel
+item	container	Basket
+item	container	Basket
+item	container	Bottle, Glass
+item	container	Bucket
+item	container	Bucket
+item	container	Burglar's Pack
+item	container	Burglar's Pack
+item	container	Case, Crossbow Bolt
+item	container	Case, Map or Scroll
+item	container	Central Pouch
+item	container	Chest
+item	container	Chest
+item	container	Coin Pouch
+item	container	Component Pouch
+item	container	Component Pouch
+item	container	Crossbow Bolt Case
+item	container	Diplomat's Pack
+item	container	Diplomat's Pack
+item	container	Dungeoneer's Pack
+item	container	Dungeoneer's Pack
+item	container	Efficient Quiver
+item	container	Efficient Quiver
+item	container	Entertainer's Pack
+item	container	Entertainer's Pack
+item	container	Explorer's Pack
+item	container	Explorer's Pack
+item	container	Flask
+item	container	Flask
+item	container	Folding Boat
+item	container	Glass Bottle
+item	container	Handy Haversack
+item	container	Handy Haversack
+item	container	Iron Pot
+item	container	Jug
+item	container	Jug
+item	container	Left Pouch
+item	container	Long Compartment
+item	container	Map Case
+item	container	Map or Scroll Case
+item	container	Map or Scroll Case
+item	container	Midsize Compartment
+item	container	Pitcher
+item	container	Pot, Iron
+item	container	Pouch
+item	container	Pouch
+item	container	Priest's Pack
+item	container	Priest's Pack
+item	container	Quiver
+item	container	Quiver
+item	container	Right Pouch
+item	container	Sack
+item	container	Sack
+item	container	Saddlebags
+item	container	Scholar's Pack
+item	container	Scholar's Pack
+item	container	Scroll Case
+item	container	Short Compartment
+item	container	Tankard
+item	container	Vial
+item	container	Vial
+item	container	Waterskin
+item	container	Waterskin
+item	container	Waterskin
+item	container	Waterskin
+item	container	Waterskin
+item	equipment	Activate Folding Boat
+item	equipment	Adamantine Armor
+item	equipment	Adamantine Breastplate
+item	equipment	Adamantine Chain Mail
+item	equipment	Adamantine Chain Shirt
+item	equipment	Adamantine Half Plate Armor
+item	equipment	Adamantine Plate Armor
+item	equipment	Adamantine Ring Mail
+item	equipment	Adamantine Scale Mail
+item	equipment	Adamantine Splint Armor
+item	equipment	Air Ring of Elemental Command
+item	equipment	Amulet
+item	equipment	Amulet
+item	equipment	Amulet of Health
+item	equipment	Amulet of Health
+item	equipment	Amulet of Proof against Detection and Location
+item	equipment	Amulet of Proof against Detection and Location
+item	equipment	Amulet of the Planes
+item	equipment	Amulet of the Planes
+item	equipment	Animated Shield
+item	equipment	Animated Shield
+item	equipment	Apparatus of the Crab
+item	equipment	Armor of Invulnerability
+item	equipment	Armor of Invulnerability
+item	equipment	Armor of Resistance
+item	equipment	Armor of Vulnerability
+item	equipment	Armor of Vulnerability
+item	equipment	Armor, +1, +2, or +3
+item	equipment	Arrow-Catching Shield
+item	equipment	Arrow-Catching Shield
+item	equipment	Bag of Beans
+item	equipment	Bell
+item	equipment	Bell
+item	equipment	Bell
+item	equipment	Belt of Cloud Giant Strength
+item	equipment	Belt of Dwarvenkind
+item	equipment	Belt of Dwarvenkind
+item	equipment	Belt of Fire Giant Strength
+item	equipment	Belt of Frost Giant Strength
+item	equipment	Belt of Giant Strength
+item	equipment	Belt of Giant Strength (cloud)
+item	equipment	Belt of Giant Strength (fire)
+item	equipment	Belt of Giant Strength (frost)
+item	equipment	Belt of Giant Strength (hill)
+item	equipment	Belt of Giant Strength (stone)
+item	equipment	Belt of Giant Strength (storm)
+item	equipment	Belt of Hill Giant Strength
+item	equipment	Belt of Stone Giant Strength
+item	equipment	Belt of Storm Giant Strength
+item	equipment	Bit and Bridle
+item	equipment	Boots of Elvenkind
+item	equipment	Boots of Elvenkind
+item	equipment	Boots of Levitation
+item	equipment	Boots of Levitation
+item	equipment	Boots of Speed
+item	equipment	Boots of Speed
+item	equipment	Boots of Striding and Springing
+item	equipment	Boots of Striding and Springing
+item	equipment	Boots of the Winterlands
+item	equipment	Boots of the Winterlands
+item	equipment	Bowl of Commanding Water Elementals
+item	equipment	Bracers of Archery
+item	equipment	Bracers of Archery
+item	equipment	Bracers of Defense
+item	equipment	Bracers of Defense
+item	equipment	Brass Horn of Valhalla
+item	equipment	Brazier of Commanding Fire Elementals
+item	equipment	Breastplate
+item	equipment	Breastplate
+item	equipment	Breastplate +1
+item	equipment	Breastplate +2
+item	equipment	Breastplate +3
+item	equipment	Breastplate Armor of Resistance
+item	equipment	Bronze Griffon
+item	equipment	Bronze Horn of Valhalla
+item	equipment	Brooch of Shielding
+item	equipment	Brooch of Shielding
+item	equipment	Broom of Flying
+item	equipment	Cape of the Mountebank
+item	equipment	Cape of the Mountebank
+item	equipment	Carpet of Flying
+item	equipment	Censer of Controlling Air Elementals
+item	equipment	Chain Mail
+item	equipment	Chain Mail
+item	equipment	Chain Mail +1
+item	equipment	Chain Mail +2
+item	equipment	Chain Mail +3
+item	equipment	Chain Mail Armor of Resistance
+item	equipment	Chain Shirt
+item	equipment	Chain Shirt
+item	equipment	Chain Shirt +1
+item	equipment	Chain Shirt +2
+item	equipment	Chain Shirt +3
+item	equipment	Chain Shirt Armor of Resistance
+item	equipment	Chime of Opening
+item	equipment	Circlet of Blasting
+item	equipment	Circlet of Blasting
+item	equipment	Climber's Kit
+item	equipment	Cloak of Arachnida
+item	equipment	Cloak of Arachnida
+item	equipment	Cloak of Displacement
+item	equipment	Cloak of Displacement
+item	equipment	Cloak of Elvenkind
+item	equipment	Cloak of Elvenkind
+item	equipment	Cloak of Invisibility
+item	equipment	Cloak of Protection
+item	equipment	Cloak of Protection
+item	equipment	Cloak of the Bat
+item	equipment	Cloak of the Bat
+item	equipment	Cloak of the Manta Ray
+item	equipment	Cloak of the Manta Ray
+item	equipment	Clothes, Fine
+item	equipment	Clothes, Traveler's
+item	equipment	Collapsing Roof
+item	equipment	Common Clothes
+item	equipment	Costume
+item	equipment	Costume
+item	equipment	Costume Clothes
+item	equipment	Costume Clothes
+item	equipment	Crystal
+item	equipment	Crystal
+item	equipment	Crystal Ball
+item	equipment	Crystal Ball of Mind Reading
+item	equipment	Crystal Ball of Telepathy
+item	equipment	Crystal Ball of True Seeing
+item	equipment	Cube of Force
+item	equipment	Cubic Gate
+item	equipment	Decanter of Endless Water
+item	equipment	Deck of Illusions
+item	equipment	Demon Armor
+item	equipment	Demon Armor
+item	equipment	Dimensional Shackles
+item	equipment	Dragon Orb
+item	equipment	Dragon Scale Mail
+item	equipment	Dragon Scale Mail
+item	equipment	Dwarven Plate
+item	equipment	Dwarven Plate
+item	equipment	Earth Ring of Elemental Command
+item	equipment	Ebony Fly
+item	equipment	Elven Chain
+item	equipment	Elven Chain
+item	equipment	Emblem
+item	equipment	Emblem
+item	equipment	Eversmoking Bottle
+item	equipment	Exotic Saddle
+item	equipment	Eyes of Charming
+item	equipment	Eyes of Charming
+item	equipment	Eyes of Minute Seeing
+item	equipment	Eyes of Minute Seeing
+item	equipment	Eyes of the Eagle
+item	equipment	Eyes of the Eagle
+item	equipment	Falling Net
+item	equipment	Figurine of Wondrous Power
+item	equipment	Fine Clothes
+item	equipment	Fine Clothes
+item	equipment	Fine Clothes
+item	equipment	Fire Ring of Elemental Command
+item	equipment	Fire-Casting Statue
+item	equipment	Gauntlets of Ogre Power
+item	equipment	Gauntlets of Ogre Power
+item	equipment	Gem of Brightness
+item	equipment	Gem of Seeing
+item	equipment	Glamoured Studded Leather
+item	equipment	Glamoured Studded Leather
+item	equipment	Gloves of Missile Snaring
+item	equipment	Gloves of Missile Snaring
+item	equipment	Gloves of Swimming and Climbing
+item	equipment	Gloves of Swimming and Climbing
+item	equipment	Gloves of Thievery
+item	equipment	Goggles of Night
+item	equipment	Goggles of Night
+item	equipment	Golden Lions
+item	equipment	Grappling Hook
+item	equipment	Gray Bag of Tricks
+item	equipment	Half Plate Armor
+item	equipment	Half Plate Armor
+item	equipment	Half Plate Armor +1
+item	equipment	Half Plate Armor +2
+item	equipment	Half Plate Armor +3
+item	equipment	Half Plate Armor of Resistance
+item	equipment	Hat of Disguise
+item	equipment	Hat of Disguise
+item	equipment	Hat of Many Spells
+item	equipment	Headband of Intellect
+item	equipment	Headband of Intellect
+item	equipment	Helm of Brilliance
+item	equipment	Helm of Brilliance
+item	equipment	Helm of Comprehending Languages
+item	equipment	Helm of Comprehending Languages
+item	equipment	Helm of Telepathy
+item	equipment	Helm of Telepathy
+item	equipment	Helm of Teleportation
+item	equipment	Helm of Teleportation
+item	equipment	Hidden Pit
+item	equipment	Hide Armor
+item	equipment	Hide Armor
+item	equipment	Hide Armor +1
+item	equipment	Hide Armor +2
+item	equipment	Hide Armor +3
+item	equipment	Hide Armor of Resistance
+item	equipment	Horn of Blasting
+item	equipment	Horn of Valhalla
+item	equipment	Horseshoes of Speed
+item	equipment	Horseshoes of a Zephyr
+item	equipment	Immovable Rod
+item	equipment	Immovable Rod
+item	equipment	Ink Pen
+item	equipment	Ink Pen
+item	equipment	Ink Pen
+item	equipment	Instant Fortress
+item	equipment	Ioun Stone
+item	equipment	Ioun Stone of Absorption
+item	equipment	Ioun Stone of Absorption
+item	equipment	Ioun Stone of Agility
+item	equipment	Ioun Stone of Agility
+item	equipment	Ioun Stone of Awareness
+item	equipment	Ioun Stone of Awareness
+item	equipment	Ioun Stone of Fortitude
+item	equipment	Ioun Stone of Fortitude
+item	equipment	Ioun Stone of Greater Absorption
+item	equipment	Ioun Stone of Greater Absorption
+item	equipment	Ioun Stone of Insight
+item	equipment	Ioun Stone of Insight
+item	equipment	Ioun Stone of Intellect
+item	equipment	Ioun Stone of Intellect
+item	equipment	Ioun Stone of Leadership
+item	equipment	Ioun Stone of Leadership
+item	equipment	Ioun Stone of Mastery
+item	equipment	Ioun Stone of Mastery
+item	equipment	Ioun Stone of Protection
+item	equipment	Ioun Stone of Protection
+item	equipment	Ioun Stone of Regeneration
+item	equipment	Ioun Stone of Regeneration
+item	equipment	Ioun Stone of Reserve
+item	equipment	Ioun Stone of Reserve
+item	equipment	Ioun Stone of Strength
+item	equipment	Ioun Stone of Strength
+item	equipment	Ioun Stone of Sustenance
+item	equipment	Ioun Stone of Sustenance
+item	equipment	Iron Bands
+item	equipment	Iron Flask
+item	equipment	Iron Horn of Valhalla
+item	equipment	Ivory Goats
+item	equipment	Lamp
+item	equipment	Lamp
+item	equipment	Lamp
+item	equipment	Lamp
+item	equipment	Lantern of Revealing
+item	equipment	Lantern, Bullseye
+item	equipment	Lantern, Hooded
+item	equipment	Leather Armor
+item	equipment	Leather Armor
+item	equipment	Leather Armor +1
+item	equipment	Leather Armor +2
+item	equipment	Leather Armor +3
+item	equipment	Leather Armor of Resistance
+item	equipment	Mantle of Spell Resistance
+item	equipment	Mantle of Spell Resistance
+item	equipment	Manual of Bodily Health
+item	equipment	Manual of Gainful Exercise
+item	equipment	Manual of Golems
+item	equipment	Manual of Quickness of Action
+item	equipment	Marble Elephant
+item	equipment	Marvelous Pigments
+item	equipment	Medallion of Thoughts
+item	equipment	Medallion of Thoughts
+item	equipment	Military Saddle
+item	equipment	Mirror of Life Trapping
+item	equipment	Mithral Armor
+item	equipment	Mithral Breastplate
+item	equipment	Mithral Chain Mail
+item	equipment	Mithral Chain Shirt
+item	equipment	Mithral Half Plate Armor
+item	equipment	Mithral Plate Armor
+item	equipment	Mithral Ring Mail
+item	equipment	Mithral Scale Mail
+item	equipment	Mithral Splint Armor
+item	equipment	Mysterious Deck
+item	equipment	Necklace of Adaptation
+item	equipment	Necklace of Adaptation
+item	equipment	Necklace of Fireballs
+item	equipment	Necklace of Prayer Beads
+item	equipment	Necklace of Prayer Beads
+item	equipment	Net
+item	equipment	Obsidian Steed
+item	equipment	Onyx Dog
+item	equipment	Orb
+item	equipment	Orb
+item	equipment	Orb of Dragonkind
+item	equipment	Pack Saddle
+item	equipment	Padded Armor
+item	equipment	Padded Armor
+item	equipment	Padded Armor +1
+item	equipment	Padded Armor +2
+item	equipment	Padded Armor +3
+item	equipment	Padded Armor of Resistance
+item	equipment	Pearl of Power
+item	equipment	Periapt of Health
+item	equipment	Periapt of Health
+item	equipment	Periapt of Proof against Poison
+item	equipment	Periapt of Proof against Poison
+item	equipment	Periapt of Wound Closure
+item	equipment	Periapt of Wound Closure
+item	equipment	Pipes of Haunting
+item	equipment	Pipes of the Sewers
+item	equipment	Plate Armor
+item	equipment	Plate Armor
+item	equipment	Plate Armor +1
+item	equipment	Plate Armor +2
+item	equipment	Plate Armor +3
+item	equipment	Plate Armor of Etherealness
+item	equipment	Plate Armor of Etherealness
+item	equipment	Plate Armor of Resistance
+item	equipment	Poisoned Darts
+item	equipment	Poisoned Needle
+item	equipment	Portable Hole
+item	equipment	Reliquary
+item	equipment	Reliquary
+item	equipment	Riding Saddle
+item	equipment	Ring
+item	equipment	Ring Mail
+item	equipment	Ring Mail
+item	equipment	Ring Mail +1
+item	equipment	Ring Mail +2
+item	equipment	Ring Mail +3
+item	equipment	Ring Mail Armor of Resistance
+item	equipment	Ring of Acid Resistance
+item	equipment	Ring of Air Elemental Command
+item	equipment	Ring of Animal Influence
+item	equipment	Ring of Animal Influence
+item	equipment	Ring of Cold Resistance
+item	equipment	Ring of Djinni Summoning
+item	equipment	Ring of Djinni Summoning
+item	equipment	Ring of Earth Elemental Command
+item	equipment	Ring of Elemental Command
+item	equipment	Ring of Evasion
+item	equipment	Ring of Evasion
+item	equipment	Ring of Feather Falling
+item	equipment	Ring of Feather Falling
+item	equipment	Ring of Fire Elemental Command
+item	equipment	Ring of Fire Resistance
+item	equipment	Ring of Force Resistance
+item	equipment	Ring of Free Action
+item	equipment	Ring of Free Action
+item	equipment	Ring of Invisibility
+item	equipment	Ring of Invisibility
+item	equipment	Ring of Jumping
+item	equipment	Ring of Jumping
+item	equipment	Ring of Lightning Resistance
+item	equipment	Ring of Mind Shielding
+item	equipment	Ring of Mind Shielding
+item	equipment	Ring of Necrotic Resistance
+item	equipment	Ring of Poison Resistance
+item	equipment	Ring of Protection
+item	equipment	Ring of Protection
+item	equipment	Ring of Psychic Resistance
+item	equipment	Ring of Radiant Resistance
+item	equipment	Ring of Regeneration
+item	equipment	Ring of Regeneration
+item	equipment	Ring of Resistance
+item	equipment	Ring of Shooting Stars
+item	equipment	Ring of Shooting Stars
+item	equipment	Ring of Spell Storing
+item	equipment	Ring of Spell Storing
+item	equipment	Ring of Spell Turning
+item	equipment	Ring of Spell Turning
+item	equipment	Ring of Swimming
+item	equipment	Ring of Swimming
+item	equipment	Ring of Telekinesis
+item	equipment	Ring of Telekinesis
+item	equipment	Ring of Three Wishes
+item	equipment	Ring of Three Wishes
+item	equipment	Ring of Thunder Resistance
+item	equipment	Ring of Warmth
+item	equipment	Ring of Warmth
+item	equipment	Ring of Water Elemental Command
+item	equipment	Ring of Water Walking
+item	equipment	Ring of Water Walking
+item	equipment	Ring of X-ray Vision
+item	equipment	Ring of X-ray Vision
+item	equipment	Ring of the Ram
+item	equipment	Ring of the Ram
+item	equipment	Robe
+item	equipment	Robe
+item	equipment	Robe of Eyes
+item	equipment	Robe of Eyes
+item	equipment	Robe of Scintillating Colors
+item	equipment	Robe of Scintillating Colors
+item	equipment	Robe of Stars
+item	equipment	Robe of Stars
+item	equipment	Robe of Useful Items
+item	equipment	Robe of Useful Items
+item	equipment	Robe of the Archmagi
+item	equipment	Robe of the Archmagi
+item	equipment	Robes
+item	equipment	Rod
+item	equipment	Rod
+item	equipment	Rod of Absorption
+item	equipment	Rod of Absorption
+item	equipment	Rod of Alertness
+item	equipment	Rod of Alertness
+item	equipment	Rod of Lordly Might
+item	equipment	Rod of Resurrection
+item	equipment	Rod of Rulership
+item	equipment	Rod of Rulership
+item	equipment	Rod of Security
+item	equipment	Rod of Security
+item	equipment	Rolling Stone
+item	equipment	Rope of Climbing
+item	equipment	Rope of Entanglement
+item	equipment	Rust Bag of Tricks
+item	equipment	Scale Mail
+item	equipment	Scale Mail
+item	equipment	Scale Mail +1
+item	equipment	Scale Mail +2
+item	equipment	Scale Mail +3
+item	equipment	Scale Mail Armor of Resistance
+item	equipment	Scarab of Protection
+item	equipment	Sending Stones
+item	equipment	Sentinel Shield
+item	equipment	Serpentine Owl
+item	equipment	Shield
+item	equipment	Shield
+item	equipment	Shield +1
+item	equipment	Shield +2
+item	equipment	Shield +3
+item	equipment	Shield of Missile Attraction
+item	equipment	Shield of Missile Attraction
+item	equipment	Shield of the Cavalier
+item	equipment	Shield, +1, +2, or +3
+item	equipment	Signal Whistle
+item	equipment	Silver Horn of Valhalla
+item	equipment	Silver Raven
+item	equipment	Slippers of Spider Climbing
+item	equipment	Slippers of Spider Climbing
+item	equipment	Sovereign Glue
+item	equipment	Spellguard Shield
+item	equipment	Spellguard Shield
+item	equipment	Sphere of Annihilation
+item	equipment	Spiked Pit
+item	equipment	Splint Armor
+item	equipment	Splint Armor
+item	equipment	Splint Armor +1
+item	equipment	Splint Armor +2
+item	equipment	Splint Armor +3
+item	equipment	Splint Armor of Resistance
+item	equipment	Sprig of Mistletoe
+item	equipment	Sprig of mistletoe
+item	equipment	Stone of Controlling Earth Elementals
+item	equipment	Stone of Good Luck (Luckstone)
+item	equipment	Stone of Good Luck (Luckstone)
+item	equipment	Studded Leather Armor
+item	equipment	Studded Leather Armor
+item	equipment	Studded Leather Armor +1
+item	equipment	Studded Leather Armor +2
+item	equipment	Studded Leather Armor +3
+item	equipment	Studded Leather Armor of Resistance
+item	equipment	Talisman of Pure Good
+item	equipment	Talisman of Ultimate Evil
+item	equipment	Talisman of the Sphere
+item	equipment	Talisman of the Sphere
+item	equipment	Tan Bag of Tricks
+item	equipment	Tinderbox
+item	equipment	Tinderbox
+item	equipment	Tinderbox
+item	equipment	Tinderbox
+item	equipment	Tinderbox
+item	equipment	Tinderbox
+item	equipment	Tinderbox
+item	equipment	Tinderbox
+item	equipment	Tome of Clear Thought
+item	equipment	Tome of Leadership and Influence
+item	equipment	Tome of Understanding
+item	equipment	Totem
+item	equipment	Traveler's Clothes
+item	equipment	Universal Solvent
+item	equipment	Vestments
+item	equipment	Vestments
+item	equipment	Wand
+item	equipment	Wand
+item	equipment	Wand of Binding
+item	equipment	Wand of Binding
+item	equipment	Wand of Enemy Detection
+item	equipment	Wand of Enemy Detection
+item	equipment	Wand of Fear
+item	equipment	Wand of Fear
+item	equipment	Wand of Fireballs
+item	equipment	Wand of Fireballs
+item	equipment	Wand of Lightning Bolts
+item	equipment	Wand of Lightning Bolts
+item	equipment	Wand of Magic Detection
+item	equipment	Wand of Magic Detection
+item	equipment	Wand of Magic Missiles
+item	equipment	Wand of Magic Missiles
+item	equipment	Wand of Paralysis
+item	equipment	Wand of Paralysis
+item	equipment	Wand of Polymorph
+item	equipment	Wand of Polymorph
+item	equipment	Wand of Secrets
+item	equipment	Wand of Secrets
+item	equipment	Wand of Web
+item	equipment	Wand of Web
+item	equipment	Wand of Wonder
+item	equipment	Wand of Wonder
+item	equipment	Wand of the War Mage +1
+item	equipment	Wand of the War Mage +2
+item	equipment	Wand of the War Mage +3
+item	equipment	Wand of the War Mage, +1, +2, or +3
+item	equipment	Water Ring of Elemental Command
+item	equipment	Well of Many Worlds
+item	equipment	Wind Fan
+item	equipment	Winged Boots
+item	equipment	Winged Boots
+item	equipment	Wings of Flying
+item	equipment	Wings of Flying
+item	equipment	Yew Wand
+item	equipment	Yew wand
+item	feat	Abduct
+item	feat	Aberrant Ground
+item	feat	Aberrant Ground
+item	feat	Ability Score Improvement
+item	feat	Ability Score Improvement
+item	feat	Ability Score Improvement
+item	feat	Ability Score Improvement
+item	feat	Abjure Foes
+item	feat	Abyssal
+item	feat	Acid Absorption
+item	feat	Acid Absorption
+item	feat	Acid Breath
+item	feat	Acid Breath
+item	feat	Acid Spray
+item	feat	Acid Spray
+item	feat	Acrobatic Movement
+item	feat	Action Surge
+item	feat	Action Surge
+item	feat	Additional Fighting Style
+item	feat	Additional Fighting Style
+item	feat	Additional Magical Secrets
+item	feat	Adhesive
+item	feat	Adhesive (Object Form Only)
+item	feat	Adrenaline Rush
+item	feat	Aggressive
+item	feat	Agile
+item	feat	Agonizing Blast
+item	feat	Agonizing Blast
+item	feat	Air Form
+item	feat	Air Form
+item	feat	Alert
+item	feat	Ambusher
+item	feat	Amorphous
+item	feat	Amorphous
+item	feat	Amphibious
+item	feat	Amphibious
+item	feat	Angelic Weapons
+item	feat	Animate Chains
+item	feat	Animate Trees
+item	feat	Animate Trees
+item	feat	Antennae
+item	feat	Antennae
+item	feat	Antimagic Susceptibility
+item	feat	Aquatic Charge
+item	feat	Arcane Apotheosis
+item	feat	Arcane Prowl
+item	feat	Arcane Recovery
+item	feat	Arcane Recovery
+item	feat	Arcane Tradition
+item	feat	Archdruid
+item	feat	Archdruid
+item	feat	Archery
+item	feat	Archery
+item	feat	Arid Land
+item	feat	Armor of Shadows
+item	feat	Armor of Shadows
+item	feat	Artificer's Lore
+item	feat	Ascendant Step
+item	feat	Ascendant Step
+item	feat	Assassinate
+item	feat	Aura Expansion
+item	feat	Aura of Authority
+item	feat	Aura of Courage
+item	feat	Aura of Courage
+item	feat	Aura of Devotion
+item	feat	Aura of Devotion
+item	feat	Aura of Protection
+item	feat	Aura of Protection
+item	feat	Aversion of Fire
+item	feat	Aversion to Fire
+item	feat	Baleful Command
+item	feat	Banish
+item	feat	Barbed Hide
+item	feat	Barbed Hide
+item	feat	Bard College
+item	feat	Bardic Inspiration
+item	feat	Bardic Inspiration
+item	feat	Beast Speech
+item	feat	Beast Spells
+item	feat	Beast Spells
+item	feat	Beast of Burden
+item	feat	Beast of Burden
+item	feat	Beguile
+item	feat	Beguiling Influence
+item	feat	Berserk
+item	feat	Berserk
+item	feat	Bewitching Whispers
+item	feat	Black Breath Weapon
+item	feat	Black Dragon Ancestor
+item	feat	Blasphemous Word
+item	feat	Blazing Light
+item	feat	Blessed Healer
+item	feat	Blessed Healer
+item	feat	Blessed Strikes
+item	feat	Blessed Strikes: Divine Strike
+item	feat	Blessed Strikes: Potent Spellcasting
+item	feat	Blessed Warrior
+item	feat	Blind Senses
+item	feat	Blinding Breath
+item	feat	Blinding Breath
+item	feat	Blinding Dust
+item	feat	Blinding Gaze
+item	feat	Blinding Gaze
+item	feat	Blinding Spittle
+item	feat	Blinding Spittle
+item	feat	Blindsense
+item	feat	Blood Frenzy
+item	feat	Blood Frenzy
+item	feat	Bloodied Frenzy
+item	feat	Bloodied Fury
+item	feat	Blue Breath Weapon
+item	feat	Blue Dragon Ancestor
+item	feat	Blurred Form
+item	feat	Body and Mind
+item	feat	Bonus Cantrip
+item	feat	Bonus Proficiencies
+item	feat	Bonus Proficiencies
+item	feat	Bonus Proficiency
+item	feat	Book of Ancient Secrets
+item	feat	Boon of Combat Prowess
+item	feat	Boon of Dimensional Travel
+item	feat	Boon of Fate
+item	feat	Boon of Irresistible Offense
+item	feat	Boon of Spell Recall
+item	feat	Boon of Truesight
+item	feat	Boon of the Night Spirit
+item	feat	Boulder Toss
+item	feat	Bound
+item	feat	Bound
+item	feat	Brass Breath Weapon
+item	feat	Brass Dragon Ancestor
+item	feat	Brave
+item	feat	Brave
+item	feat	Brave
+item	feat	Breath Weapon
+item	feat	Breath Weapons
+item	feat	Bronze Breath Weapon
+item	feat	Bronze Dragon Ancestor
+item	feat	Brutal Critical
+item	feat	Brutal Strike
+item	feat	Brute
+item	feat	Bubble Dash
+item	feat	Burst of Ingenuity
+item	feat	Cacophony
+item	feat	Captain's Charm
+item	feat	Careful Spell
+item	feat	Careful Spell
+item	feat	Cast a Spell
+item	feat	Celestial Restoration
+item	feat	Chains of Carceri
+item	feat	Change Shape
+item	feat	Channel Divinity
+item	feat	Channel Divinity
+item	feat	Channel Divinity
+item	feat	Channel Divinity
+item	feat	Channel Divinity: Preserve Life
+item	feat	Channel Divinity: Sacred Weapon
+item	feat	Channel Divinity: Turn Undead
+item	feat	Channel Divinity: Turn the Unholy
+item	feat	Channel Negative Energy
+item	feat	Charge
+item	feat	Charge
+item	feat	Charging Horn
+item	feat	Charm
+item	feat	Charm
+item	feat	Children of the Night
+item	feat	Chill
+item	feat	Chomp
+item	feat	Chthonic
+item	feat	Circle Spells
+item	feat	Circle of the Land Spells
+item	feat	Claw Attack
+item	feat	Cleansing Touch
+item	feat	Cloaked Flight
+item	feat	Cloud of Insects
+item	feat	Cloud's Jaunt (Cloud Giant)
+item	feat	Cold Breath
+item	feat	Cold Breath
+item	feat	Cold Gale
+item	feat	Colossus Slayer
+item	feat	Commanding Presence
+item	feat	Compression
+item	feat	Confer Fire Resistance
+item	feat	Confer Fire Resistance
+item	feat	Conjure Infernal Chain
+item	feat	Constrict
+item	feat	Consume Life
+item	feat	Consume Life
+item	feat	Consume Memories
+item	feat	Contact Patron
+item	feat	Copper Breath Weapon
+item	feat	Copper Dragon Ancestor
+item	feat	Corrode Metal
+item	feat	Corrosive Form
+item	feat	Corrosive Form
+item	feat	Countercharm
+item	feat	Countercharm
+item	feat	Coven Magic
+item	feat	Create Specter
+item	feat	Create Specter
+item	feat	Create Whirlwind
+item	feat	Create Whirlwind
+item	feat	Cunning Action
+item	feat	Cunning Action
+item	feat	Cunning Action
+item	feat	Cunning Action
+item	feat	Cunning Strike
+item	feat	Cutting Words
+item	feat	Cutting Words
+item	feat	Damage Transfer
+item	feat	Danger Sense
+item	feat	Danger Sense
+item	feat	Dark Devotion
+item	feat	Dark One's Blessing
+item	feat	Dark One's Blessing
+item	feat	Dark One's Own Luck
+item	feat	Dark One's Own Luck
+item	feat	Darkness Aura
+item	feat	Darkness Aura
+item	feat	Deadly Leap
+item	feat	Deadly leap
+item	feat	Death Burst
+item	feat	Death Burst
+item	feat	Death Glare
+item	feat	Death Glare
+item	feat	Death Throes
+item	feat	Death Throes
+item	feat	Deathless Agility
+item	feat	Deathless Strike
+item	feat	Deathly Teleport
+item	feat	Defense
+item	feat	Defense
+item	feat	Defensive Tactics
+item	feat	Defensive Tactics
+item	feat	Deflect Attacks
+item	feat	Deflect Energy
+item	feat	Deflect Missile
+item	feat	Deflect Missiles
+item	feat	Deft Explorer
+item	feat	Demonic Restoration
+item	feat	Destroy Metal
+item	feat	Destroy Undead
+item	feat	Detect (Legendary)
+item	feat	Devil Sight
+item	feat	Devil's Sight
+item	feat	Devil's Sight
+item	feat	Devious Strikes
+item	feat	Devouring Blade
+item	feat	Diabolical Restoration
+item	feat	Diamond Soul
+item	feat	Disciple of Life
+item	feat	Disciple of Life
+item	feat	Disciplined Survivor
+item	feat	Disrupt Life
+item	feat	Disrupt Life
+item	feat	Distant Spell
+item	feat	Distant Spell
+item	feat	Divine Aid
+item	feat	Divine Awareness
+item	feat	Divine Awareness
+item	feat	Divine Domain
+item	feat	Divine Eminence
+item	feat	Divine Health
+item	feat	Divine Intervention
+item	feat	Divine Intervention
+item	feat	Divine Order
+item	feat	Divine Order: Protector
+item	feat	Divine Order: Thaumaturge
+item	feat	Divine Sense
+item	feat	Divine Smite
+item	feat	Divine Strike
+item	feat	Dominate Mind
+item	feat	Draconic Ancestry
+item	feat	Draconic Flight
+item	feat	Draconic Origin
+item	feat	Draconic Presence
+item	feat	Draconic Resilience
+item	feat	Draconic Resilience
+item	feat	Draconic Spells
+item	feat	Dragon Ancestor
+item	feat	Dragon Companion
+item	feat	Dragon Wings
+item	feat	Dragon Wings
+item	feat	Dragon's Breath
+item	feat	Draining Kiss
+item	feat	Draining Kiss
+item	feat	Dread Command
+item	feat	Dreadful Glare
+item	feat	Dreadful Glare
+item	feat	Dreadful Word
+item	feat	Drow
+item	feat	Druid Circle
+item	feat	Druidic
+item	feat	Druidic
+item	feat	Druidic Warrior
+item	feat	Dueling
+item	feat	Duergar Resilience
+item	feat	Dwarven Resilience
+item	feat	Dwarven Resilience
+item	feat	Dwarven Toughness
+item	feat	Dwarven Toughness
+item	feat	Earth Glide
+item	feat	Earth Glide
+item	feat	Echolocation
+item	feat	Eldritch Invocations
+item	feat	Eldritch Invocations
+item	feat	Eldritch Master
+item	feat	Eldritch Master
+item	feat	Eldritch Mind
+item	feat	Eldritch Restoration
+item	feat	Eldritch Sight
+item	feat	Eldritch Smite
+item	feat	Eldritch Spear
+item	feat	Eldritch Spear
+item	feat	Elemental Affinity
+item	feat	Elemental Affinity
+item	feat	Elemental Affinity: Acid
+item	feat	Elemental Affinity: Cold
+item	feat	Elemental Affinity: Fire
+item	feat	Elemental Affinity: Lightning
+item	feat	Elemental Affinity: Poison
+item	feat	Elemental Demise
+item	feat	Elemental Fury
+item	feat	Elemental Fury: Potent Spellcasting
+item	feat	Elemental Fury: Primal Strike
+item	feat	Elemental Restoration
+item	feat	Elusive
+item	feat	Elusive
+item	feat	Elven Lineage
+item	feat	Empowered Evocation
+item	feat	Empowered Evocation
+item	feat	Empowered Spell
+item	feat	Empowered Spell
+item	feat	Empowered Strikes
+item	feat	Empty Body
+item	feat	Engulf
+item	feat	Engulf
+item	feat	Enlarge
+item	feat	Enslave
+item	feat	Entangling Rope
+item	feat	Enthralling Panache
+item	feat	Ephemeral
+item	feat	Ephemeral
+item	feat	Escape the Horde
+item	feat	Ethereal Jaunt
+item	feat	Ethereal Jaunt
+item	feat	Ethereal Sight
+item	feat	Ethereal Sight
+item	feat	Ethereal Stride
+item	feat	Ethereal Stride
+item	feat	Etherealness
+item	feat	Etherealness
+item	feat	Evasion
+item	feat	Evasion
+item	feat	Evasion
+item	feat	Evasion
+item	feat	Evasion
+item	feat	Evasion
+item	feat	Evocation Savant
+item	feat	Evocation Savant
+item	feat	Exalted Restoration
+item	feat	Expanded Spell List
+item	feat	Expertise
+item	feat	Expertise
+item	feat	Expertise
+item	feat	Expertise
+item	feat	Expertise
+item	feat	Extended Spell
+item	feat	Extended Spell
+item	feat	Extra Attack
+item	feat	Extra Attack
+item	feat	Extra Attack
+item	feat	Extra Attack
+item	feat	Extra Attack
+item	feat	Extra Attack
+item	feat	Extra Attack
+item	feat	Eyes of the Rune Keeper
+item	feat	Faithful Steed
+item	feat	False Appearance
+item	feat	Fast Hands
+item	feat	Fast Hands
+item	feat	Fast Movement
+item	feat	Fast Movement
+item	feat	Faultless Tracker
+item	feat	Favored Enemy
+item	feat	Favored Enemy
+item	feat	Fear Aura
+item	feat	Fear Aura
+item	feat	Feral Instinct
+item	feat	Feral Instinct
+item	feat	Feral Senses
+item	feat	Feral Senses
+item	feat	Fetid Cloud
+item	feat	Fetid Cloud
+item	feat	Fey Ancestry
+item	feat	Fey Ancestry
+item	feat	Fey Ancestry
+item	feat	Fey Charm
+item	feat	Fiend Spells
+item	feat	Fiendish Legacy
+item	feat	Fiendish Resilience
+item	feat	Fiendish Resilience
+item	feat	Fiendish Restoration
+item	feat	Fiendish Vigor
+item	feat	Fiendish Vigor
+item	feat	Fiery Rays
+item	feat	Fighting Style
+item	feat	Fighting Style
+item	feat	Fighting Style
+item	feat	Fighting Style
+item	feat	Fighting Style
+item	feat	Fighting Style
+item	feat	Fire Absorption
+item	feat	Fire Absorption
+item	feat	Fire Aura
+item	feat	Fire Aura
+item	feat	Fire Breath
+item	feat	Fire Breath
+item	feat	Fire Form
+item	feat	Fire Form
+item	feat	Fire's Burn (Fire Giant)
+item	feat	First Roar
+item	feat	Fleet Step
+item	feat	Fling
+item	feat	Fling
+item	feat	Flurry of Blows
+item	feat	Flyby
+item	feat	Flyby
+item	feat	Flying Sword
+item	feat	Foe Slayer
+item	feat	Foe Slayer
+item	feat	Fog Cloud
+item	feat	Font of Inspiration
+item	feat	Font of Inspiration
+item	feat	Font of Magic
+item	feat	Font of Magic
+item	feat	Forest Gnome
+item	feat	Freedom of Movement
+item	feat	Freeze
+item	feat	Freeze
+item	feat	Freezing Burst
+item	feat	Frenzy
+item	feat	Frenzy
+item	feat	Frightening Gaze
+item	feat	Frightening Gaze
+item	feat	Frightful Presence
+item	feat	Frightful Presence
+item	feat	Frost Breath
+item	feat	Frost Breath
+item	feat	Frost's Chill (Frost Giant)
+item	feat	Gaze of Two Minds
+item	feat	Gaze of Two Minds
+item	feat	Giant Ancestry
+item	feat	Giant Killer
+item	feat	Gibbering
+item	feat	Gibbering
+item	feat	Gift of the Depths
+item	feat	Gift of the Protectors
+item	feat	Giggling Magic
+item	feat	Glare
+item	feat	Gnome Cunning
+item	feat	Gnome Cunning
+item	feat	Gnomish Cunning
+item	feat	Gnomish Lineage
+item	feat	Gold Breath Weapon
+item	feat	Gold Dragon Ancestor
+item	feat	Grappler
+item	feat	Grappler
+item	feat	Grappler
+item	feat	Grasping Tendrils
+item	feat	Great Weapon Fighting
+item	feat	Great Weapon Fighting
+item	feat	Greater Divine Intervention
+item	feat	Greater Magic Resistance
+item	feat	Green Breath Weapon
+item	feat	Green Dragon Ancestor
+item	feat	Guiding Light
+item	feat	Halfling Nimbleness
+item	feat	Halfling Nimbleness
+item	feat	Haste
+item	feat	Hasten
+item	feat	Heal Self
+item	feat	Healing Touch
+item	feat	Heart Sight
+item	feat	Heart Sight
+item	feat	Heat Aura
+item	feat	Heated Body
+item	feat	Heated Weapons
+item	feat	Heightened Focus
+item	feat	Heightened Spell
+item	feat	Heightened Spell
+item	feat	Hellfire Spellcasting
+item	feat	Hellish Rejuvenation
+item	feat	Hellish Resistance
+item	feat	Hellish Restoration
+item	feat	Hellish Weapons
+item	feat	Heroic Warrior
+item	feat	Hide in Plain Sight
+item	feat	High Elf
+item	feat	Hill's Tumble (Hill Giant)
+item	feat	Hold Breath
+item	feat	Hold Breath
+item	feat	Holy Burst
+item	feat	Holy Nimbus
+item	feat	Holy Nimbus
+item	feat	Hooves
+item	feat	Horde Breaker
+item	feat	Horrific Appearance
+item	feat	Horrific Visage
+item	feat	Horrifying Visage
+item	feat	Horror Nimbus
+item	feat	Horror Nimbus
+item	feat	Hunter's Lore
+item	feat	Hunter's Prey
+item	feat	Hunter's Prey
+item	feat	Hurl Through Hell
+item	feat	Hurl Through Hell
+item	feat	Ice Walk
+item	feat	Ice Walk
+item	feat	Ice Wall
+item	feat	Ignited Illumination
+item	feat	Ignited Illumination
+item	feat	Illumination
+item	feat	Illumination
+item	feat	Illusory Appearance
+item	feat	Illusory Appearance
+item	feat	Immutable Form
+item	feat	Immutable Form
+item	feat	Improved Blessed Strikes
+item	feat	Improved Brutal Strike
+item	feat	Improved Brutal Strike (2)
+item	feat	Improved Critical
+item	feat	Improved Critical
+item	feat	Improved Cunning Strike
+item	feat	Improved Divine Smite
+item	feat	Improved Elemental Fury
+item	feat	Incorporeal Movement
+item	feat	Incorporeal Movement
+item	feat	Incubus Form
+item	feat	Indomitable
+item	feat	Indomitable
+item	feat	Indomitable Might
+item	feat	Indomitable Might
+item	feat	Infernal
+item	feat	Infernal Legacy
+item	feat	Infernal Tail
+item	feat	Ink Cloud
+item	feat	Ink Cloud
+item	feat	Innate Sorcery
+item	feat	Innate Spellcasting
+item	feat	Inscrutable
+item	feat	Inscrutable
+item	feat	Instinctive Pounce
+item	feat	Intimidating Presence
+item	feat	Intimidating Presence
+item	feat	Intoxicating Touch
+item	feat	Investment of the Chain Master
+item	feat	Invisibility
+item	feat	Invisibility
+item	feat	Invisible Passage
+item	feat	Iron Scent
+item	feat	Iron Scent
+item	feat	Jack of All Trades
+item	feat	Jack of All Trades
+item	feat	Jumper
+item	feat	Keen Senses
+item	feat	Keen Senses
+item	feat	Ki
+item	feat	Ki-Empowered Strikes
+item	feat	Labyrinthine Recall
+item	feat	Lair Actions
+item	feat	Land's Aid
+item	feat	Land's Stride
+item	feat	Land's Stride
+item	feat	Large Form
+item	feat	Lash
+item	feat	Lay on Hands
+item	feat	Lay on Hands
+item	feat	Leadership
+item	feat	Leap
+item	feat	Legendary Actions
+item	feat	Legendary Resistance
+item	feat	Legendary Resistance
+item	feat	Lessons of the First Ones
+item	feat	Life Domain Spells
+item	feat	Life Drain
+item	feat	Lifedrinker
+item	feat	Lifedrinker
+item	feat	Light Sensitivity
+item	feat	Light Sensitivity
+item	feat	Lightning Absorption
+item	feat	Lightning Absorption
+item	feat	Lightning Breath
+item	feat	Lightning Breath
+item	feat	Lightning Storm
+item	feat	Lightning Storm
+item	feat	Lightning Strike
+item	feat	Limited Amphibiousness
+item	feat	Limited Amphibiousness
+item	feat	Limited Magic Immunity
+item	feat	Limited Telepathy
+item	feat	Loathsome Limbs
+item	feat	Luck
+item	feat	Lucky
+item	feat	Luring Song
+item	feat	Luring Song
+item	feat	Magic Initiate
+item	feat	Magic Resistance
+item	feat	Magic Resistance
+item	feat	Magic Rope
+item	feat	Magic Weapons
+item	feat	Magic of the Spider Queen
+item	feat	Magical Cunning
+item	feat	Magical Discoveries
+item	feat	Magical Secrets
+item	feat	Magical Secrets
+item	feat	Martial Advantage
+item	feat	Martial Archetype
+item	feat	Martial Arts
+item	feat	Martial Arts
+item	feat	Mask of Many Faces
+item	feat	Mask of Many Faces
+item	feat	Master of Myriad Forms
+item	feat	Master of Myriad Forms
+item	feat	Memorize Spell
+item	feat	Metamagic
+item	feat	Metamagic
+item	feat	Mimicry
+item	feat	Mimicry
+item	feat	Mind Invasion
+item	feat	Mind Jolt
+item	feat	Mind-Rending Roar
+item	feat	Mindless Rage
+item	feat	Mindless Rage
+item	feat	Minions of Chaos
+item	feat	Mire the Mind
+item	feat	Misty Escape
+item	feat	Misty Escape
+item	feat	Misty Step
+item	feat	Misty Visions
+item	feat	Misty Visions
+item	feat	Moan
+item	feat	Moan
+item	feat	Mockery
+item	feat	Monastic Tradition
+item	feat	Monk's Focus
+item	feat	Move (legendary)
+item	feat	Mucous Cloud
+item	feat	Mucus Cloud
+item	feat	Multiattack
+item	feat	Multiattack
+item	feat	Multiattack
+item	feat	Multiattack Defense
+item	feat	Multiple Heads
+item	feat	Multiple Heads
+item	feat	Mystic Arcanum
+item	feat	Mystic Arcanum
+item	feat	Natural Explorer
+item	feat	Natural Recovery
+item	feat	Natural Recovery
+item	feat	Naturally Stealthy
+item	feat	Naturally Stealthy
+item	feat	Nature's Sanctuary
+item	feat	Nature's Sanctuary
+item	feat	Nature's Veil
+item	feat	Nature's Ward
+item	feat	Nature's Ward
+item	feat	Necrotic Strike
+item	feat	Nightmare
+item	feat	Nightmare Haunting
+item	feat	Nightmare Haunting
+item	feat	Nimble Escape
+item	feat	Nimble Escape
+item	feat	Noxious Miasma
+item	feat	Oath of Devotion Spells
+item	feat	One With Shadows
+item	feat	One with Shadows
+item	feat	Onslaught
+item	feat	Ooze Cube
+item	feat	Ooze Cube
+item	feat	Open Hand Technique
+item	feat	Open Hand Technique
+item	feat	Otherworldly Leap
+item	feat	Otherworldly Leap
+item	feat	Otherworldly Patron
+item	feat	Otherworldly Presence
+item	feat	Overchannel
+item	feat	Overchannel
+item	feat	Pack Tactics
+item	feat	Pack Tactics
+item	feat	Pact Boon
+item	feat	Pact Magic
+item	feat	Pact Magic
+item	feat	Pact of the Blade
+item	feat	Pact of the Blade
+item	feat	Pact of the Chain
+item	feat	Pact of the Chain
+item	feat	Pact of the Tome
+item	feat	Pact of the Tome
+item	feat	Paladin's Smite
+item	feat	Paralyzing Breath
+item	feat	Paralyzing Breath
+item	feat	Paralyzing Tentacles
+item	feat	Paralyzing Touch
+item	feat	Parry
+item	feat	Parry
+item	feat	Patient Defense
+item	feat	Peerless Skill
+item	feat	Peerless Skill
+item	feat	Perfect Focus
+item	feat	Perfect Self
+item	feat	Persistent Rage
+item	feat	Persistent Rage
+item	feat	Petrifying Breath
+item	feat	Petrifying Breath
+item	feat	Petrifying Gaze
+item	feat	Petrifying Gaze
+item	feat	Phantasms
+item	feat	Phantasms
+item	feat	Poison Breath
+item	feat	Poison Breath
+item	feat	Poisonous Spittle
+item	feat	Polar Land
+item	feat	Possession
+item	feat	Possession
+item	feat	Potent Cantrip
+item	feat	Potent Cantrip
+item	feat	Pounce
+item	feat	Pounce
+item	feat	Powerful Build
+item	feat	Precise Hunter
+item	feat	Preserve Life
+item	feat	Primal Champion
+item	feat	Primal Champion
+item	feat	Primal Knowledge
+item	feat	Primal Order
+item	feat	Primal Order: Magician
+item	feat	Primal Order: Warden
+item	feat	Primal Path
+item	feat	Primeval Awareness
+item	feat	Probing Telepathy
+item	feat	Probing Telepathy
+item	feat	Protection
+item	feat	Protection
+item	feat	Protective Magic
+item	feat	Prowl (Tiger or Hybrid Form Only)
+item	feat	Psychic Drain
+item	feat	Psychic Drain
+item	feat	Pummel
+item	feat	Purity of Body
+item	feat	Purity of Spirit
+item	feat	Pursuit
+item	feat	Quick Grapple
+item	feat	Quickened Spell
+item	feat	Quickened Spell
+item	feat	Quivering Palm
+item	feat	Quivering Palm
+item	feat	Radiant Strikes
+item	feat	Radiant Teleport
+item	feat	Rage
+item	feat	Rage
+item	feat	Rampage
+item	feat	Rampage
+item	feat	Ranger Archetype
+item	feat	Reactive
+item	feat	Reactive
+item	feat	Reactive Heads
+item	feat	Reactive Heads
+item	feat	Read Thoughts
+item	feat	Read Thoughts
+item	feat	Reaping Scythe
+item	feat	Reckless
+item	feat	Reckless Attack
+item	feat	Reckless Attack
+item	feat	Red Breath Weapon
+item	feat	Red Dragon Ancestor
+item	feat	Redirect Attack
+item	feat	Reel
+item	feat	Reel
+item	feat	Reflective Carapace
+item	feat	Reflective Carapace
+item	feat	Reflexive Antennae
+item	feat	Regeneration
+item	feat	Regeneration
+item	feat	Regional Effects
+item	feat	Rejuvenation
+item	feat	Relentless
+item	feat	Relentless Endurance
+item	feat	Relentless Endurance
+item	feat	Relentless Hunter
+item	feat	Relentless Rage
+item	feat	Relentless Rage
+item	feat	Reliable Talent
+item	feat	Reliable Talent
+item	feat	Remarkable Athlete
+item	feat	Remarkable Athlete
+item	feat	Repelling Blast
+item	feat	Repelling Blast
+item	feat	Repulsion Breath
+item	feat	Repulsion Breath
+item	feat	Resourceful
+item	feat	Restoring Touch
+item	feat	Retaliation
+item	feat	Retaliation
+item	feat	Riposte
+item	feat	Ritual Adept
+item	feat	Roar
+item	feat	Roar
+item	feat	Rock Catching
+item	feat	Rock Gnome
+item	feat	Roguish Archetype
+item	feat	Roving
+item	feat	Running Leap
+item	feat	Running Leap
+item	feat	Rust Metal
+item	feat	Sacred Oath
+item	feat	Sacred Weapon
+item	feat	Savage Attacker
+item	feat	Savage Attacks
+item	feat	Scare
+item	feat	Scare
+item	feat	Scholar
+item	feat	Scorching Sands
+item	feat	Sculpt Spells
+item	feat	Sculpt Spells
+item	feat	Sculptor of Flesh
+item	feat	Sear Undead
+item	feat	Searing Burst
+item	feat	Second Roar
+item	feat	Second Wind
+item	feat	Second Wind
+item	feat	Second-Story Work
+item	feat	Second-Story Work
+item	feat	Seeking Spell
+item	feat	Self-Restoration
+item	feat	Sense Magic
+item	feat	Sense Magic
+item	feat	Shadow Stealth
+item	feat	Shadow Stealth
+item	feat	Shape-Shift
+item	feat	Shapechanger
+item	feat	Shark Telepathy
+item	feat	Shark Telepathy
+item	feat	Shelter of the Faithful
+item	feat	Shield
+item	feat	Shield Bash
+item	feat	Shielded Mind
+item	feat	Shielded Mind
+item	feat	Shimmering Shield
+item	feat	Shimmering Shield
+item	feat	Shriek
+item	feat	Shriek
+item	feat	Siege Monster
+item	feat	Siege Monster
+item	feat	Sign of Ill Omen
+item	feat	Signature Spells
+item	feat	Signature Spells
+item	feat	Silver Breath Weapon
+item	feat	Silver Dragon Ancestor
+item	feat	Skilled
+item	feat	Skillful
+item	feat	Slaying Bow
+item	feat	Sleep
+item	feat	Sleep Breath
+item	feat	Sleep Breath
+item	feat	Slippery Mind
+item	feat	Slippery Mind
+item	feat	Slow
+item	feat	Slow Fall
+item	feat	Slow Fall
+item	feat	Slowing Breath
+item	feat	Slowing Breath
+item	feat	Smite of Protection
+item	feat	Sneak Attack
+item	feat	Sneak Attack
+item	feat	Sneak Attack
+item	feat	Snow Camouflage
+item	feat	Song of Rest
+item	feat	Sonic Boom
+item	feat	Sorcerous Origins
+item	feat	Sorcerous Restoration
+item	feat	Sorcerous Restoration
+item	feat	Sorcery Incarnate
+item	feat	Soul Bag
+item	feat	Speak with Beasts and Plants
+item	feat	Speak with Beasts and Plants
+item	feat	Spell Mastery
+item	feat	Spell Mastery
+item	feat	Spell Storing
+item	feat	Spell Storing
+item	feat	Spellcasting
+item	feat	Spellcasting
+item	feat	Spellcasting
+item	feat	Spellcasting
+item	feat	Spellcasting
+item	feat	Spellcasting
+item	feat	Spellcasting
+item	feat	Spellcasting
+item	feat	Spellcasting
+item	feat	Spellcasting
+item	feat	Spellcasting
+item	feat	Spellcasting
+item	feat	Spellcasting
+item	feat	Spellcasting
+item	feat	Spellcasting
+item	feat	Spellcasting
+item	feat	Spider Climb
+item	feat	Spider Climb
+item	feat	Spirit Jar
+item	feat	Spiritual Weapon
+item	feat	Split
+item	feat	Split
+item	feat	Spores
+item	feat	Spores
+item	feat	Stand Against the Tide
+item	feat	Standing Leap
+item	feat	Standing Leap
+item	feat	Steadfast
+item	feat	Steady Aim
+item	feat	Steam Breath
+item	feat	Steam Breath
+item	feat	Steel Will
+item	feat	Stench
+item	feat	Stench
+item	feat	Step of the Wind
+item	feat	Stillness of Mind
+item	feat	Stone Camouflage
+item	feat	Stone Golem - Slow
+item	feat	Stone's Endurance (Stone Giant)
+item	feat	Stonecunning
+item	feat	Stonecunning
+item	feat	Storm Bolt
+item	feat	Storm's Thunder (Storm Giant)
+item	feat	Stroke of Luck
+item	feat	Stroke of Luck
+item	feat	Studied Attacks
+item	feat	Stunning Screech
+item	feat	Stunning Screech
+item	feat	Stunning Strike
+item	feat	Stunning Strike
+item	feat	Subtle Spell
+item	feat	Subtle Spell
+item	feat	Succubus Form
+item	feat	Sunlight Sensitivity
+item	feat	Sunlight Sensitivity
+item	feat	Sunlight Weakness
+item	feat	Sunlight Weakness
+item	feat	Superior Critical
+item	feat	Superior Critical
+item	feat	Superior Defense
+item	feat	Superior Hunter's Defense
+item	feat	Superior Hunter's Defense
+item	feat	Superior Hunter's Prey
+item	feat	Superior Inspiration
+item	feat	Superior Inspiration
+item	feat	Supreme Healing
+item	feat	Supreme Healing
+item	feat	Supreme Sneak
+item	feat	Supreme Sneak
+item	feat	Sure-Footed
+item	feat	Surprise Attack
+item	feat	Survivor
+item	feat	Survivor
+item	feat	Swallow
+item	feat	Swallow
+item	feat	Swarm
+item	feat	Swarm
+item	feat	Swoop
+item	feat	Tactical Master
+item	feat	Tactical Mind
+item	feat	Tactical Shift
+item	feat	Tail Spike Regrowth
+item	feat	Tail Swipe
+item	feat	Tail Swipe (Legendary)
+item	feat	Telepathic Bond
+item	feat	Telepathic Bond
+item	feat	Teleport
+item	feat	Teleport
+item	feat	Temperate Land
+item	feat	Tentacle Attack or Fling
+item	feat	Tentacle Disease
+item	feat	Tentacle Slam
+item	feat	Tentacle Slam
+item	feat	Tentacles
+item	feat	Thief of Five Fates
+item	feat	Thief's Reflexes
+item	feat	Thief's Reflexes
+item	feat	Thieves' Cant
+item	feat	Thieves' Cant
+item	feat	Third Roar
+item	feat	Thirsting Blade
+item	feat	Thirsting Blade
+item	feat	Three Extra Attacks
+item	feat	Thunderclap
+item	feat	Thunderous Bellow
+item	feat	Timeless Body
+item	feat	Timeless Body
+item	feat	Tinker
+item	feat	Tireless
+item	feat	Tongue of the Sun and Moon
+item	feat	Toxic Ink
+item	feat	Training
+item	feat	Trample
+item	feat	Trampling Charge
+item	feat	Trampling Charge
+item	feat	Trance
+item	feat	Trance
+item	feat	Tranquility
+item	feat	Transmuted Spell
+item	feat	Transparent
+item	feat	Transparent
+item	feat	Treasure Sense
+item	feat	Treasure Sense
+item	feat	Tree Stride
+item	feat	Tree Stride
+item	feat	Troll Spawn
+item	feat	Tropical Land
+item	feat	Tunneler
+item	feat	Tunneler
+item	feat	Turn Defiance
+item	feat	Turn Immunity
+item	feat	Turn Resistance
+item	feat	Twinned Spell
+item	feat	Twinned Spell
+item	feat	Two Extra Attacks
+item	feat	Two Heads
+item	feat	Two-Headed
+item	feat	Two-Weapon Fighting
+item	feat	Two-Weapon Fighting
+item	feat	Unarmed Strike (Legendary)
+item	feat	Unarmored Defense
+item	feat	Unarmored Defense
+item	feat	Unarmored Defense
+item	feat	Unarmored Defense (Barbarian)
+item	feat	Unarmored Movement
+item	feat	Unarmored Movement
+item	feat	Uncanny Dodge
+item	feat	Uncanny Dodge
+item	feat	Uncanny Dodge
+item	feat	Uncanny Metabolism
+item	feat	Undead Fortitude
+item	feat	Undead Fortitude
+item	feat	Undead Restoration
+item	feat	Underwater Camouflage
+item	feat	Unicorn's Blessing
+item	feat	Unnerving Gaze
+item	feat	Unnerving Mask
+item	feat	Unsettling Visage
+item	feat	Use Magic Device
+item	feat	Use Magic Device
+item	feat	Vampire Weakness
+item	feat	Vampire Weaknesses
+item	feat	Vampiric Connection
+item	feat	Vanish
+item	feat	Vanish
+item	feat	Variable Illumination
+item	feat	Versatile
+item	feat	Vile Appearance
+item	feat	Visions of Distant Realms
+item	feat	Visions of Distant Realms
+item	feat	Voice of the Chain Master
+item	feat	Volley
+item	feat	Vortex
+item	feat	Wakeful
+item	feat	Wall of Ice
+item	feat	War Cry
+item	feat	Water Breathing
+item	feat	Water Breathing
+item	feat	Water Form
+item	feat	Water Form
+item	feat	Water Susceptibility
+item	feat	Water Susceptibility
+item	feat	Weakening Breath
+item	feat	Weakening Breath
+item	feat	Weapon Mastery
+item	feat	Weapon Mastery
+item	feat	Weapon Mastery
+item	feat	Weapon Mastery
+item	feat	Weapon Mastery
+item	feat	Web
+item	feat	Web
+item	feat	Web Sense
+item	feat	Web Strand
+item	feat	Web Walker
+item	feat	Web Walker
+item	feat	Weight of Years
+item	feat	Whelm
+item	feat	Whelm
+item	feat	Whirlwind
+item	feat	Whirlwind
+item	feat	Whirlwind Attack
+item	feat	Whirlwind of Sand
+item	feat	Whirlwind of Sand
+item	feat	Whispers of the Grave
+item	feat	Whispers of the Grave
+item	feat	White Breath Weapon
+item	feat	White Dragon Ancestor
+item	feat	Wholeness of Body
+item	feat	Wholeness of Body
+item	feat	Wild Companion
+item	feat	Wild Resurgence
+item	feat	Wild Shape
+item	feat	Wild Shape
+item	feat	Wishes
+item	feat	Witch Sight
+item	feat	Witch Sight
+item	feat	Wood Elf
+item	feat	Words of Creation
+item	feat	World-Shaking Movement
+item	loot	Abacus
+item	loot	Ammunition (Varies)
+item	loot	Arcane Focus (Varies)
+item	loot	Bag of Sand
+item	loot	Bag of Sand
+item	loot	Bedroll
+item	loot	Bedroll
+item	loot	Bedroll
+item	loot	Bedroll
+item	loot	Bedroll
+item	loot	Bedroll
+item	loot	Bell
+item	loot	Bell
+item	loot	Blanket
+item	loot	Blanket
+item	loot	Blanket
+item	loot	Blanket
+item	loot	Block and Tackle
+item	loot	Block of Incense
+item	loot	Block of Incense
+item	loot	Book
+item	loot	Book
+item	loot	Book
+item	loot	Book of Lore
+item	loot	Book of Lore
+item	loot	Book of Shadows
+item	loot	Canvas
+item	loot	Censer
+item	loot	Censer
+item	loot	Chalk
+item	loot	Chicken
+item	loot	Cinnamon
+item	loot	Cloves
+item	loot	Copper
+item	loot	Cotton
+item	loot	Cow
+item	loot	Crowbar
+item	loot	Crowbar
+item	loot	Crowbar
+item	loot	Crowbar
+item	loot	Crowbar
+item	loot	Crowbar
+item	loot	Druidic Focus (Varies)
+item	loot	Fishing Tackle
+item	loot	Flour
+item	loot	Ginger
+item	loot	Goat
+item	loot	Gold
+item	loot	Grappling Hook
+item	loot	Hammer
+item	loot	Hammer
+item	loot	Hammer
+item	loot	Holy Symbol (Varies)
+item	loot	Hourglass
+item	loot	Ink Bottle
+item	loot	Ink Bottle
+item	loot	Ink Bottle
+item	loot	Ink Pen
+item	loot	Ink Pen
+item	loot	Ink Pen
+item	loot	Iron
+item	loot	Ladder
+item	loot	Ladder (10-foot)
+item	loot	Linen
+item	loot	Lock
+item	loot	Magnifying Glass
+item	loot	Magnifying Glass
+item	loot	Map
+item	loot	Merchant's Scale
+item	loot	Mess Kit
+item	loot	Mess Kit
+item	loot	Miner's Pick
+item	loot	Mirror
+item	loot	Mirror
+item	loot	Ox
+item	loot	Paper
+item	loot	Paper
+item	loot	Paper
+item	loot	Paper
+item	loot	Parchment
+item	loot	Parchment
+item	loot	Parchment
+item	loot	Parchment
+item	loot	Parchment
+item	loot	Pepper
+item	loot	Perfume
+item	loot	Perfume
+item	loot	Perfume
+item	loot	Perfume
+item	loot	Pig
+item	loot	Platinum
+item	loot	Pole
+item	loot	Pole
+item	loot	Prayer Book
+item	loot	Prayer Wheel
+item	loot	Ram, Portable
+item	loot	Saffron
+item	loot	Salt
+item	loot	Sealing Wax
+item	loot	Sealing Wax
+item	loot	Sheep
+item	loot	Shovel
+item	loot	Shovel
+item	loot	Signal Whistle
+item	loot	Signet Ring
+item	loot	Silk
+item	loot	Silver
+item	loot	Sledgehammer
+item	loot	Small Knife
+item	loot	Small Knife
+item	loot	Soap
+item	loot	Soap
+item	loot	Spellbook
+item	loot	Spikes, Iron
+item	loot	Spyglass
+item	loot	Spyglass
+item	loot	Steel Mirror
+item	loot	Stick of Incense
+item	loot	String
+item	loot	String, 10 ft.
+item	loot	Tent
+item	loot	Tinderbox
+item	loot	Tinderbox
+item	loot	Tinderbox
+item	loot	Tinderbox
+item	loot	Tinderbox
+item	loot	Trinket
+item	loot	Two-Person Tent
+item	loot	Wheat
+item	loot	Whetstone
+item	race	Dragonborn
+item	race	Dragonborn
+item	race	Dwarf
+item	race	Elf
+item	race	Gnome
+item	race	Goliath
+item	race	Half-Elf
+item	race	Half-Orc
+item	race	Halfling
+item	race	High Elf
+item	race	Hill Dwarf
+item	race	Human
+item	race	Human
+item	race	Lightfoot Halfling
+item	race	Orc
+item	race	Rock Gnome
+item	race	Tiefling
+item	race	Tiefling
+item	spell	Acid Arrow
+item	spell	Acid Arrow
+item	spell	Acid Splash
+item	spell	Acid Splash
+item	spell	Aid
+item	spell	Aid
+item	spell	Alarm
+item	spell	Alarm
+item	spell	Alter Self
+item	spell	Alter Self
+item	spell	Animal Friendship
+item	spell	Animal Friendship
+item	spell	Animal Messenger
+item	spell	Animal Messenger
+item	spell	Animal Shapes
+item	spell	Animal Shapes
+item	spell	Animate Dead
+item	spell	Animate Dead
+item	spell	Animate Objects
+item	spell	Animate Objects
+item	spell	Antilife Shell
+item	spell	Antilife Shell
+item	spell	Antimagic Field
+item	spell	Antimagic Field
+item	spell	Antipathy/Sympathy
+item	spell	Antipathy/Sympathy
+item	spell	Arcane Eye
+item	spell	Arcane Eye
+item	spell	Arcane Hand
+item	spell	Arcane Hand
+item	spell	Arcane Lock
+item	spell	Arcane Lock
+item	spell	Arcane Sword
+item	spell	Arcane Sword
+item	spell	Arcane Vigor
+item	spell	Arcanist's Magic Aura
+item	spell	Arcanist's Magic Aura
+item	spell	Astral Projection
+item	spell	Astral Projection
+item	spell	Augury
+item	spell	Augury
+item	spell	Aura of Life
+item	spell	Awaken
+item	spell	Awaken
+item	spell	Bane
+item	spell	Bane
+item	spell	Banishment
+item	spell	Banishment
+item	spell	Barkskin
+item	spell	Barkskin
+item	spell	Beacon of Hope
+item	spell	Beacon of Hope
+item	spell	Befuddlement
+item	spell	Bestow Curse
+item	spell	Bestow Curse
+item	spell	Black Tentacles
+item	spell	Black Tentacles
+item	spell	Blade Barrier
+item	spell	Blade Barrier
+item	spell	Bless
+item	spell	Bless
+item	spell	Blight
+item	spell	Blight
+item	spell	Blindness/Deafness
+item	spell	Blindness/Deafness
+item	spell	Blink
+item	spell	Blink
+item	spell	Blur
+item	spell	Blur
+item	spell	Branding Smite
+item	spell	Burning Hands
+item	spell	Burning Hands
+item	spell	Call Lightning
+item	spell	Call Lightning
+item	spell	Calm Emotions
+item	spell	Calm Emotions
+item	spell	Chain Lightning
+item	spell	Chain Lightning
+item	spell	Charm Monster
+item	spell	Charm Person
+item	spell	Charm Person
+item	spell	Chill Touch
+item	spell	Chill Touch
+item	spell	Chromatic Orb
+item	spell	Circle of Death
+item	spell	Circle of Death
+item	spell	Clairvoyance
+item	spell	Clairvoyance
+item	spell	Clone
+item	spell	Clone
+item	spell	Cloudkill
+item	spell	Cloudkill
+item	spell	Color Spray
+item	spell	Color Spray
+item	spell	Command
+item	spell	Command
+item	spell	Commune
+item	spell	Commune
+item	spell	Commune with Nature
+item	spell	Commune with Nature
+item	spell	Comprehend Languages
+item	spell	Comprehend Languages
+item	spell	Compulsion
+item	spell	Compulsion
+item	spell	Cone of Cold
+item	spell	Cone of Cold
+item	spell	Confusion
+item	spell	Confusion
+item	spell	Conjure Animals
+item	spell	Conjure Animals
+item	spell	Conjure Celestial
+item	spell	Conjure Celestial
+item	spell	Conjure Elemental
+item	spell	Conjure Elemental
+item	spell	Conjure Fey
+item	spell	Conjure Fey
+item	spell	Conjure Minor Elementals
+item	spell	Conjure Minor Elementals
+item	spell	Conjure Woodland Beings
+item	spell	Conjure Woodland Beings
+item	spell	Contact Other Plane
+item	spell	Contact Other Plane
+item	spell	Contagion
+item	spell	Contagion
+item	spell	Contingency
+item	spell	Contingency
+item	spell	Continual Flame
+item	spell	Continual Flame
+item	spell	Control Water
+item	spell	Control Water
+item	spell	Control Weather
+item	spell	Control Weather
+item	spell	Counterspell
+item	spell	Counterspell
+item	spell	Create Food and Water
+item	spell	Create Food and Water
+item	spell	Create Undead
+item	spell	Create Undead
+item	spell	Create or Destroy Water
+item	spell	Create or Destroy Water
+item	spell	Creation
+item	spell	Creation
+item	spell	Cure Wounds
+item	spell	Cure Wounds
+item	spell	Dancing Lights
+item	spell	Dancing Lights
+item	spell	Darkness
+item	spell	Darkness
+item	spell	Darkvision
+item	spell	Darkvision
+item	spell	Daylight
+item	spell	Daylight
+item	spell	Death Ward
+item	spell	Death Ward
+item	spell	Delayed Blast Fireball
+item	spell	Delayed Blast Fireball
+item	spell	Demiplane
+item	spell	Demiplane
+item	spell	Detect Evil and Good
+item	spell	Detect Evil and Good
+item	spell	Detect Magic
+item	spell	Detect Magic
+item	spell	Detect Poison and Disease
+item	spell	Detect Poison and Disease
+item	spell	Detect Thoughts
+item	spell	Detect Thoughts
+item	spell	Dimension Door
+item	spell	Dimension Door
+item	spell	Disguise Self
+item	spell	Disguise Self
+item	spell	Disintegrate
+item	spell	Disintegrate
+item	spell	Dispel Evil and Good
+item	spell	Dispel Evil and Good
+item	spell	Dispel Magic
+item	spell	Dispel Magic
+item	spell	Dissonant Whispers
+item	spell	Divination
+item	spell	Divination
+item	spell	Divine Favor
+item	spell	Divine Favor
+item	spell	Divine Smite
+item	spell	Divine Word
+item	spell	Divine Word
+item	spell	Dominate Beast
+item	spell	Dominate Beast
+item	spell	Dominate Monster
+item	spell	Dominate Monster
+item	spell	Dominate Person
+item	spell	Dominate Person
+item	spell	Dragon's Breath
+item	spell	Dream
+item	spell	Dream
+item	spell	Druidcraft
+item	spell	Druidcraft
+item	spell	Earthquake
+item	spell	Earthquake
+item	spell	Eldritch Blast
+item	spell	Eldritch Blast
+item	spell	Elementalism
+item	spell	Enhance Ability
+item	spell	Enhance Ability
+item	spell	Enlarge/Reduce
+item	spell	Enlarge/Reduce
+item	spell	Ensnaring Strike
+item	spell	Entangle
+item	spell	Entangle
+item	spell	Enthrall
+item	spell	Enthrall
+item	spell	Etherealness
+item	spell	Etherealness
+item	spell	Expeditious Retreat
+item	spell	Expeditious Retreat
+item	spell	Eyebite
+item	spell	Eyebite
+item	spell	Fabricate
+item	spell	Fabricate
+item	spell	Faerie Fire
+item	spell	Faerie Fire
+item	spell	Faithful Hound
+item	spell	Faithful Hound
+item	spell	False Life
+item	spell	False Life
+item	spell	Fear
+item	spell	Fear
+item	spell	Feather Fall
+item	spell	Feather Fall
+item	spell	Feeblemind
+item	spell	Find Familiar
+item	spell	Find Familiar
+item	spell	Find Steed
+item	spell	Find Steed
+item	spell	Find Traps
+item	spell	Find Traps
+item	spell	Find the Path
+item	spell	Find the Path
+item	spell	Finger of Death
+item	spell	Finger of Death
+item	spell	Fire Bolt
+item	spell	Fire Bolt
+item	spell	Fire Shield
+item	spell	Fire Shield
+item	spell	Fire Storm
+item	spell	Fire Storm
+item	spell	Fireball
+item	spell	Fireball
+item	spell	Flame Blade
+item	spell	Flame Blade
+item	spell	Flame Strike
+item	spell	Flame Strike
+item	spell	Flaming Sphere
+item	spell	Flaming Sphere
+item	spell	Flesh to Stone
+item	spell	Flesh to Stone
+item	spell	Floating Disk
+item	spell	Floating Disk
+item	spell	Fly
+item	spell	Fly
+item	spell	Fog Cloud
+item	spell	Fog Cloud
+item	spell	Forbiddance
+item	spell	Forbiddance
+item	spell	Forcecage
+item	spell	Forcecage
+item	spell	Foresight
+item	spell	Foresight
+item	spell	Freedom of Movement
+item	spell	Freedom of Movement
+item	spell	Freezing Sphere
+item	spell	Freezing Sphere
+item	spell	Gaseous Form
+item	spell	Gaseous Form
+item	spell	Gate
+item	spell	Gate
+item	spell	Geas
+item	spell	Geas
+item	spell	Gentle Repose
+item	spell	Gentle Repose
+item	spell	Giant Insect
+item	spell	Giant Insect
+item	spell	Glibness
+item	spell	Glibness
+item	spell	Globe of Invulnerability
+item	spell	Globe of Invulnerability
+item	spell	Glyph of Warding
+item	spell	Glyph of Warding
+item	spell	Goodberry
+item	spell	Goodberry
+item	spell	Grease
+item	spell	Grease
+item	spell	Greater Invisibility
+item	spell	Greater Invisibility
+item	spell	Greater Restoration
+item	spell	Greater Restoration
+item	spell	Guardian of Faith
+item	spell	Guardian of Faith
+item	spell	Guards and Wards
+item	spell	Guards and Wards
+item	spell	Guidance
+item	spell	Guidance
+item	spell	Guiding Bolt
+item	spell	Guiding Bolt
+item	spell	Gust of Wind
+item	spell	Gust of Wind
+item	spell	Hallow
+item	spell	Hallow
+item	spell	Hallucinatory Terrain
+item	spell	Hallucinatory Terrain
+item	spell	Harm
+item	spell	Harm
+item	spell	Haste
+item	spell	Haste
+item	spell	Heal
+item	spell	Heal
+item	spell	Healing Word
+item	spell	Healing Word
+item	spell	Heat Metal
+item	spell	Heat Metal
+item	spell	Hellish Rebuke
+item	spell	Hellish Rebuke
+item	spell	Heroes' Feast
+item	spell	Heroes' Feast
+item	spell	Heroism
+item	spell	Heroism
+item	spell	Hex
+item	spell	Hideous Laughter
+item	spell	Hideous Laughter
+item	spell	Hold Monster
+item	spell	Hold Monster
+item	spell	Hold Person
+item	spell	Hold Person
+item	spell	Holy Aura
+item	spell	Holy Aura
+item	spell	Hunter's Mark
+item	spell	Hunter's Mark
+item	spell	Hypnotic Pattern
+item	spell	Hypnotic Pattern
+item	spell	Ice Knife
+item	spell	Ice Storm
+item	spell	Ice Storm
+item	spell	Identify
+item	spell	Identify
+item	spell	Illusory Script
+item	spell	Illusory Script
+item	spell	Imprisonment
+item	spell	Imprisonment
+item	spell	Incendiary Cloud
+item	spell	Incendiary Cloud
+item	spell	Inflict Wounds
+item	spell	Inflict Wounds
+item	spell	Insect Plague
+item	spell	Insect Plague
+item	spell	Instant Summons
+item	spell	Instant Summons
+item	spell	Invisibility
+item	spell	Invisibility
+item	spell	Irresistible Dance
+item	spell	Irresistible Dance
+item	spell	Jump
+item	spell	Jump
+item	spell	Knock
+item	spell	Knock
+item	spell	Legend Lore
+item	spell	Legend Lore
+item	spell	Lesser Restoration
+item	spell	Lesser Restoration
+item	spell	Levitate
+item	spell	Levitate
+item	spell	Light
+item	spell	Light
+item	spell	Lightning Bolt
+item	spell	Lightning Bolt
+item	spell	Locate Animals or Plants
+item	spell	Locate Animals or Plants
+item	spell	Locate Creature
+item	spell	Locate Creature
+item	spell	Locate Object
+item	spell	Locate Object
+item	spell	Longstrider
+item	spell	Longstrider
+item	spell	Mage Armor
+item	spell	Mage Armor
+item	spell	Mage Hand
+item	spell	Mage Hand
+item	spell	Magic Circle
+item	spell	Magic Circle
+item	spell	Magic Jar
+item	spell	Magic Jar
+item	spell	Magic Missile
+item	spell	Magic Missile
+item	spell	Magic Mouth
+item	spell	Magic Mouth
+item	spell	Magic Weapon
+item	spell	Magic Weapon
+item	spell	Magnificent Mansion
+item	spell	Magnificent Mansion
+item	spell	Major Image
+item	spell	Major Image
+item	spell	Mass Cure Wounds
+item	spell	Mass Cure Wounds
+item	spell	Mass Heal
+item	spell	Mass Heal
+item	spell	Mass Healing Word
+item	spell	Mass Healing Word
+item	spell	Mass Suggestion
+item	spell	Mass Suggestion
+item	spell	Maze
+item	spell	Maze
+item	spell	Meld into Stone
+item	spell	Meld into Stone
+item	spell	Mending
+item	spell	Mending
+item	spell	Message
+item	spell	Message
+item	spell	Meteor Swarm
+item	spell	Meteor Swarm
+item	spell	Mind Blank
+item	spell	Mind Blank
+item	spell	Mind Spike
+item	spell	Minor Illusion
+item	spell	Minor Illusion
+item	spell	Mirage Arcane
+item	spell	Mirage Arcane
+item	spell	Mirror Image
+item	spell	Mirror Image
+item	spell	Mislead
+item	spell	Mislead
+item	spell	Misty Step
+item	spell	Misty Step
+item	spell	Modify Memory
+item	spell	Modify Memory
+item	spell	Moonbeam
+item	spell	Moonbeam
+item	spell	Move Earth
+item	spell	Move Earth
+item	spell	Nondetection
+item	spell	Nondetection
+item	spell	Pass without Trace
+item	spell	Pass without Trace
+item	spell	Passwall
+item	spell	Passwall
+item	spell	Phantasmal Force
+item	spell	Phantasmal Killer
+item	spell	Phantasmal Killer
+item	spell	Phantom Steed
+item	spell	Phantom Steed
+item	spell	Planar Ally
+item	spell	Planar Ally
+item	spell	Planar Binding
+item	spell	Planar Binding
+item	spell	Plane Shift
+item	spell	Plane Shift
+item	spell	Plant Growth
+item	spell	Plant Growth
+item	spell	Poison Spray
+item	spell	Poison Spray
+item	spell	Polymorph
+item	spell	Polymorph
+item	spell	Power Word Heal
+item	spell	Power Word Kill
+item	spell	Power Word Kill
+item	spell	Power Word Stun
+item	spell	Power Word Stun
+item	spell	Prayer of Healing
+item	spell	Prayer of Healing
+item	spell	Prestidigitation
+item	spell	Prestidigitation
+item	spell	Prismatic Spray
+item	spell	Prismatic Spray
+item	spell	Prismatic Wall
+item	spell	Prismatic Wall
+item	spell	Private Sanctum
+item	spell	Private Sanctum
+item	spell	Produce Flame
+item	spell	Produce Flame
+item	spell	Programmed Illusion
+item	spell	Programmed Illusion
+item	spell	Project Image
+item	spell	Project Image
+item	spell	Protection from Energy
+item	spell	Protection from Energy
+item	spell	Protection from Evil and Good
+item	spell	Protection from Evil and Good
+item	spell	Protection from Poison
+item	spell	Protection from Poison
+item	spell	Purify Food and Drink
+item	spell	Purify Food and Drink
+item	spell	Raise Dead
+item	spell	Raise Dead
+item	spell	Ray of Enfeeblement
+item	spell	Ray of Enfeeblement
+item	spell	Ray of Frost
+item	spell	Ray of Frost
+item	spell	Ray of Sickness
+item	spell	Regenerate
+item	spell	Regenerate
+item	spell	Reincarnate
+item	spell	Reincarnate
+item	spell	Remove Curse
+item	spell	Remove Curse
+item	spell	Resilient Sphere
+item	spell	Resilient Sphere
+item	spell	Resistance
+item	spell	Resistance
+item	spell	Resurrection
+item	spell	Resurrection
+item	spell	Reverse Gravity
+item	spell	Reverse Gravity
+item	spell	Revivify
+item	spell	Revivify
+item	spell	Rope Trick
+item	spell	Rope Trick
+item	spell	Sacred Flame
+item	spell	Sacred Flame
+item	spell	Sanctuary
+item	spell	Sanctuary
+item	spell	Scorching Ray
+item	spell	Scorching Ray
+item	spell	Scrying
+item	spell	Scrying
+item	spell	Searing Smite
+item	spell	Secret Chest
+item	spell	Secret Chest
+item	spell	See Invisibility
+item	spell	See Invisibility
+item	spell	Seeming
+item	spell	Seeming
+item	spell	Sending
+item	spell	Sending
+item	spell	Sequester
+item	spell	Sequester
+item	spell	Shapechange
+item	spell	Shapechange
+item	spell	Shatter
+item	spell	Shatter
+item	spell	Shield
+item	spell	Shield
+item	spell	Shield of Faith
+item	spell	Shield of Faith
+item	spell	Shillelagh
+item	spell	Shillelagh
+item	spell	Shining Smite
+item	spell	Shocking Grasp
+item	spell	Shocking Grasp
+item	spell	Silence
+item	spell	Silence
+item	spell	Silent Image
+item	spell	Silent Image
+item	spell	Simulacrum
+item	spell	Simulacrum
+item	spell	Sleep
+item	spell	Sleep
+item	spell	Sleet Storm
+item	spell	Sleet Storm
+item	spell	Slow
+item	spell	Slow
+item	spell	Sorcerous Burst
+item	spell	Spare the Dying
+item	spell	Spare the Dying
+item	spell	Speak with Animals
+item	spell	Speak with Animals
+item	spell	Speak with Dead
+item	spell	Speak with Dead
+item	spell	Speak with Plants
+item	spell	Speak with Plants
+item	spell	Spider Climb
+item	spell	Spider Climb
+item	spell	Spike Growth
+item	spell	Spike Growth
+item	spell	Spirit Guardians
+item	spell	Spirit Guardians
+item	spell	Spiritual Weapon
+item	spell	Spiritual Weapon
+item	spell	Starry Wisp
+item	spell	Stinking Cloud
+item	spell	Stinking Cloud
+item	spell	Stone Shape
+item	spell	Stone Shape
+item	spell	Stoneskin
+item	spell	Stoneskin
+item	spell	Storm of Vengeance
+item	spell	Storm of Vengeance
+item	spell	Suggestion
+item	spell	Suggestion
+item	spell	Summon Dragon
+item	spell	Sunbeam
+item	spell	Sunbeam
+item	spell	Sunburst
+item	spell	Sunburst
+item	spell	Symbol
+item	spell	Symbol
+item	spell	Telekinesis
+item	spell	Telekinesis
+item	spell	Telepathic Bond
+item	spell	Telepathic Bond
+item	spell	Teleport
+item	spell	Teleport
+item	spell	Teleportation Circle
+item	spell	Teleportation Circle
+item	spell	Thaumaturgy
+item	spell	Thaumaturgy
+item	spell	Thunderwave
+item	spell	Thunderwave
+item	spell	Time Stop
+item	spell	Time Stop
+item	spell	Tiny Hut
+item	spell	Tiny Hut
+item	spell	Tongues
+item	spell	Tongues
+item	spell	Transport via Plants
+item	spell	Transport via Plants
+item	spell	Tree Stride
+item	spell	Tree Stride
+item	spell	True Polymorph
+item	spell	True Polymorph
+item	spell	True Resurrection
+item	spell	True Resurrection
+item	spell	True Seeing
+item	spell	True Seeing
+item	spell	True Strike
+item	spell	True Strike
+item	spell	Tsunami
+item	spell	Unseen Servant
+item	spell	Unseen Servant
+item	spell	Vampiric Touch
+item	spell	Vampiric Touch
+item	spell	Vicious Mockery
+item	spell	Vicious Mockery
+item	spell	Vitriolic Sphere
+item	spell	Wall of Fire
+item	spell	Wall of Fire
+item	spell	Wall of Force
+item	spell	Wall of Force
+item	spell	Wall of Ice
+item	spell	Wall of Ice
+item	spell	Wall of Stone
+item	spell	Wall of Stone
+item	spell	Wall of Thorns
+item	spell	Wall of Thorns
+item	spell	Warding Bond
+item	spell	Warding Bond
+item	spell	Water Breathing
+item	spell	Water Breathing
+item	spell	Water Walk
+item	spell	Water Walk
+item	spell	Web
+item	spell	Web
+item	spell	Weird
+item	spell	Weird
+item	spell	Wind Walk
+item	spell	Wind Walk
+item	spell	Wind Wall
+item	spell	Wind Wall
+item	spell	Wish
+item	spell	Wish
+item	spell	Word of Recall
+item	spell	Word of Recall
+item	spell	Zone of Truth
+item	spell	Zone of Truth
+item	subclass	Champion
+item	subclass	Champion
+item	subclass	Circle of the Land
+item	subclass	Circle of the Land
+item	subclass	College of Lore
+item	subclass	College of Lore
+item	subclass	Draconic Bloodline
+item	subclass	Draconic Sorcery
+item	subclass	Evoker
+item	subclass	Fiend Patron
+item	subclass	Hunter
+item	subclass	Hunter
+item	subclass	Life Domain
+item	subclass	Life Domain
+item	subclass	Oath of Devotion
+item	subclass	Oath of Devotion
+item	subclass	Path of the Berserker
+item	subclass	Path of the Berserker
+item	subclass	School of Evocation
+item	subclass	The Fiend
+item	subclass	Thief
+item	subclass	Thief
+item	subclass	Warrior of the Open Hand
+item	subclass	Way of the Open Hand
+item	tool	Alchemist's Supplies
+item	tool	Alchemist's Supplies
+item	tool	Bagpipes
+item	tool	Bagpipes
+item	tool	Brewer's Supplies
+item	tool	Brewer's Supplies
+item	tool	Calligrapher's Supplies
+item	tool	Calligrapher's Supplies
+item	tool	Carpenter's Tools
+item	tool	Carpenter's Tools
+item	tool	Cartographer's Tools
+item	tool	Cartographer's Tools
+item	tool	Chess Set
+item	tool	Cobbler's Tools
+item	tool	Cobbler's Tools
+item	tool	Cook's Utensils
+item	tool	Cook's Utensils
+item	tool	Dice
+item	tool	Dice Set
+item	tool	Disguise Kit
+item	tool	Disguise Kit
+item	tool	Disguise Kit
+item	tool	Dragonchess
+item	tool	Drum
+item	tool	Drum
+item	tool	Dulcimer
+item	tool	Dulcimer
+item	tool	Flute
+item	tool	Flute
+item	tool	Forgery Kit
+item	tool	Forgery Kit
+item	tool	Glassblower's Tools
+item	tool	Glassblower's Tools
+item	tool	Herbalism Kit
+item	tool	Herbalism Kit
+item	tool	Horn
+item	tool	Horn
+item	tool	Jeweler's Tools
+item	tool	Jeweler's Tools
+item	tool	Leatherworker's Tools
+item	tool	Leatherworker's Tools
+item	tool	Lute
+item	tool	Lute
+item	tool	Lyre
+item	tool	Lyre
+item	tool	Mason's Tools
+item	tool	Mason's Tools
+item	tool	Navigator's Tools
+item	tool	Navigator's Tools
+item	tool	Painter's Supplies
+item	tool	Painter's Supplies
+item	tool	Pan Flute
+item	tool	Pan Flute
+item	tool	Playing Cards
+item	tool	Playing Cards Set
+item	tool	Poisoner's Kit
+item	tool	Poisoner's Kit
+item	tool	Potter's Tools
+item	tool	Potter's Tools
+item	tool	Shawm
+item	tool	Shawm
+item	tool	Smith's Tools
+item	tool	Smith's Tools
+item	tool	Thieves' Tools
+item	tool	Thieves' Tools
+item	tool	Three-dragon ante
+item	tool	Tinker's Tools
+item	tool	Tinker's Tools
+item	tool	Viol
+item	tool	Viol
+item	tool	Weaver's Tools
+item	tool	Weaver's Tools
+item	tool	Woodcarver's Tools
+item	tool	Woodcarver's Tools
+item	weapon	Abyssal Glaive
+item	weapon	Arcane Burst
+item	weapon	Attach
+item	weapon	Battleaxe
+item	weapon	Battleaxe
+item	weapon	Battleaxe +1
+item	weapon	Battleaxe +2
+item	weapon	Battleaxe +3
+item	weapon	Beak
+item	weapon	Beaks
+item	weapon	Beard
+item	weapon	Berserker Axe
+item	weapon	Berserker Battleaxe
+item	weapon	Berserker Greataxe
+item	weapon	Berserker Handaxe
+item	weapon	Bite
+item	weapon	Bite
+item	weapon	Bites
+item	weapon	Bladed Arm
+item	weapon	Blowgun
+item	weapon	Blowgun
+item	weapon	Blowgun +1
+item	weapon	Blowgun +2
+item	weapon	Blowgun +3
+item	weapon	Bone Bow
+item	weapon	Bone Cudgel
+item	weapon	Book of Shadows
+item	weapon	Boulder
+item	weapon	Burn
+item	weapon	Burning Hammer
+item	weapon	Chain
+item	weapon	Channel Negative Energy
+item	weapon	Charged Tendril
+item	weapon	Claw
+item	weapon	Clawed Gauntlet
+item	weapon	Claws
+item	weapon	Club
+item	weapon	Club
+item	weapon	Club +1
+item	weapon	Club +2
+item	weapon	Club +3
+item	weapon	Conjured Flame Blade
+item	weapon	Corrupting Touch
+item	weapon	Crush
+item	weapon	Cursed Touch
+item	weapon	Dagger
+item	weapon	Dagger
+item	weapon	Dagger +1
+item	weapon	Dagger +2
+item	weapon	Dagger +3
+item	weapon	Dagger of Venom
+item	weapon	Dagger of Venom
+item	weapon	Dancing Greatsword
+item	weapon	Dancing Longsword
+item	weapon	Dancing Rapier
+item	weapon	Dancing Scimitar
+item	weapon	Dancing Shortsword
+item	weapon	Dancing Sword
+item	weapon	Dart
+item	weapon	Dart
+item	weapon	Dart +1
+item	weapon	Dart +2
+item	weapon	Dart +3
+item	weapon	Defender
+item	weapon	Defender Greatsword
+item	weapon	Defender Longsword
+item	weapon	Defender Rapier
+item	weapon	Defender Scimitar
+item	weapon	Defender Shortsword
+item	weapon	Devilish Claw
+item	weapon	Dissolving Pseudopod
+item	weapon	Dragon Slayer
+item	weapon	Dragon Slayer Greatsword
+item	weapon	Dragon Slayer Longsword
+item	weapon	Dragon Slayer Rapier
+item	weapon	Dragon Slayer Scimitar
+item	weapon	Dragon Slayer Shortsword
+item	weapon	Draining Swipe
+item	weapon	Dwarven Thrower
+item	weapon	Dwarven Thrower
+item	weapon	Eldritch Burst
+item	weapon	Enchanting Bow
+item	weapon	Energy Bow
+item	weapon	Fiendish Touch
+item	weapon	Fiery Bolt
+item	weapon	Fiery Mace
+item	weapon	Fist
+item	weapon	Flail
+item	weapon	Flail
+item	weapon	Flail +1
+item	weapon	Flail +2
+item	weapon	Flail +3
+item	weapon	Flame Spear
+item	weapon	Flame Sword
+item	weapon	Flame Tongue
+item	weapon	Flame Tongue Greatsword
+item	weapon	Flame Tongue Longsword
+item	weapon	Flame Tongue Rapier
+item	weapon	Flame Tongue Scimitar
+item	weapon	Flame Tongue Shortsword
+item	weapon	Flame Whip
+item	weapon	Flying Sword
+item	weapon	Force Bolt
+item	weapon	Foreleg
+item	weapon	Frost Axe
+item	weapon	Frost Brand
+item	weapon	Frost Brand Greatsword
+item	weapon	Frost Brand Longsword
+item	weapon	Frost Brand Rapier
+item	weapon	Frost Brand Scimitar
+item	weapon	Frost Brand Shortsword
+item	weapon	Giant Slayer
+item	weapon	Giant Slayer Battleaxe
+item	weapon	Giant Slayer Greataxe
+item	weapon	Giant Slayer Greatsword
+item	weapon	Giant Slayer Handaxe
+item	weapon	Giant Slayer Longsword
+item	weapon	Giant Slayer Rapier
+item	weapon	Giant Slayer Scimitar
+item	weapon	Giant Slayer Shortsword
+item	weapon	Glaive
+item	weapon	Glaive
+item	weapon	Glaive +1
+item	weapon	Glaive +2
+item	weapon	Glaive +3
+item	weapon	Gore
+item	weapon	Gouge
+item	weapon	Grab
+item	weapon	Great Bow
+item	weapon	Greataxe
+item	weapon	Greataxe
+item	weapon	Greataxe +1
+item	weapon	Greataxe +2
+item	weapon	Greataxe +3
+item	weapon	Greatclub
+item	weapon	Greatclub
+item	weapon	Greatclub +1
+item	weapon	Greatclub +2
+item	weapon	Greatclub +3
+item	weapon	Greatsword
+item	weapon	Greatsword
+item	weapon	Greatsword +1
+item	weapon	Greatsword +2
+item	weapon	Greatsword +3
+item	weapon	Greatsword of Life Stealing
+item	weapon	Greatsword of Sharpness
+item	weapon	Greatsword of Wounding
+item	weapon	Hail of Bark
+item	weapon	Halberd
+item	weapon	Halberd
+item	weapon	Halberd +1
+item	weapon	Halberd +2
+item	weapon	Halberd +3
+item	weapon	Hammer Throw
+item	weapon	Hammer of Thunderbolts
+item	weapon	Hammer of Thunderbolts
+item	weapon	Hand Crossbow
+item	weapon	Hand Crossbow
+item	weapon	Hand Crossbow +1
+item	weapon	Hand Crossbow +2
+item	weapon	Hand Crossbow +3
+item	weapon	Handaxe
+item	weapon	Handaxe
+item	weapon	Handaxe +1
+item	weapon	Handaxe +2
+item	weapon	Handaxe +3
+item	weapon	Harpoon
+item	weapon	Heated Blade
+item	weapon	Heavy Crossbow
+item	weapon	Heavy Crossbow
+item	weapon	Heavy Crossbow +1
+item	weapon	Heavy Crossbow +2
+item	weapon	Heavy Crossbow +3
+item	weapon	Holy Avenger
+item	weapon	Holy Avenger Greatsword
+item	weapon	Holy Avenger Longsword
+item	weapon	Holy Avenger Rapier
+item	weapon	Holy Avenger Scimitar
+item	weapon	Holy Avenger Shortsword
+item	weapon	Holy Mace
+item	weapon	Hooves
+item	weapon	Hurl Flame
+item	weapon	Ice Spear
+item	weapon	Infernal Glaive
+item	weapon	Infernal Sting
+item	weapon	Javelin
+item	weapon	Javelin
+item	weapon	Javelin +1
+item	weapon	Javelin +2
+item	weapon	Javelin +3
+item	weapon	Javelin of Lightning
+item	weapon	Javelin of Lightning
+item	weapon	Lance
+item	weapon	Lance
+item	weapon	Lance +1
+item	weapon	Lance +2
+item	weapon	Lance +3
+item	weapon	Light Crossbow
+item	weapon	Light Crossbow
+item	weapon	Light Crossbow +1
+item	weapon	Light Crossbow +2
+item	weapon	Light Crossbow +3
+item	weapon	Light Hammer
+item	weapon	Light Hammer
+item	weapon	Light Hammer +1
+item	weapon	Light Hammer +2
+item	weapon	Light Hammer +3
+item	weapon	Lightning Blade
+item	weapon	Longbow
+item	weapon	Longbow
+item	weapon	Longbow +1
+item	weapon	Longbow +2
+item	weapon	Longbow +3
+item	weapon	Longsword
+item	weapon	Longsword
+item	weapon	Longsword +1
+item	weapon	Longsword +2
+item	weapon	Longsword +3
+item	weapon	Longsword of Life Stealing
+item	weapon	Longsword of Sharpness
+item	weapon	Longsword of Wounding
+item	weapon	Luck Blade
+item	weapon	Luck Blade Greatsword
+item	weapon	Luck Blade Longsword
+item	weapon	Luck Blade Rapier
+item	weapon	Luck Blade Scimitar
+item	weapon	Luck Blade Shortsword
+item	weapon	Mace
+item	weapon	Mace
+item	weapon	Mace +1
+item	weapon	Mace +2
+item	weapon	Mace +3
+item	weapon	Mace of Disruption
+item	weapon	Mace of Disruption
+item	weapon	Mace of Smiting
+item	weapon	Mace of Smiting
+item	weapon	Mace of Terror
+item	weapon	Mace of Terror
+item	weapon	Maul
+item	weapon	Maul
+item	weapon	Maul +1
+item	weapon	Maul +2
+item	weapon	Maul +3
+item	weapon	Morningstar
+item	weapon	Morningstar
+item	weapon	Morningstar +1
+item	weapon	Morningstar +2
+item	weapon	Morningstar +3
+item	weapon	Musket
+item	weapon	Necrotic Bow
+item	weapon	Necrotic Ray
+item	weapon	Necrotic Sword
+item	weapon	Needle Sword
+item	weapon	Net
+item	weapon	Net +1
+item	weapon	Net +2
+item	weapon	Net +3
+item	weapon	Nightmare Ray
+item	weapon	Nine Lives Stealer
+item	weapon	Nine Lives Stealer Greatsword
+item	weapon	Nine Lives Stealer Longsword
+item	weapon	Nine Lives Stealer Rapier
+item	weapon	Nine Lives Stealer Scimitar
+item	weapon	Nine Lives Stealer Shortsword
+item	weapon	Oathbow
+item	weapon	Oathbow
+item	weapon	Ocean Spear
+item	weapon	Pact Blade
+item	weapon	Paralyzing Touch
+item	weapon	Petrifying Bite
+item	weapon	Pike
+item	weapon	Pike
+item	weapon	Pike +1
+item	weapon	Pike +2
+item	weapon	Pike +3
+item	weapon	Pincer
+item	weapon	Pistol
+item	weapon	Poison Burst
+item	weapon	Poison Ray
+item	weapon	Proboscis
+item	weapon	Pseudopod
+item	weapon	Quarterstaff
+item	weapon	Quarterstaff
+item	weapon	Quarterstaff +1
+item	weapon	Quarterstaff +2
+item	weapon	Quarterstaff +3
+item	weapon	Quarterstaff of the Acrobat
+item	weapon	Radiant Flame
+item	weapon	Radiant Horn
+item	weapon	Radiant Sword
+item	weapon	Rake
+item	weapon	Ram
+item	weapon	Rapier
+item	weapon	Rapier
+item	weapon	Rapier +1
+item	weapon	Rapier +2
+item	weapon	Rapier +3
+item	weapon	Rapier of Life Stealing
+item	weapon	Rapier of Wounding
+item	weapon	Rend
+item	weapon	Restless Touch
+item	weapon	Ritual Sickle
+item	weapon	Rock
+item	weapon	Rock Launch
+item	weapon	Rod of Lordly Might
+item	weapon	Rotting Fist
+item	weapon	Rotting Touch
+item	weapon	Scimitar
+item	weapon	Scimitar
+item	weapon	Scimitar +1
+item	weapon	Scimitar +2
+item	weapon	Scimitar +3
+item	weapon	Scimitar of Life Stealing
+item	weapon	Scimitar of Sharpness
+item	weapon	Scimitar of Speed
+item	weapon	Scimitar of Speed
+item	weapon	Scimitar of Wounding
+item	weapon	Scratch
+item	weapon	Searing Fork
+item	weapon	Shock
+item	weapon	Shortbow
+item	weapon	Shortbow
+item	weapon	Shortbow +1
+item	weapon	Shortbow +2
+item	weapon	Shortbow +3
+item	weapon	Shortsword
+item	weapon	Shortsword
+item	weapon	Shortsword +1
+item	weapon	Shortsword +2
+item	weapon	Shortsword +3
+item	weapon	Shortsword of Life Stealing
+item	weapon	Shortsword of Wounding
+item	weapon	Shred
+item	weapon	Sickle
+item	weapon	Sickle
+item	weapon	Sickle +1
+item	weapon	Sickle +2
+item	weapon	Sickle +3
+item	weapon	Slam
+item	weapon	Slash
+item	weapon	Sling
+item	weapon	Sling
+item	weapon	Sling +1
+item	weapon	Sling +2
+item	weapon	Sling +3
+item	weapon	Smother
+item	weapon	Snake Hair
+item	weapon	Spear
+item	weapon	Spear
+item	weapon	Spear +1
+item	weapon	Spear +2
+item	weapon	Spear +3
+item	weapon	Staff
+item	weapon	Staff
+item	weapon	Staff of Charming
+item	weapon	Staff of Charming
+item	weapon	Staff of Fire
+item	weapon	Staff of Fire
+item	weapon	Staff of Frost
+item	weapon	Staff of Frost
+item	weapon	Staff of Healing
+item	weapon	Staff of Healing
+item	weapon	Staff of Power
+item	weapon	Staff of Power
+item	weapon	Staff of Striking
+item	weapon	Staff of Striking
+item	weapon	Staff of Swarming Insects
+item	weapon	Staff of Swarming Insects
+item	weapon	Staff of Thunder and Lightning
+item	weapon	Staff of Thunder and Lightning
+item	weapon	Staff of Withering
+item	weapon	Staff of Withering
+item	weapon	Staff of the Magi
+item	weapon	Staff of the Magi
+item	weapon	Staff of the Python
+item	weapon	Staff of the Python
+item	weapon	Staff of the Woodlands
+item	weapon	Staff of the Woodlands
+item	weapon	Sting
+item	weapon	Stone Club
+item	weapon	Storm Blade
+item	weapon	Storm Sword
+item	weapon	Sun Blade
+item	weapon	Sun Blade
+item	weapon	Swarm of Grasping Hands
+item	weapon	Sword of Life Stealing
+item	weapon	Sword of Sharpness
+item	weapon	Sword of Wounding
+item	weapon	Tail
+item	weapon	Tail Spike
+item	weapon	Tail Stinger
+item	weapon	Talons
+item	weapon	Tentacle
+item	weapon	Tentacles
+item	weapon	Thorn Burst
+item	weapon	Thunderbolt
+item	weapon	Thundercloud
+item	weapon	Thunderous Greatclub
+item	weapon	Thunderous Mace
+item	weapon	Thunderous Slam
+item	weapon	Touch
+item	weapon	Trash Lob
+item	weapon	Tree Club
+item	weapon	Trident
+item	weapon	Trident
+item	weapon	Trident +1
+item	weapon	Trident +2
+item	weapon	Trident +3
+item	weapon	Trident of Fish Command
+item	weapon	Trident of Fish Command
+item	weapon	Umbral Dagger
+item	weapon	Unarmed Strike
+item	weapon	Unarmed Strike
+item	weapon	Unarmed Strike
+item	weapon	Unarmed Strike
+item	weapon	Verdant Wisp
+item	weapon	Vicious Battleaxe
+item	weapon	Vicious Blowgun
+item	weapon	Vicious Club
+item	weapon	Vicious Dagger
+item	weapon	Vicious Dart
+item	weapon	Vicious Flail
+item	weapon	Vicious Glaive
+item	weapon	Vicious Greataxe
+item	weapon	Vicious Greatclub
+item	weapon	Vicious Greatsword
+item	weapon	Vicious Halberd
+item	weapon	Vicious Hand Crossbow
+item	weapon	Vicious Handaxe
+item	weapon	Vicious Heavy Crossbow
+item	weapon	Vicious Javelin
+item	weapon	Vicious Lance
+item	weapon	Vicious Light Crossbow
+item	weapon	Vicious Light Hammer
+item	weapon	Vicious Longbow
+item	weapon	Vicious Longsword
+item	weapon	Vicious Mace
+item	weapon	Vicious Maul
+item	weapon	Vicious Morningstar
+item	weapon	Vicious Pike
+item	weapon	Vicious Quarterstaff
+item	weapon	Vicious Rapier
+item	weapon	Vicious Scimitar
+item	weapon	Vicious Shortbow
+item	weapon	Vicious Shortsword
+item	weapon	Vicious Sickle
+item	weapon	Vicious Sling
+item	weapon	Vicious Spear
+item	weapon	Vicious Trident
+item	weapon	Vicious War Pick
+item	weapon	Vicious Warhammer
+item	weapon	Vicious Weapon
+item	weapon	Vicious Whip
+item	weapon	Vile Slime
+item	weapon	Vine Lash
+item	weapon	Vine Staff
+item	weapon	Vorpal Greatsword
+item	weapon	Vorpal Longsword
+item	weapon	Vorpal Scimitar
+item	weapon	Vorpal Sword
+item	weapon	War Pick
+item	weapon	War Pick
+item	weapon	War Pick +1
+item	weapon	War Pick +2
+item	weapon	War Pick +3
+item	weapon	Warhammer
+item	weapon	Warhammer
+item	weapon	Warhammer +1
+item	weapon	Warhammer +2
+item	weapon	Warhammer +3
+item	weapon	Weapon of Warning
+item	weapon	Weapon, +1, +2, or +3
+item	weapon	Whip
+item	weapon	Whip
+item	weapon	Whip +1
+item	weapon	Whip +2
+item	weapon	Whip +3
+item	weapon	Wind Swipe
+item	weapon	Withering Sword
+item	weapon	Withering Touch
+item	weapon	Wooden Staff
+item	weapon	Wooden staff
+# Contém material do System Reference Document 5.1 e do System Reference Document 5.2, da Wizards of the Coast LLC, sob a licença Creative Commons Attribution 4.0. Textos e fichas preparados pelo projeto dnd5e para Foundry VTT (licença MIT).

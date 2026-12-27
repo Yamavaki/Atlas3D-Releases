@@ -1,0 +1,1535 @@
+# ficha ou item, tipo, nome
+ficha	npc	Andarilho Obsidiano
+ficha	npc	Anomalia da Arte
+ficha	npc	Aranha Dente de Leão
+ficha	npc	Bestial
+ficha	npc	Capélia
+ficha	npc	Cavaleiro Bestial
+ficha	npc	Cavaleiro Gigante
+ficha	npc	Cavaleiro Maldito
+ficha	npc	Cavaleiro Santo
+ficha	npc	Cavaleiro do Relicário
+ficha	npc	Cavaleiro do Vale
+ficha	npc	Cobra Branca
+ficha	npc	Comandante Guyle
+ficha	npc	Emissário Celestial
+ficha	npc	Fera Espiritual
+ficha	npc	Garuda
+ficha	npc	Gilgash
+ficha	npc	Irmã Parasita
+ficha	npc	Javatusco
+ficha	npc	Lobo Cinzento
+ficha	npc	Manequim
+ficha	npc	Mao Nyx
+ficha	npc	O Órfão
+ficha	npc	Quase Apagados
+ficha	npc	Urso Marrom
+ficha	npc	Vorax Famintus
+item	arma	Adaga
+item	arma	Adaga da Língua Bífida
+item	arma	Arco
+item	arma	Arco
+item	arma	Arco do Suspiro
+item	arma	Arma (Marcar o Alvo)
+item	arma	Arma Improvisada
+item	arma	Arma Leve
+item	arma	Arma Leve (Técnica Suja + Lâmina Corrupta)
+item	arma	Arma Leve (Técnica Suja)
+item	arma	Arma Média
+item	arma	Arma Pesada
+item	arma	Arma Pesada (Golpe Decisivo)
+item	arma	Arma de Alcance (Lança/Glaive)
+item	arma	Arma de Fogo
+item	arma	Arma de Fogo
+item	arma	Arma à Distância (Disparo Carregado)
+item	arma	Arpão do Pescador Cego
+item	arma	Besta
+item	arma	Besta
+item	arma	Besta do Caçador de Sombras
+item	arma	Besta do Ponto Cego
+item	arma	Cajado do Bosque Desperto
+item	arma	Cajado do Horizonte Calmo
+item	arma	Cajado do Redemoinho
+item	arma	Catalisador (Gariart)
+item	arma	Cetro das Sete Tempestades
+item	arma	Chicote de Hera
+item	arma	Corrente do Carrasco Rubro
+item	arma	Espada
+item	arma	Espada do Oceano
+item	arma	Estilete de Ametista
+item	arma	Foice do Jardineiro
+item	arma	Garras/Presas
+item	arma	Gládio do Último Vermelho
+item	arma	Grimório do Labirinto
+item	arma	Indestrutível (espada)
+item	arma	Lança
+item	arma	Lança da Guarda Alva
+item	arma	Lança do Broto
+item	arma	Lança do Juízo Dourado
+item	arma	Lança do Trovão
+item	arma	Leque do Vendaval
+item	arma	Lâmina Sangria
+item	arma	Lâmina da Última Ceia
+item	arma	Lâmina do Cavaleiro Bestial
+item	arma	Machadinha do Açougueiro Ruivo
+item	arma	Machado da Fúria Rubra
+item	arma	Marreta do Aríete
+item	arma	Martelo da Sentença
+item	arma	Martelo de Guerra
+item	arma	Martelo do Veredito
+item	arma	Maça do Arauto
+item	arma	Patada (Guardião)
+item	arma	Pistola do Relâmpago
+item	arma	Presa do Lobo
+item	arma	Rajada Luminosa (Espírito)
+item	arma	Ravedria
+item	arma	Seiva da Primeira Árvore
+item	arma	Soqueira do Primeiro Soco
+item	arma	Varinha
+item	arma	[Fora de uso] Arma Incendiada (Fogo Divino)
+item	arma	Âncora do Naufrágio
+item	armadura	Amuleto Mono
+item	armadura	Amuleto da Esgrima Arcana
+item	armadura	Amuleto da Lei Alva
+item	armadura	Amuleto da Moeda Torta
+item	armadura	Amuleto das Mãos Dadas
+item	armadura	Amuleto de Bronze
+item	armadura	Amuleto de Jade
+item	armadura	Amuleto de Ouro Puro
+item	armadura	Amuleto do Juramento
+item	armadura	Amuleto do Olho do Oceano
+item	armadura	Amuleto do Performante Delicado
+item	armadura	Amuleto do Prisma Menor
+item	armadura	Amuleto do Vizir
+item	armadura	Amuleto dos Espinhos Floridos
+item	armadura	Anel da Gota Serena
+item	armadura	Anel do Coração em Chamas
+item	armadura	Anel do Espelho Partido
+item	armadura	Anel do Olhar Curioso
+item	armadura	Anel do Pigmento Vivo
+item	armadura	Anel do Primeiro Afeto
+item	armadura	Anel do Silêncio Final
+item	armadura	Apito do Vigia
+item	armadura	Asas de Pétala
+item	armadura	Badalar Eminente
+item	armadura	Botas Simples
+item	armadura	Botas Simples
+item	armadura	Botas da Valsa Eterna
+item	armadura	Botas do Mensageiro Alado
+item	armadura	Brinco da Centelha
+item	armadura	Brinco da Lua Afogada
+item	armadura	Brinco de Quartzo Rosa
+item	armadura	Brinco de Semente
+item	armadura	Brinco do Sussurro Púrpura
+item	armadura	Brinco do Vazio
+item	armadura	Capa Reforçada
+item	armadura	Capa Reforçada
+item	armadura	Capa Simples
+item	armadura	Capa Simples
+item	armadura	Capelo de Fantine
+item	armadura	Concha da Maré Baixa
+item	armadura	Coração de Brasa do Fronte
+item	armadura	Coroa da Boa Estrela
+item	armadura	Cota Reforçada
+item	armadura	Cota Reforçada
+item	armadura	Cota Simples
+item	armadura	Cota Simples
+item	armadura	Cota da Casca Antiga
+item	armadura	Couraça do Abismo
+item	armadura	Couraça do Velho Carvalho
+item	armadura	Couro Reforçado
+item	armadura	Couro Reforçado
+item	armadura	Couro Simples
+item	armadura	Couro Simples
+item	armadura	Escudo Grande
+item	armadura	Escudo Grande (Pesado)
+item	armadura	Escudo Médio
+item	armadura	Escudo Médio
+item	armadura	Escudo Simples
+item	armadura	Escudo Simples (Leve)
+item	armadura	Escudo da Ressaca
+item	armadura	Escudo da Viúva
+item	armadura	Escudo do Eclipse
+item	armadura	Escudo do Escudeiro
+item	armadura	Estandarte da Vigília
+item	armadura	Fita de Seda Voadora
+item	armadura	Gargantilha de Pregos
+item	armadura	Gibão do Sobrevivente
+item	armadura	Grevas Reforçadas
+item	armadura	Grevas Reforçadas
+item	armadura	Grevas do Passo Firme
+item	armadura	Lente do Curioso
+item	armadura	Maleta do Inventor
+item	armadura	Manoplas do Inventor
+item	armadura	Manto Cerimonial
+item	armadura	Manto Cerimonial
+item	armadura	Manto da Sombra Paciente
+item	armadura	Manto das Correntes Frias
+item	armadura	Manto do Abismo Calmo
+item	armadura	Moeda do Apostador
+item	armadura	Máscara das Mil Caras
+item	armadura	Pingente do Reencontro
+item	armadura	Placa Reforçada
+item	armadura	Placa Reforçada
+item	armadura	Placa Simples
+item	armadura	Placa Simples
+item	armadura	Raiz de Bolso
+item	armadura	Robe Simples
+item	armadura	Robe Simples
+item	armadura	Sapatos do Performante
+item	armadura	Égide Imaculada
+item	classe	Caçador
+item	classe	Druida
+item	classe	Empíreo
+item	classe	Guerreiro
+item	classe	Inventor
+item	classe	Ladino
+item	classe	Mago
+item	classe	Místico
+item	classe	Sacerdote
+item	condicao	Abrir Espaço
+item	condicao	Adormecido
+item	condicao	Adrenalina Cheia
+item	condicao	Agigantado
+item	condicao	Alvejado
+item	condicao	Amaldiçoado (Chamas Negras)
+item	condicao	Ambidestria: ataque no bloqueio
+item	condicao	Amedrontado
+item	condicao	Amparado
+item	condicao	Anjo Revelado
+item	condicao	Anjo Revelado (voo)
+item	condicao	Aposta
+item	condicao	Arma Divina
+item	condicao	Arma Imbuída
+item	condicao	Arte Divina (dano máximo)
+item	condicao	Aríete
+item	condicao	Ataque Combinado
+item	condicao	Atordoado
+item	condicao	Avanço Coordenado
+item	condicao	Aviso
+item	condicao	Beber a Seiva
+item	condicao	Benção do Bronze
+item	condicao	Boa Estrela
+item	condicao	Bobina Carregada
+item	condicao	Bomba Elétrica
+item	condicao	Botas: Couraça
+item	condicao	Botas: Garras de Escalada
+item	condicao	Botas: Impulso
+item	condicao	Botas: Passos Largos
+item	condicao	Botas: Voo
+item	condicao	Botas: Âncora
+item	condicao	Bote
+item	condicao	Brilhos Descontrolados (Garuda)
+item	condicao	Bênção
+item	condicao	Calcificando
+item	condicao	Caminho Rompido
+item	condicao	Cara ou Coroa
+item	condicao	Carga Residual
+item	condicao	Carga Total
+item	condicao	Carne Inflamada
+item	condicao	Cascata de Flores
+item	condicao	Casulo (Aranha Dente de Leão)
+item	condicao	Caído
+item	condicao	Cego
+item	condicao	Cego (Bomba de Tinta)
+item	condicao	Centelha
+item	condicao	Cercado
+item	condicao	Cercado pela Horda
+item	condicao	Chamas Negras (arma)
+item	condicao	Chuva Infinita (aliado)
+item	condicao	Cobaia Perfeita
+item	condicao	Composto Refinado
+item	condicao	Confiscado: Ataque
+item	condicao	Confiscado: Bloqueio
+item	condicao	Confiscado: Esquiva
+item	condicao	Confiscado: Movimento
+item	condicao	Congelando
+item	condicao	Conspirado
+item	condicao	Constrito
+item	condicao	Contra-corrente
+item	condicao	Coroa de Espinhos
+item	condicao	Corroído
+item	condicao	Corte Escarlate
+item	condicao	Couro Endurecido pela Dor
+item	condicao	Crescimento
+item	condicao	Debilitado
+item	condicao	Defesa Arcana
+item	condicao	Deflexão Áurea
+item	condicao	Dependência Alquímica
+item	condicao	Desacordado
+item	condicao	Desarmado
+item	condicao	Desestabilizado
+item	condicao	Desnorteado
+item	condicao	Diminuído
+item	condicao	Disparada
+item	condicao	Druidismo: Abundância
+item	condicao	Druidismo: Lagoa
+item	condicao	Dádiva Ofensiva
+item	condicao	Eclipse
+item	condicao	Eco do Ideograma
+item	condicao	Eletrificado
+item	condicao	Eletrizado
+item	condicao	Embalo
+item	condicao	Empoderamento Estelar
+item	condicao	Emudecido
+item	condicao	Encantado
+item	condicao	Enfurecido
+item	condicao	Enfurecido (Javatusco)
+item	condicao	Engolido
+item	condicao	Enraizar
+item	condicao	Envenenamento
+item	condicao	Erva de Gato
+item	condicao	Escrituras Sagradas (ativa)
+item	condicao	Esgotado
+item	condicao	Espadas de Cristal Boreal
+item	condicao	Esporos Venenosos
+item	condicao	Estudado
+item	condicao	Estudar
+item	condicao	Exilado no Vazio
+item	condicao	Exposto
+item	condicao	Facilidade (Próximo Ataque)
+item	condicao	Faiscante
+item	condicao	Fascinado
+item	condicao	Fel de Quimera
+item	condicao	Fenda na Aura
+item	condicao	Fervor
+item	condicao	Fervor do Séquito
+item	condicao	Filomena
+item	condicao	Flecha Lânguida
+item	condicao	Fome Saciada (Gilgash)
+item	condicao	Forma Blindada
+item	condicao	Forma Encouraçada
+item	condicao	Forma Lunar
+item	condicao	Forma de Bestiário
+item	condicao	Forma de Fera
+item	condicao	Forma de Névoa
+item	condicao	Forma do Espírito
+item	condicao	Forma do Guardião
+item	condicao	Forma do Predador
+item	condicao	Fortitudo
+item	condicao	Força da Natureza: Fúria
+item	condicao	Força da Natureza: Resiliência
+item	condicao	Força da Natureza: Sabedoria
+item	condicao	Fragmentado
+item	condicao	Frasco: Crescimento
+item	condicao	Frasco: Força Rubra
+item	condicao	Frasco: Mente Rubra
+item	condicao	Frasco: Passos Leves
+item	condicao	Frasco: Pele Dura
+item	condicao	Fresta
+item	condicao	Fúria
+item	condicao	Fúria Bestial
+item	condicao	Fúria Cega
+item	condicao	Gatilho Rápido (pronto)
+item	condicao	Golpe Furtivo
+item	condicao	Golpe da Corrente
+item	condicao	Guardado
+item	condicao	Hemorragia
+item	condicao	Hesitante
+item	condicao	Hipotermia
+item	condicao	Icor Ácido
+item	condicao	Incendiar
+item	condicao	Incentivo
+item	condicao	Incorpóreo
+item	condicao	Infestado
+item	condicao	Infusão Floral
+item	condicao	Inspirado
+item	condicao	Inspirado pelo Estandarte
+item	condicao	Inspiração Genial
+item	condicao	Instinto de Sobrevivência
+item	condicao	Inundação Espiritual
+item	condicao	Invisível
+item	condicao	Invisível (Predador)
+item	condicao	Invisível no Caos
+item	condicao	Isca do Caos
+item	condicao	JackPot!
+item	condicao	Julgado (Julgamento Dourado)
+item	condicao	Juramento
+item	condicao	Juramento da Espada
+item	condicao	Juramento da Guarda
+item	condicao	Juramento da Honra
+item	condicao	Juízo
+item	condicao	Labirinto
+item	condicao	Lei Alva
+item	condicao	Lerdeza
+item	condicao	Levitando
+item	condicao	Loucura
+item	condicao	Luto Erguido
+item	condicao	Lótus Sombrio
+item	condicao	Maldição Ativa
+item	condicao	Maldição do Lobo
+item	condicao	Mancha
+item	condicao	Manipular a Verdade
+item	condicao	Manutenção do Prisma: +1 de Destino
+item	condicao	Marca Cronometrada
+item	condicao	Marca do Algoz
+item	condicao	Marcado (Marcar a Presa)
+item	condicao	Marcado (Ponto Fraco)
+item	condicao	Marcado (Veredito)
+item	condicao	Marcado pela Epigrafia da Morte
+item	condicao	Marcado pelas Palavras de Silêncio
+item	condicao	Marcado pelo Caçador
+item	condicao	Maré Gélida
+item	condicao	Massa Rarefeita
+item	condicao	Milagre: A Cura das Chagas
+item	condicao	Milagre: Anjo da Guarda
+item	condicao	Milagre: Arrebatamento
+item	condicao	Molhado
+item	condicao	Monóculo Ajustado
+item	condicao	Motivado
+item	condicao	Máscara de Bronze
+item	condicao	Mãos Dadas
+item	condicao	Ninguém Passa
+item	condicao	Olhos Malignos
+item	condicao	Oração da Vida (Vita)
+item	condicao	Oração do Nascimento (Origo)
+item	condicao	Oração do Prisma (Prismats)
+item	condicao	Otaki: Restauração fortalecida
+item	condicao	Palavra
+item	condicao	Paralisado
+item	condicao	Passo para o Futuro
+item	condicao	Pavor
+item	condicao	Penumbra
+item	condicao	Perfume Doce
+item	condicao	Perfume de Flores
+item	condicao	Pigmento Vivo
+item	condicao	Pintura Azul
+item	condicao	Pintura: Laranja (Crítico)
+item	condicao	Pintura: Rosa (Movimento)
+item	condicao	Pintura: Verde (Redução de Dano)
+item	condicao	Pintura: Vermelho (Poder de Ataque)
+item	condicao	Pintura: Vermelho (Poder de Magia)
+item	condicao	Poda Venenosa
+item	condicao	Poesia Ghurua: Aroma de Licor
+item	condicao	Poesia Ghurua: Chuva Infinita
+item	condicao	Poesia Ghurua: Véu das Brumas
+item	condicao	Poesia Lunar
+item	condicao	Poesia da Espada
+item	condicao	Polimorfizado
+item	condicao	Ponto Cego
+item	condicao	Ponto de Pintura
+item	condicao	Postura Etérea
+item	condicao	Postura Imprudente
+item	condicao	Postura Longa
+item	condicao	Postura Muralha
+item	condicao	Potência Elétrica
+item	condicao	Preparado
+item	condicao	Preso no Nariz (Gilgash)
+item	condicao	Preso/Agarrado
+item	condicao	Preso/Agarrado (Raízes)
+item	condicao	Proclamação
+item	condicao	Profusão Ousada
+item	condicao	Profusão Ousada Elevada
+item	condicao	Profusão Retraída
+item	condicao	Profusão Retraída Elevada
+item	condicao	Provocado
+item	condicao	Putrefato
+item	condicao	Pânico
+item	condicao	Queimando
+item	condicao	Recarga em Marcha
+item	condicao	Recuo Pós-Golpe
+item	condicao	Reflexo Partido
+item	condicao	Ressaca
+item	condicao	Retardado
+item	condicao	Ridicularizado
+item	condicao	Rugido Soberano
+item	condicao	Salto Etéreo
+item	condicao	Sangramento
+item	condicao	Sangria
+item	condicao	Sangue Fervente
+item	condicao	Sangue-Negro
+item	condicao	Santificado
+item	condicao	Santuário Selvagem
+item	condicao	Se Alimentar do Negativo
+item	condicao	Segunda Fase
+item	condicao	Selo de Firmeza
+item	condicao	Selo de Supressão
+item	condicao	Semblante do Delírio
+item	condicao	Semblante do Peso
+item	condicao	Semblante do Terror
+item	condicao	Sentenciado
+item	condicao	Sentença
+item	condicao	Sob Comando
+item	condicao	Sob Costurar a Vida
+item	condicao	Sob a Chuva Infinita
+item	condicao	Sob o Véu das Brumas
+item	condicao	Sonolento
+item	condicao	Sufocando
+item	condicao	Suprema Autoridade
+item	condicao	Talho Faminto
+item	condicao	Terra Mágica
+item	condicao	Tinta Alva (Espírito)
+item	condicao	Tinta Alva (Poder de Ataque)
+item	condicao	Tinta Alva (Poder de Magia)
+item	condicao	Tinta Alva (Vitalidade)
+item	condicao	Tinta Anil
+item	condicao	Tinta Celestial
+item	condicao	Tinta Celestial (Bônus de Dano)
+item	condicao	Tinta Negra
+item	condicao	Tinta Rubra (Poder de Ataque)
+item	condicao	Tinta Rubra (Poder de Magia)
+item	condicao	Tinta Rósea
+item	condicao	Tinta Verdejante
+item	condicao	Tinta Violeta (Agilidade)
+item	condicao	Tinta Violeta (Destino)
+item	condicao	Tinta Violeta (Estamina)
+item	condicao	Tinta Violeta (Força)
+item	condicao	Tinta Violeta (Inteligência)
+item	condicao	Tinta do Vazio
+item	condicao	Tinta Áurea
+item	condicao	Traço Etéreo
+item	condicao	Troféu de Caça
+item	condicao	Troféu: +1 de Dano
+item	condicao	Troféu: +1 de Defesa
+item	condicao	Troféu: +1 de Estamina Máxima
+item	condicao	Trovão
+item	condicao	Trovão do Abismo
+item	condicao	Uivo do Bestial
+item	condicao	Vendaval
+item	condicao	Veneno Bestial
+item	condicao	Veneno de Enfraquecimento
+item	condicao	Veneno de Serpente Pálida
+item	condicao	Vida Máxima Queimada
+item	condicao	Vida Máxima Reduzida (Redemptio)
+item	condicao	Vigília
+item	condicao	Vinculado pela Dor
+item	condicao	Virtude da Água
+item	condicao	Vontade Fortalecida
+item	condicao	Véu das Brumas (aliado)
+item	condicao	Zênite Lunar
+item	condicao	[Fora de uso] Forma Arauto Lunar
+item	condicao	[Fora de uso] Forma Senhor da Floresta
+item	condicao	[Fora de uso] Forma Sábio dos Matos
+item	condicao	[Fora de uso] Jardim das Flores Silvestres
+item	condicao	[Fora de uso] Temporada de Crescimento
+item	condicao	Égide
+item	condicao	Óleo de Lâmina (na arma)
+item	condicao	Óleo de Lâmina Prismático (na arma)
+item	condicao	Óleo de Lâmina Refinado (na arma)
+item	condicao	Óleo de Lâmina Simples (na arma)
+item	condicao	Óleo de Lâmina Superior (na arma)
+item	condicao	Última Ceia
+item	consumivel	Bilhete Amassado
+item	consumivel	Bomba de Tinta
+item	consumivel	Caderno da Lia
+item	consumivel	Carta Lacrada da Condessa
+item	consumivel	Cartaz: Aviso (Clássico)
+item	consumivel	Cartaz: Aviso (Cyberpunk)
+item	consumivel	Cartaz: Aviso (Moderno)
+item	consumivel	Cartaz: Desaparecido (Clássico)
+item	consumivel	Cartaz: Desaparecido (Cyberpunk)
+item	consumivel	Cartaz: Desaparecido (Moderno)
+item	consumivel	Cartaz: Evento (Clássico)
+item	consumivel	Cartaz: Evento (Cyberpunk)
+item	consumivel	Cartaz: Evento (Moderno)
+item	consumivel	Cartaz: Missão (Clássico)
+item	consumivel	Cartaz: Missão (Cyberpunk)
+item	consumivel	Cartaz: Missão (Moderno)
+item	consumivel	Cartaz: Procurado (Clássico)
+item	consumivel	Cartaz: Procurado (Cyberpunk)
+item	consumivel	Cartaz: Procurado (Moderno)
+item	consumivel	Cartaz: Recompensa (Clássico)
+item	consumivel	Cartaz: Recompensa (Cyberpunk)
+item	consumivel	Cartaz: Recompensa (Moderno)
+item	consumivel	Celular da Mira
+item	consumivel	Chave de Ferro
+item	consumivel	Comunicador do Vash
+item	consumivel	Crachá do Detetive
+item	consumivel	Diário de Viagem
+item	consumivel	Essência de Mana
+item	consumivel	Essência de Mana Maior
+item	consumivel	Essência de Mana Menor
+item	consumivel	Fel de Quimera
+item	consumivel	Flecha
+item	consumivel	Florins
+item	consumivel	Frasco: Fel de Quimera
+item	consumivel	Frasco: Icor Ácido
+item	consumivel	Frasco: Lótus Sombrio
+item	consumivel	Frasco: Sangue-Negro
+item	consumivel	Frasco: Tinta do Vazio
+item	consumivel	Frasco: Veneno de Serpente Pálida
+item	consumivel	Icor Ácido
+item	consumivel	Lótus Sombrio
+item	consumivel	Memorando Interno
+item	consumivel	Munição
+item	consumivel	Munição (20 unid.)
+item	consumivel	Nota Holográfica
+item	consumivel	Pergaminho: Bola de Fogo
+item	consumivel	Pigmento Azul (qualidade 1)
+item	consumivel	Pigmento Azul (qualidade 2)
+item	consumivel	Pigmento Azul (qualidade 3)
+item	consumivel	Pigmento Branco (qualidade 1)
+item	consumivel	Pigmento Branco (qualidade 2)
+item	consumivel	Pigmento Branco (qualidade 3)
+item	consumivel	Pigmento Dourado (qualidade 1)
+item	consumivel	Pigmento Dourado (qualidade 2)
+item	consumivel	Pigmento Dourado (qualidade 3)
+item	consumivel	Pigmento Falso
+item	consumivel	Pigmento Preto (qualidade 1)
+item	consumivel	Pigmento Preto (qualidade 2)
+item	consumivel	Pigmento Preto (qualidade 3)
+item	consumivel	Pigmento Rosa (qualidade 1)
+item	consumivel	Pigmento Rosa (qualidade 2)
+item	consumivel	Pigmento Rosa (qualidade 3)
+item	consumivel	Pigmento Roxo (qualidade 1)
+item	consumivel	Pigmento Roxo (qualidade 2)
+item	consumivel	Pigmento Roxo (qualidade 3)
+item	consumivel	Pigmento Verde (qualidade 1)
+item	consumivel	Pigmento Verde (qualidade 2)
+item	consumivel	Pigmento Verde (qualidade 3)
+item	consumivel	Pigmento Vermelho (qualidade 1)
+item	consumivel	Pigmento Vermelho (qualidade 2)
+item	consumivel	Pigmento Vermelho (qualidade 3)
+item	consumivel	Post-it na Geladeira
+item	consumivel	Poção de Vida
+item	consumivel	Poção de Vida Maior
+item	consumivel	Poção de Vida Menor
+item	consumivel	Poção de Vida Suprema
+item	consumivel	Registro do Sistema
+item	consumivel	Remédio do Caçador
+item	consumivel	Sangue-Negro
+item	consumivel	Tinta Alva
+item	consumivel	Tinta Anil
+item	consumivel	Tinta Negra
+item	consumivel	Tinta Rubra
+item	consumivel	Tinta Rósea
+item	consumivel	Tinta Verdejante
+item	consumivel	Tinta Violeta
+item	consumivel	Tinta do Vazio
+item	consumivel	Tinta Áurea
+item	consumivel	Tocha
+item	consumivel	Tomo das Marés Coloridas
+item	consumivel	Tônico Concentrado
+item	consumivel	Tônico de Estamina
+item	consumivel	Veneno de Serpente Pálida
+item	consumivel	mensagem.dat
+item	consumivel	Óleo de Lâmina
+item	consumivel	Óleo de Lâmina Prismático
+item	consumivel	Óleo de Lâmina Refinado
+item	consumivel	Óleo de Lâmina Simples
+item	consumivel	Óleo de Lâmina Superior
+item	cor	Pigmento Azul
+item	cor	Pigmento Branco (Espírito)
+item	cor	Pigmento Branco (Poder de Ataque)
+item	cor	Pigmento Branco (Poder de Magia)
+item	cor	Pigmento Branco (Vitalidade)
+item	cor	Pigmento Dourado
+item	cor	Pigmento Preto
+item	cor	Pigmento Rosa
+item	cor	Pigmento Roxo
+item	cor	Pigmento Verde
+item	cor	Pigmento Vermelho (Poder de Ataque)
+item	cor	Pigmento Vermelho (Poder de Magia)
+item	efeito	Aroma Doce
+item	efeito	Aroma de Flores
+item	efeito	Contra-corrente (Amuleto Mono)
+item	efeito	Desempenho
+item	efeito	Esgrima Arcana
+item	efeito	Espinhos (Amuleto dos Espinhos Floridos)
+item	efeito	Espinhos (Coração de Brasa do Fronte)
+item	efeito	Espinhos (Couraça do Velho Carvalho)
+item	efeito	Espinhos (Escudo da Ressaca)
+item	efeito	Espinhos (Escudo da Viúva)
+item	efeito	Espinhos (Gargantilha de Pregos)
+item	efeito	Fio Afiado (Besta do Caçador de Sombras)
+item	efeito	Fio Afiado (Besta do Ponto Cego)
+item	efeito	Fio Afiado (Foice do Jardineiro)
+item	efeito	Fio Afiado (Gládio do Último Vermelho)
+item	efeito	Fio Afiado (Lança do Juízo Dourado)
+item	efeito	Fio Afiado (Lança do Trovão)
+item	efeito	Fio Afiado (Lâmina Sangria)
+item	efeito	Firmeza (Estandarte da Vigília)
+item	efeito	Foco Mortal (Marca do Caçador)
+item	efeito	Golpe Firme (Corrente do Carrasco Rubro)
+item	efeito	Golpe Firme (Gládio do Último Vermelho)
+item	efeito	Golpe Firme (Lâmina da Última Ceia)
+item	efeito	Golpe Firme (Machado da Fúria Rubra)
+item	efeito	Golpe Firme (Marreta do Aríete)
+item	efeito	Golpe Firme (Martelo da Sentença)
+item	efeito	Golpe Firme (Martelo do Veredito)
+item	efeito	Guarda Defensiva (Arma Normal)
+item	efeito	Guarda Defensiva (Arma Pesada)
+item	efeito	Guarda Defensiva (com Escudo)
+item	efeito	Guarda Ofensiva (Arma Normal)
+item	efeito	Guarda Ofensiva (Arma Pesada)
+item	efeito	Mácula da Loucura do Lobo Uivante
+item	efeito	Reflexos de Caça (Marca do Caçador)
+item	efeito	Sede (Chicote de Hera)
+item	efeito	Sede (Lâmina da Última Ceia)
+item	efeito	Sede (Machadinha do Açougueiro Ruivo)
+item	efeito	Seiva Forte
+item	efeito	Tinta Dourada
+item	efeito	Tiro Letal (Marca do Caçador)
+item	efeito	Topiário
+item	efeito	Virtude da Água (Espada do Oceano)
+item	efeito	Vislumbre do Fim
+item	efeito	[Fora de uso] Informação: Defesa (Análise Paciente)
+item	efeito	[Fora de uso] Informação: Pontos de Vida (Análise Paciente)
+item	habilidade	Abater e Avançar
+item	habilidade	Abraço Ardente
+item	habilidade	Abrir o Chão
+item	habilidade	Acoplar-se
+item	habilidade	Acovardar
+item	habilidade	Adentrar o Infinito
+item	habilidade	Adrenalina
+item	habilidade	Alcançar os Céus
+item	habilidade	Alquimia Avançada
+item	habilidade	Alçar Voo
+item	habilidade	Amarra à Distância
+item	habilidade	Ambidestria
+item	habilidade	Ambivalência
+item	habilidade	Anular Conjuração
+item	habilidade	Análise Paciente
+item	habilidade	Aparar
+item	habilidade	Aparar Mestre
+item	habilidade	Aperto Coletivo
+item	habilidade	Aperto Constritor
+item	habilidade	Ar Rarefeito
+item	habilidade	Arma Espectral
+item	habilidade	Arma Imbuída
+item	habilidade	Arma de Arremesso
+item	habilidade	Arma de Inventor
+item	habilidade	Armadilha de Caça
+item	habilidade	Armadilha de Covil
+item	habilidade	Armas da Natureza
+item	habilidade	Arpão Puxador
+item	habilidade	Arrancada
+item	habilidade	Arremesso Contra a Parede
+item	habilidade	Arremesso de Rocha
+item	habilidade	Arremesso pelo Pensamento
+item	habilidade	Arsenal de Armadilhas
+item	habilidade	Arte Divina
+item	habilidade	Aspecto Alfa
+item	habilidade	Aspectus Sternvaloir
+item	habilidade	Assalto Coordenado
+item	habilidade	Astenia
+item	habilidade	Ataque Combinado
+item	habilidade	Ataque Desarmado
+item	habilidade	Ataque Múltiplo
+item	habilidade	Ataque Surpresa
+item	habilidade	Ataque em Bando
+item	habilidade	Aterrorizar
+item	habilidade	Augúrio
+item	habilidade	Aura Abrasadora
+item	habilidade	Aura Corrosiva
+item	habilidade	Aura Estática
+item	habilidade	Aura Glacial
+item	habilidade	Aura Ofuscante
+item	habilidade	Aura de Feridas Abertas
+item	habilidade	Aura de Fervor
+item	habilidade	Aura de Miasma
+item	habilidade	Aura de Pavor
+item	habilidade	Aura do Vazio
+item	habilidade	Avançar Fileiras
+item	habilidade	Avançar!
+item	habilidade	Açoite Deslocador
+item	habilidade	Baderna
+item	habilidade	Bafo Corrosivo
+item	habilidade	Bafo Gélido
+item	habilidade	Bafo Pestilento
+item	habilidade	Bafo de Brasas
+item	habilidade	Bafo de Sono Pesado
+item	habilidade	Bafo de Tinta
+item	habilidade	Bala de Água
+item	habilidade	Banhar-se em Graças
+item	habilidade	Bastião
+item	habilidade	Benção da Lua Prata
+item	habilidade	Benção de Laguna
+item	habilidade	Berserker
+item	habilidade	Bestiário
+item	habilidade	Bico Perfurante
+item	habilidade	Bobina
+item	habilidade	Bolha Cegante
+item	habilidade	Bolha Ácida
+item	habilidade	Bomba Elétrica
+item	habilidade	Bote
+item	habilidade	Bote Fora de Hora
+item	habilidade	Bote do Predador
+item	habilidade	Brado Trovejante
+item	habilidade	Brado de Guerra
+item	habilidade	Breu Faminto
+item	habilidade	Brinde ao Destino
+item	habilidade	Buraco de Minhoca
+item	habilidade	Busca pela Cobaia Perfeita
+item	habilidade	Bálsamo em Círculo
+item	habilidade	Cabeças Renascentes
+item	habilidade	Calar a Voz
+item	habilidade	Caligrafia Etérea
+item	habilidade	Callux Andaris
+item	habilidade	Caminho para a Vitória
+item	habilidade	Campo de Geada
+item	habilidade	Campo de Lentidão
+item	habilidade	Campo em Brasas
+item	habilidade	Camuflagem
+item	habilidade	Canalizar o Espírito
+item	habilidade	Canonização
+item	habilidade	Canto Hipnótico
+item	habilidade	Capacidade Inventiva
+item	habilidade	Carapaça Súbita
+item	habilidade	Caridade
+item	habilidade	Carregar a Presa
+item	habilidade	Centelha Elétrica
+item	habilidade	Cerco da Horda
+item	habilidade	Cerco do Bando
+item	habilidade	Chamar Reforços
+item	habilidade	Chamar as Armas
+item	habilidade	Chamas Negras
+item	habilidade	Cheque Mate
+item	habilidade	Chicotada
+item	habilidade	Chifrada
+item	habilidade	Chute do Nascer do Sol
+item	habilidade	Chuva Corrosiva
+item	habilidade	Chuva de Estouros
+item	habilidade	Chuva de Pedras
+item	habilidade	Chuva de Pólen
+item	habilidade	Chão Pesado
+item	habilidade	Chão de Espinhos de Pedra
+item	habilidade	Chão em Brasas
+item	habilidade	Cirurgia Sinistra
+item	habilidade	Cisão
+item	habilidade	Clarão Ofuscante
+item	habilidade	Clarão Radiante
+item	habilidade	Cobaia
+item	habilidade	Cobrir a Vítima
+item	habilidade	Codex Sapiente
+item	habilidade	Colapso Emocional
+item	habilidade	Colheita de Servos
+item	habilidade	Colorir!
+item	habilidade	Coluna de Luz
+item	habilidade	Coluna do Céu
+item	habilidade	Comandante das Tropas
+item	habilidade	Combustão
+item	habilidade	Comoção
+item	habilidade	Composto Refinado
+item	habilidade	Compulsão de Movimento
+item	habilidade	Comungar
+item	habilidade	Conciliábulo
+item	habilidade	Conduite
+item	habilidade	Conexão com a Arte
+item	habilidade	Conhecimento das Selvas
+item	habilidade	Conjuração Poderosa
+item	habilidade	Conjuração Relâmpago
+item	habilidade	Conspirar
+item	habilidade	Constrição
+item	habilidade	Construtos de Campo
+item	habilidade	Continuar a Crescer
+item	habilidade	Conto Antigo, Shirintou
+item	habilidade	Contorno Difuso
+item	habilidade	Contra-Investida
+item	habilidade	Contragolpe de Casco
+item	habilidade	Coração Espiritual
+item	habilidade	Coração de Chamas
+item	habilidade	Coroa da Selva
+item	habilidade	Corpo Adesivo
+item	habilidade	Corpo Amorfo
+item	habilidade	Corpo Etéreo
+item	habilidade	Corpo Inabalável
+item	habilidade	Corpo Inerte
+item	habilidade	Corpo de Enxame
+item	habilidade	Corpo de Pedra
+item	habilidade	Corrosão
+item	habilidade	Cortina de Sombras
+item	habilidade	Costurar a Vida
+item	habilidade	Couraça Espinhosa
+item	habilidade	Couro Endurecido
+item	habilidade	Couro Endurecido pela Dor
+item	habilidade	Couro Escorregadio
+item	habilidade	Crescendo de Rugidos
+item	habilidade	Crescer e Encolher
+item	habilidade	Crescimento
+item	habilidade	Cuspe Cegante
+item	habilidade	Cuspe Ácido
+item	habilidade	Círculo Abrasador
+item	habilidade	Dança do Espírito Bêbado
+item	habilidade	Dar Prioridade
+item	habilidade	Dardo de Geada
+item	habilidade	Defesa Atacante
+item	habilidade	Deflexão Áurea
+item	habilidade	Delírio Coletivo
+item	habilidade	Dependência Alquímica
+item	habilidade	Desafio Provocador
+item	habilidade	Desarmar
+item	habilidade	Descarga de Relâmpago
+item	habilidade	Deslocar Inimigo
+item	habilidade	Desnortear
+item	habilidade	Destruição Mútua
+item	habilidade	Desvanecer
+item	habilidade	Desvio Enganoso
+item	habilidade	Devorar o Caído
+item	habilidade	Devorar o Preso
+item	habilidade	Dilema do Acaso
+item	habilidade	Disparada Predatória
+item	habilidade	Disparo Carregado
+item	habilidade	Disparo Certeiro
+item	habilidade	Disparo Distante
+item	habilidade	Disparo Quimérico
+item	habilidade	Disparo Trovejante
+item	habilidade	Disparo de Pigmento
+item	habilidade	Disparo nas Pernas
+item	habilidade	Dissolver-se em Névoa
+item	habilidade	Domar Besta
+item	habilidade	Dor que Alimenta
+item	habilidade	Doutor
+item	habilidade	Doutor da Peste
+item	habilidade	Drenar Essência
+item	habilidade	Druidismo
+item	habilidade	Dualidade
+item	habilidade	Dádiva Dupla
+item	habilidade	Eclipse
+item	habilidade	Eco do Ideograma
+item	habilidade	Elevar a Dualidade
+item	habilidade	Elixir Arco-Íris
+item	habilidade	Elixir Verde
+item	habilidade	Elixir de Crescimento
+item	habilidade	Embalo
+item	habilidade	Emergir sob a Presa
+item	habilidade	Emoções Obscuras
+item	habilidade	Empurrão Brutal
+item	habilidade	Engolfar
+item	habilidade	Engolfar na Passagem
+item	habilidade	Engolir Inteiro
+item	habilidade	Enxame
+item	habilidade	Epigrafia da Morte
+item	habilidade	Erguer Barricada
+item	habilidade	Erguer os Caídos
+item	habilidade	Erguer-se Outra Vez
+item	habilidade	Erradiar Luz Sagrada
+item	habilidade	Erupção que Prende
+item	habilidade	Erva de Gato
+item	habilidade	Escolha Cruel
+item	habilidade	Escrituras Sagradas
+item	habilidade	Escudo Reativo
+item	habilidade	Escudo Vivo
+item	habilidade	Escudo de Carne
+item	habilidade	Escudo de Cristal
+item	habilidade	Esfera Prismática
+item	habilidade	Esfera de Relâmpagos
+item	habilidade	Esgrima da Chuva
+item	habilidade	Esgueirar nas Sombras
+item	habilidade	Esmagar a Presa
+item	habilidade	Espalhar a Palavra
+item	habilidade	Espelho Arcano
+item	habilidade	Espinho Peçonhento
+item	habilidade	Esporos Cinzentos
+item	habilidade	Espírito Ardiloso
+item	habilidade	Espírito de Batalha
+item	habilidade	Espírito do Caçador
+item	habilidade	Esquiva Instintiva
+item	habilidade	Estandarte Vivo
+item	habilidade	Estigmas do Milagre
+item	habilidade	Estilhaço Prismático
+item	habilidade	Estilhaços de Gelo
+item	habilidade	Estilo das Marés
+item	habilidade	Estocada
+item	habilidade	Estocada Profunda
+item	habilidade	Estouro Final
+item	habilidade	Estouro Prismático
+item	habilidade	Estouro de Esporos
+item	habilidade	Estouro em Linha
+item	habilidade	Estrela do Arco Íris, Otaki
+item	habilidade	Estrondo Ensurdecedor
+item	habilidade	Estrondo Trovejante
+item	habilidade	Estrondo em Linha
+item	habilidade	Euforia
+item	habilidade	Eureka!
+item	habilidade	Exercício Teórico
+item	habilidade	Explorar a Dor
+item	habilidade	Explosão Flamejante
+item	habilidade	Explosão Reativa
+item	habilidade	Explosão de Brasa Viva
+item	habilidade	Explosão de Pavor
+item	habilidade	Exílio Momentâneo
+item	habilidade	Fadiga
+item	habilidade	Falsificar Seu Destino
+item	habilidade	Fardo Amaldiçoado
+item	habilidade	Faro de Sangue
+item	habilidade	Fascínio Defensivo
+item	habilidade	Faísca Incendiária
+item	habilidade	Feixe Prismático
+item	habilidade	Feixe Sombrio
+item	habilidade	Feixe de Luz
+item	habilidade	Fenda do Vazio
+item	habilidade	Fenda na Aura
+item	habilidade	Ferida Aberta
+item	habilidade	Ferida Contagiosa
+item	habilidade	Ferida que Não Fecha
+item	habilidade	Ferrão Peçonhento
+item	habilidade	Fervor
+item	habilidade	Fervor do Séquito
+item	habilidade	Fio do Vazio
+item	habilidade	Fissura Rochosa
+item	habilidade	Fluxo de Golpes
+item	habilidade	Fogo Amigo Contido
+item	habilidade	Fogo Divino
+item	habilidade	Forma Encouraçada
+item	habilidade	Forma Imutável
+item	habilidade	Forma Lunar
+item	habilidade	Forma do Espírito
+item	habilidade	Forma do Guardião
+item	habilidade	Forma do Predador
+item	habilidade	Formas Alternadas
+item	habilidade	Fortalecer a Palavra
+item	habilidade	Fortaleza das Emoções
+item	habilidade	Força Interior
+item	habilidade	Força da Natureza
+item	habilidade	Frasco Explosivo
+item	habilidade	Frenesi
+item	habilidade	Fuga em Névoa
+item	habilidade	Fulgor
+item	habilidade	Fundir-se às Sombras
+item	habilidade	Fôlego Partilhado
+item	habilidade	Fúria Acorrentada
+item	habilidade	Fúria Bestial
+item	habilidade	Fúria Cega
+item	habilidade	Fúria do Ferido
+item	habilidade	Fúria pela Queda
+item	habilidade	Garra Elétrica
+item	habilidade	Garra de Cristal
+item	habilidade	Garras
+item	habilidade	Garras Dilacerantes
+item	habilidade	Garras de Rapina
+item	habilidade	Gatilho Rápido
+item	habilidade	Glóbulo de Tinta
+item	habilidade	Golpe Agarrador
+item	habilidade	Golpe Atordoante
+item	habilidade	Golpe Debilitante
+item	habilidade	Golpe Decisivo
+item	habilidade	Golpe Derrubador
+item	habilidade	Golpe Desarmante
+item	habilidade	Golpe Desequilibrante
+item	habilidade	Golpe Desguarnecedor
+item	habilidade	Golpe Devastador
+item	habilidade	Golpe Entorpecente
+item	habilidade	Golpe Espiritual
+item	habilidade	Golpe Furtivo
+item	habilidade	Golpe Imbuído
+item	habilidade	Golpe Oportunista
+item	habilidade	Golpe Penetrante
+item	habilidade	Golpe Preparado
+item	habilidade	Golpe Provocador
+item	habilidade	Golpe Radiante
+item	habilidade	Golpe Repulsor
+item	habilidade	Golpe Revigorante
+item	habilidade	Golpe Tenaz
+item	habilidade	Golpe Transbordante
+item	habilidade	Golpe de Arma Pesada
+item	habilidade	Golpe de Assinatura
+item	habilidade	Golpe de Desfecho
+item	habilidade	Golpe de Despedida
+item	habilidade	Golpe de Dobra
+item	habilidade	Golpe de Escudo
+item	habilidade	Golpe de Escudo
+item	habilidade	Golpe de Haste
+item	habilidade	Golpe de Lâmina
+item	habilidade	Golpe e Feitiço
+item	habilidade	Golpe e Fuga
+item	habilidade	Golpe na Brecha
+item	habilidade	Golpe nas Sombras
+item	habilidade	Golpe que Abre a Guarda
+item	habilidade	Golpe que Tira o Reflexo
+item	habilidade	Golpes Conjugados
+item	habilidade	Grande Descarga de Relâmpago
+item	habilidade	Grande Estrondo
+item	habilidade	Grande Explosão Flamejante
+item	habilidade	Grimório Selvagem
+item	habilidade	Grimório do Mago
+item	habilidade	Grito Estilhaçante
+item	habilidade	Grito Psíquico
+item	habilidade	Grito que Abala
+item	habilidade	Gruhua, Senhor das Brumas
+item	habilidade	Guardas
+item	habilidade	Guardião Interposto
+item	habilidade	Guardião Vinculado
+item	habilidade	Guiar o Destino
+item	habilidade	Guilhotina Devastadora
+item	habilidade	Gás que Trava
+item	habilidade	Halo
+item	habilidade	Implosão do Vazio
+item	habilidade	Impulso
+item	habilidade	Indestrutível
+item	habilidade	Ingrediente Ofídico
+item	habilidade	Inspiração Genial
+item	habilidade	Instinto Certeiro
+item	habilidade	Instinto de Sobrevivência
+item	habilidade	Interpor-se
+item	habilidade	Inundação Espiritual
+item	habilidade	Investida
+item	habilidade	Investida Derrubadora
+item	habilidade	Investida Relâmpago
+item	habilidade	Investida Selvagem
+item	habilidade	Invisível no Caos
+item	habilidade	Ira Contida
+item	habilidade	Irromper da Terra
+item	habilidade	JackPot!
+item	habilidade	Jato Cegante
+item	habilidade	Jato Peçonhento
+item	habilidade	Jato de Fogo
+item	habilidade	Jato Ácido
+item	habilidade	Jogar a Presa
+item	habilidade	Jogo Rápido
+item	habilidade	Jogo de Pernas
+item	habilidade	Jorro de Água
+item	habilidade	Julgamento Dourado
+item	habilidade	Juramento da Espada
+item	habilidade	Juramento da Guarda
+item	habilidade	Juramento da Honra
+item	habilidade	Lacaio
+item	habilidade	Lacaio de Um Golpe
+item	habilidade	Lamaçal Pegajoso
+item	habilidade	Lamento Psíquico
+item	habilidade	Lamento que Esvazia
+item	habilidade	Lança Solar
+item	habilidade	Lança que Atordoa
+item	habilidade	Legado Pestilento
+item	habilidade	Ler a Alma
+item	habilidade	Livrar-se
+item	habilidade	Loja de Invenções
+item	habilidade	Lâmina Corrupta
+item	habilidade	Lâmina Envenenada
+item	habilidade	Lâmina de Vento
+item	habilidade	Língua Ladra
+item	habilidade	Maestria Interior
+item	habilidade	Maldição do Algoz
+item	habilidade	Mancha de Tinta
+item	habilidade	Manipular a Verdade
+item	habilidade	Manter no Chão
+item	habilidade	Manutenção do Prisma
+item	habilidade	Marca de Rastro
+item	habilidade	Marca do Caçador
+item	habilidade	Marca do Predador
+item	habilidade	Marcador de Página
+item	habilidade	Marcar o Alvo
+item	habilidade	Massa Crítica (Atordoado)
+item	habilidade	Massa Crítica (Caído)
+item	habilidade	Massa Crítica (Empurrão)
+item	habilidade	Massa Crítica (Envenenamento)
+item	habilidade	Massa Rarefeita
+item	habilidade	Mecanismo do Relógio
+item	habilidade	Medo que Fere
+item	habilidade	Membro Desgarrado
+item	habilidade	Membro Extenso
+item	habilidade	Membros Destacáveis
+item	habilidade	Mente Vazia
+item	habilidade	Mergulho Rasante
+item	habilidade	Metabolismo Selvagem
+item	habilidade	Metodologias do Progresso
+item	habilidade	Mimetismo de Búfalo
+item	habilidade	Mira Afiada
+item	habilidade	Modus Operandi
+item	habilidade	Moldura de Ambiente
+item	habilidade	Montaria de Batalha
+item	habilidade	Monóculo
+item	habilidade	Mordida
+item	habilidade	Mordida Aterrorizante
+item	habilidade	Mordida Corrosiva
+item	habilidade	Mordida Derradeira
+item	habilidade	Mordida Prensora
+item	habilidade	Mordida Sanguessuga
+item	habilidade	Motivação
+item	habilidade	Motor Cardíaco
+item	habilidade	Movimento do Escritor
+item	habilidade	Mr. Bugigangas
+item	habilidade	Muralha Erguida
+item	habilidade	Muralha de Escudos
+item	habilidade	Muralha de Fogo Colorido
+item	habilidade	Murmúrio Enlouquecedor
+item	habilidade	Murmúrio de Ninar
+item	habilidade	Mãos das Sombras
+item	habilidade	Mímica de Libélula
+item	habilidade	Naturalizar a Mudança
+item	habilidade	Necrose em Massa
+item	habilidade	Nevasca
+item	habilidade	Ninhada
+item	habilidade	Noite Repentina
+item	habilidade	Nova Fórmula: Martelo
+item	habilidade	Nuvem Cegante
+item	habilidade	Nuvem Peçonhenta
+item	habilidade	Nuvem de Fuga
+item	habilidade	Névoa Sonífera
+item	habilidade	Névoa Tóxica
+item	habilidade	Obediência Cega
+item	habilidade	Obra Prima
+item	habilidade	Olhar Aterrador
+item	habilidade	Olhar Caleidoscópico
+item	habilidade	Olhar Culposo
+item	habilidade	Olhar Debilitante
+item	habilidade	Olhar Petrificante
+item	habilidade	Olhar Sedutor
+item	habilidade	Olhar da Morte
+item	habilidade	Olhar de Fascínio ou Pavor
+item	habilidade	Olhar de Rapina
+item	habilidade	Olhar do Inquisidor
+item	habilidade	Olhar pro Futuro e Pés no Chão
+item	habilidade	Olhar que Calcifica
+item	habilidade	Olho de Sentinela
+item	habilidade	Onda Atordoante
+item	habilidade	Onda Repulsora
+item	habilidade	Onda Trovejante
+item	habilidade	Onda da Ruína
+item	habilidade	Onda de Choque
+item	habilidade	Onda de Geada
+item	habilidade	Onda de Maré
+item	habilidade	Onda de Repulsão
+item	habilidade	Onda de Tinta
+item	habilidade	Onisciência
+item	habilidade	Oportunidade das Sombras
+item	habilidade	Oportunismo
+item	habilidade	Orações do Ciclo
+item	habilidade	Ordem de Ataque
+item	habilidade	Os Frascos
+item	habilidade	Ouro na Morte
+item	habilidade	Palavra de Destino: Aureum
+item	habilidade	Pancada
+item	habilidade	Pancada
+item	habilidade	Paralisia do Terror
+item	habilidade	Parasita Interno
+item	habilidade	Parceria de Batalha
+item	habilidade	Passagem Cortante
+item	habilidade	Passagem Sombria
+item	habilidade	Passo Entre Véus
+item	habilidade	Passo Gatuno
+item	habilidade	Passo de Aurora
+item	habilidade	Passo de Fuga
+item	habilidade	Passo para o Futuro
+item	habilidade	Pegada de Bando
+item	habilidade	Pele Antimágica
+item	habilidade	Pele Ardente
+item	habilidade	Pele Carregada
+item	habilidade	Pele Corrosiva
+item	habilidade	Pele Espelhada
+item	habilidade	Pele Gélida
+item	habilidade	Pele Peçonhenta
+item	habilidade	Pele de Tinta
+item	habilidade	Penitência Desesperada
+item	habilidade	Perfumista Mestre
+item	habilidade	Permuta
+item	habilidade	Pigmento Mutável
+item	habilidade	Pintura da Alegria
+item	habilidade	Pintura da Harmonia
+item	habilidade	Piromancia
+item	habilidade	Pisoteador
+item	habilidade	Pisotear
+item	habilidade	Pisão Sísmico
+item	habilidade	Poesia Lunar
+item	habilidade	Poesia da Chuva
+item	habilidade	Poesia da Espada
+item	habilidade	Pontada Mental
+item	habilidade	Portador de Escudo
+item	habilidade	Postura Gruhua
+item	habilidade	Postura Real
+item	habilidade	Posturas de Combate
+item	habilidade	Potência Elétrica
+item	habilidade	Poção de Sangue de Dragão
+item	habilidade	Prece de Purificação
+item	habilidade	Preparação
+item	habilidade	Presa Firme
+item	habilidade	Presente Minguante
+item	habilidade	Presença
+item	habilidade	Presença Aterradora
+item	habilidade	Presença Terrível
+item	habilidade	Presença de Comando
+item	habilidade	Pressão Crescente
+item	habilidade	Prisão das Brumas
+item	habilidade	Prisão do Solo
+item	habilidade	Projétil Pútrido
+item	habilidade	Projétil de Pavor
+item	habilidade	Promoção no Campo
+item	habilidade	Proteger o Mais Fraco
+item	habilidade	Proteção Celestial
+item	habilidade	Provação do Entrelaço
+item	habilidade	Pulso Elétrico
+item	habilidade	Pulso Flamejante
+item	habilidade	Pulso Sombrio
+item	habilidade	Pulso Sugador de Cor
+item	habilidade	Pulso do Covil
+item	habilidade	Pulso do Vazio
+item	habilidade	Punho Telecinético
+item	habilidade	Punho Trovejante
+item	habilidade	Punho de Pedra
+item	habilidade	Punição Celestial
+item	habilidade	Purgar pela Dor
+item	habilidade	Puxão de Longo Alcance
+item	habilidade	Páginas em Chamas
+item	habilidade	Pânico
+item	habilidade	Quebra-Cabeça
+item	habilidade	Quebrar a Guarda
+item	habilidade	Queda Esmagadora
+item	habilidade	Queda Sobre a Presa
+item	habilidade	Raio Congelante
+item	habilidade	Raio Esfarelante
+item	habilidade	Raio Repulsor
+item	habilidade	Raiva
+item	habilidade	Rajada Circular
+item	habilidade	Rajada de Cascalho
+item	habilidade	Rajada de Estilhaços Prismáticos
+item	habilidade	Rapidez
+item	habilidade	Rasante Esquivo
+item	habilidade	Rasgar a Guarda
+item	habilidade	Rasgo do Vazio
+item	habilidade	Rastro Ardente
+item	habilidade	Rastro de Tinta
+item	habilidade	Rastro do Vendaval
+item	habilidade	Receita Antiga
+item	habilidade	Recuo Ágil
+item	habilidade	Recusa em Cair
+item	habilidade	Recusar a Queda
+item	habilidade	Recusar o Destino
+item	habilidade	Rede de Caça
+item	habilidade	Reerguer o Caído
+item	habilidade	Reflexo Amaldiçoado
+item	habilidade	Reflexos Apurados
+item	habilidade	Regeneração
+item	habilidade	Remendo de Campo
+item	habilidade	Remédio Não Testado
+item	habilidade	Remédios do Caçador
+item	habilidade	Repertório Inato
+item	habilidade	Reposicionar Peça
+item	habilidade	Reposicionar à Força
+item	habilidade	Reserva Azul
+item	habilidade	Reserva de Essência
+item	habilidade	Resiliente
+item	habilidade	Respingo Corrosivo
+item	habilidade	Restauração Interior
+item	habilidade	Retalhador Brutal
+item	habilidade	Retornar ao Projeto Inicial
+item	habilidade	Revelar o Anjo
+item	habilidade	Revide Imediato
+item	habilidade	Ricochete
+item	habilidade	Rio de Chamas
+item	habilidade	Romper o Caminho
+item	habilidade	Roubar Destino
+item	habilidade	Roubar Destino
+item	habilidade	Rubra Tempestade
+item	habilidade	Rugido Aterrador
+item	habilidade	Ruptura de Saída
+item	habilidade	Ruído Dissonante
+item	habilidade	Sabedoria das Copas
+item	habilidade	Sacrifício do Servo
+item	habilidade	Salto Cromático
+item	habilidade	Salto Fulgurante
+item	habilidade	Salto Poderoso
+item	habilidade	Salto ao Abate
+item	habilidade	Sangue por Poder
+item	habilidade	Sanguessuga Vital
+item	habilidade	Saraivada
+item	habilidade	Se Afastar
+item	habilidade	Se Alimentar do Negativo
+item	habilidade	Seguir o Exemplo
+item	habilidade	Segunda Fase
+item	habilidade	Selo de Firmeza
+item	habilidade	Selo de Supressão
+item	habilidade	Selvageria
+item	habilidade	Semblante Mutável
+item	habilidade	Sempre Alerta
+item	habilidade	Sendo um Druida
+item	habilidade	Sendo um Guerreiro
+item	habilidade	Sendo um Mago
+item	habilidade	Sentença Incolor
+item	habilidade	Sentença Marcada
+item	habilidade	Sequência Caligráfica
+item	habilidade	Sequência de Golpes
+item	habilidade	Seta Sombria
+item	habilidade	Seta de Luz
+item	habilidade	Sinal de Punição
+item	habilidade	Sino da Ruína
+item	habilidade	Soberania Ancestral
+item	habilidade	Soberano das Feras
+item	habilidade	Solitude
+item	habilidade	Solo de Espinhos de Tinta
+item	habilidade	Sombra e Luz
+item	habilidade	Sopro Arrastado
+item	habilidade	Sopro Devastador de Fogo
+item	habilidade	Sopro Devastador de Gelo
+item	habilidade	Sopro Devastador de Relâmpago
+item	habilidade	Sopro Devastador de Ruína
+item	habilidade	Sopro Devastador de Sombras
+item	habilidade	Sopro Devastador do Vazio
+item	habilidade	Sopro Paralisante
+item	habilidade	Sopro Peçonhento
+item	habilidade	Sopro Peçonhento Devastador
+item	habilidade	Sopro Prismático
+item	habilidade	Sopro Prismático Devastador
+item	habilidade	Sopro Radiante
+item	habilidade	Sopro Radiante Devastador
+item	habilidade	Sopro de Fogo
+item	habilidade	Sopro de Gelo
+item	habilidade	Sopro de Relâmpago
+item	habilidade	Sopro de Resina
+item	habilidade	Sopro de Ruína
+item	habilidade	Sopro de Sombras
+item	habilidade	Sopro de Tinta
+item	habilidade	Sopro de Vendaval
+item	habilidade	Sopro do Vazio
+item	habilidade	Sopro Ácido
+item	habilidade	Sopro Ácido Devastador
+item	habilidade	Sorver Fôlego
+item	habilidade	Sorver Mana
+item	habilidade	Substância Aderente
+item	habilidade	Sugar Vigor
+item	habilidade	Sumir no Ar
+item	habilidade	Superioridade
+item	habilidade	Supernova Cromática
+item	habilidade	Surgir da Palavra
+item	habilidade	Surto
+item	habilidade	Suspender no Ar
+item	habilidade	Sussurros Enlouquecedores
+item	habilidade	Sutra das Mil Formas
+item	habilidade	Símbolo Sagrado
+item	habilidade	Teia de Caça
+item	habilidade	Tempestade Errante
+item	habilidade	Tempestade de Relâmpagos
+item	habilidade	Tempestade que Arremessa
+item	habilidade	Temporada de Crescimento
+item	habilidade	Tentáculo Agarrador
+item	habilidade	Tentáculo de Tinta
+item	habilidade	Teomanina
+item	habilidade	Terreno Hostil
+item	habilidade	Terreno Pútrido
+item	habilidade	Tesouro do Ladino
+item	habilidade	Tesouro na Batalha
+item	habilidade	Tinta Celestial
+item	habilidade	Tinta Energética
+item	habilidade	Tiro Mortal
+item	habilidade	Toque Enlouquecedor
+item	habilidade	Toque Enregelante
+item	habilidade	Toque Incendiário
+item	habilidade	Toque Paralisante
+item	habilidade	Toque Punitivo
+item	habilidade	Toque Pútrido
+item	habilidade	Toque Sombrio
+item	habilidade	Toque da Graça
+item	habilidade	Toque de Carga Residual
+item	habilidade	Toque do Vazio
+item	habilidade	Torpor
+item	habilidade	Torrente em Linha
+item	habilidade	Toxina Laminar
+item	habilidade	Transferir Aflição
+item	habilidade	Transmutar Forma
+item	habilidade	Traço Celestial
+item	habilidade	Traço da Aquarela
+item	habilidade	Treinamento Vermelho
+item	habilidade	Treinamento de Ataque
+item	habilidade	Treinamento de Resistência
+item	habilidade	Tremor Derrubador
+item	habilidade	Tremor Rochoso
+item	habilidade	Troca Forçada
+item	habilidade	Troféu de Caça
+item	habilidade	Tromba d'Água
+item	habilidade	Truque da Cartola
+item	habilidade	Tudo ou Nada
+item	habilidade	Táticas de Bando
+item	habilidade	Varredura Arcana
+item	habilidade	Varrer e Envolver
+item	habilidade	Varrida de Cauda
+item	habilidade	Veneno Debilitante
+item	habilidade	Veneno Potencializado
+item	habilidade	Verdade Atordoante
+item	habilidade	Vigília Constante
+item	habilidade	Virar o Jogo
+item	habilidade	Virtude da Coragem
+item	habilidade	Virtude da Determinação
+item	habilidade	Virtude da Nobreza
+item	habilidade	Vontade Férrea
+item	habilidade	Voz das Feras
+item	habilidade	Véu Sensorial
+item	habilidade	Véu de Ausência
+item	habilidade	Vínculo de Dor
+item	habilidade	Vítima da Noite
+item	habilidade	Vórtice Faminto
+item	habilidade	Vórtice de Atração
+item	habilidade	Zona de Silêncio Arcano
+item	habilidade	Égide Partilhada
+item	habilidade	Égide do Rebanho
+item	habilidade	Égide sobre o Aliado
+item	habilidade	Ímpeto
+item	habilidade	Ímpeto Frenético
+item	habilidade	Óleo de Beladona
+item	magia	Anular Magia
+item	magia	Arco Glacial da Princesa Lazuli
+item	magia	Bola de Fogo
+item	magia	Bomba Cronometrada
+item	magia	Cerejeira do Vale Boreal
+item	magia	Chuva de Estrelas
+item	magia	Cometa Boreal
+item	magia	Conjurar Espada Lunar
+item	magia	Conjurar Objeto
+item	magia	Criar Comida e Bebida
+item	magia	Empoderamento Estelar
+item	magia	Escudo de Mana
+item	magia	Esfera de Raios
+item	magia	Espadas de Cristal Boreal
+item	magia	Espinho Gélido
+item	magia	Estouro de Magma
+item	magia	Explosão Púrpura
+item	magia	Feitiço de Duplicação
+item	magia	Flor Congelante
+item	magia	Florescer de Espinhos
+item	magia	Impacto Arcano
+item	magia	Infusão Floral
+item	magia	Invisibilidade
+item	magia	Invocar Filomena
+item	magia	Invocar Moradia
+item	magia	Jardim das Flores Silvestres
+item	magia	Jóia do Vale Boreal
+item	magia	Levitar
+item	magia	Maré Alta
+item	magia	Mover Matéria
+item	magia	Mão Dispersora
+item	magia	Mísseis Arcanos
+item	magia	Nova Sagrada
+item	magia	Névoa de Esporos
+item	magia	Palavra de Destino: Benedictio
+item	magia	Palavra de Destino: Condemnatio
+item	magia	Palavra de Destino: Fortitudo
+item	magia	Palavra de Destino: Redemptio
+item	magia	Palavra de Destino: Sanatio
+item	magia	Polimorfia
+item	magia	Portal
+item	magia	Pressão Gravitacional
+item	magia	Queda Lenta
+item	magia	Raio Dourado do Nobre de Topázio
+item	magia	Raízes da Terra Ancestral
+item	magia	Retardo Temporal
+item	magia	Salto Etéreo
+item	magia	Santuário Selvagem
+item	magia	Singularidade
+item	magia	Solo Fértil
+item	magia	Tempestade Criptante
+item	magia	Terra Mágica
+item	magia	Transbordar
+item	magia	Zênite Lunar
+item	magia	[Removida v0.7.1] Implosão Arcana
+item	magia	[Removida v0.7] Conjurar Pequeno Mundo
+item	magia	[Removida v0.7] Consertar
+item	magia	[Removida v0.7] Paralisia Mental
+item	magia	Éolos
+item	peculiaridade	Audição
+item	peculiaridade	Desafortunado
+item	peculiaridade	Desatento
+item	peculiaridade	Doente
+item	peculiaridade	Escalador
+item	peculiaridade	Ferida Antiga
+item	peculiaridade	Feroz
+item	peculiaridade	Forte
+item	peculiaridade	Fraco
+item	peculiaridade	Frágil
+item	peculiaridade	Fôlego Curto
+item	peculiaridade	Lesão
+item	peculiaridade	Mão Trêmula
+item	peculiaridade	Nadador
+item	peculiaridade	Olhar
+item	peculiaridade	Pelo Grosso
+item	peculiaridade	Resiliente
+item	peculiaridade	Sábio
+item	peculiaridade	Traumatizado
+item	peculiaridade	Ágil
+item	subclasse	Caçador — Subclasses
+item	subclasse	Druida — Subclasses
+item	subclasse	Empíreo — Subclasses
+item	subclasse	Guerreiro — Subclasses
+item	subclasse	Inventor — Subclasses
+item	subclasse	Ladino — Subclasses
+item	subclasse	Mago — Subclasses
+item	subclasse	Místico — Subclasses
+item	subclasse	Sacerdote — Subclasses
+# Nauren RPG, de Gustavo Yamavaki.
