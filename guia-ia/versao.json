@@ -1,6 +1,6 @@
 {
-  "versao": "0.1.9",
-  "rede": 16,
+  "versao": "0.1.10",
+  "rede": 17,
   "conteudo": {
     "nauren": "0.128.0",
     "dnd5e": "6.1.2",

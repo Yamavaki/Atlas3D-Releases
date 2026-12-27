@@ -2,6 +2,12 @@
 
 Para a IA saber o que há de novo. A mais recente vem primeiro.
 
+## 0.1.10
+
+- Ferramenta Som: importe seus arquivos MP3, OGG ou WAV e use no mapa. Os jogadores recebem só os sons usados nele.
+- Automático: o golpe e a magia aparecem depois da reação do alvo e mostram o resultado, como acerto, bloqueio ou esquiva.
+- Painéis Efeitos e Vista cabem na largura da tela.
+
 ## 0.1.9
 
 - Iluminação gerada ligada por padrão, em mapas novos e antigos: o jogo fica mais leve. Quem desligar à mão continua sem ela.
