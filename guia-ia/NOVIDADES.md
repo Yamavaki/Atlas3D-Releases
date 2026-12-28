@@ -2,6 +2,10 @@
 
 Para a IA saber o que há de novo. A mais recente vem primeiro.
 
+## 0.1.12
+
+- O jogo não fecha mais sozinho em mapas com masmorra ligada a uma caverna ou com recorte.
+
 ## 0.1.11
 
 - O mestre leva um token direto a qualquer lugar arrastando com Shift.
