@@ -2,6 +2,13 @@
 
 Para a IA saber o que há de novo. A mais recente vem primeiro.
 
+## 0.1.14
+
+- Nauren: ao mover no combate, uma janela pergunta o tipo de movimento e com o que pagar, como Estamina ou Impulso, antes de o token andar.
+- Auras, posturas e condições mostram o efeito ao começar e somem. Só ficam os evidentes, como queimando, congelado e enredado.
+- Magias, golpes e estados não iluminam mais o mapa.
+- As condições aparecem no quadro do token, com o mouse em cima, e os retratos ficam acima da cabeça.
+
 ## 0.1.13
 
 - O mestre vê todos os tokens e pode marcar qualquer um como alvo, seja qual for o token selecionado.
