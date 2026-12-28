@@ -2,6 +2,13 @@
 
 Para a IA saber o que há de novo. A mais recente vem primeiro.
 
+## 0.1.11
+
+- O mestre leva um token direto a qualquer lugar arrastando com Shift.
+- Paredes do subterrâneo aparecem inteiras.
+- No subterrâneo, o jogador só vê os cômodos que o token dele já viu.
+- Canais sem blocos pretos.
+
 ## 0.1.10
 
 - Ferramenta Som: importe seus arquivos MP3, OGG ou WAV e use no mapa. Os jogadores recebem só os sons usados nele.
