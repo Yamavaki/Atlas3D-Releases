@@ -2,6 +2,11 @@
 
 Para a IA saber o que há de novo. A mais recente vem primeiro.
 
+## 0.1.13
+
+- O mestre vê todos os tokens e pode marcar qualquer um como alvo, seja qual for o token selecionado.
+- Os tokens não somem mais da vista em lugares debaixo da terra.
+
 ## 0.1.12
 
 - O jogo não fecha mais sozinho em mapas com masmorra ligada a uma caverna ou com recorte.
