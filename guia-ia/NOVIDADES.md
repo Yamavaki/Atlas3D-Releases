@@ -2,6 +2,23 @@
 
 Para a IA saber o que há de novo. A mais recente vem primeiro.
 
+## 0.1.16
+
+- Montar a cavalo: o animal é um token em 3D, com sela, e leva o cavaleiro no mapa e no combate.
+- Carruagens, carros de bois, carro a vapor e carro encantado, com um gerador por estilo, tamanho e riqueza.
+- Veículos no combate: vez própria, metros por turno, derrubar quem está a bordo e soltar os animais.
+- Tokens sentam em cadeiras, sofás e tronos com um clique.
+- D&D no Automático: condições, concentração e duração das magias.
+- Mapa completo: construção gigante, cidade, segunda vila e rio no mesmo mapa.
+- Pontes novas: de ferro com vão que levanta, coberta gótica, em galeria, de blocos anã e viaduto de montanha.
+- Ruas com túneis, passarelas e torre com relógio. Andares de cima com dono, escada de fora e sacada.
+- O mestre apaga e acende as luzes do mapa todo, de uma área, de uma construção ou de um navio.
+- Muralha do rio e portão da ponte com a defesa para fora, e navio sem luz fica escuro por dentro.
+- Entrar na sala não cai mais enquanto um mapa grande abre pela primeira vez.
+- Sombras do sol e cidades grandes mais leves, principalmente no Baixo e no Muito baixo.
+- Novo em objetos: ponte_ferro, ponte_gotica, ponte_galeria, ponte_ana, ponte_viaduto, vil_cancela, vei_carruagem_medieval, vei_carruagem_nobre, vei_carruagem_gotica, vei_carruagem_oriental, vei_carruagem_elfica, vei_carroca_anao, vei_casa_mercante, vei_casa_deserto, vei_lona_mercante, vei_lona_nordica, vei_lona_pirata, vei_bois_orc, vei_prisao, vei_carruagem_quebrada.
+- Novo em opções dos geradores: mapa: obra, mapa: obra = Nenhuma, mapa: obra = Quando combinar, mapa: obra = Palácio e jardins, mapa: obra = Castelo e pátio de armas, mapa: obra = Escola de magia, mapa: obra = Universidade, mapa: obra = Mansão e parque, mapa: obra = Mosteiro e hortas, mapa: vila_perto, mapa: vila_perto = Não, mapa: vila_perto = Sim, mapa: cidade.torre_portao, mapa: cidade.passagens, mapa: cidade.donos_cima, mapa: cidade.comercio_alto, mapa: cidade.sacadas, mapa: sem = Construção grande, casa: em_cima, casa: em_cima = Um dono só, casa: em_cima = Morada, casa: em_cima = Quartos de aluguel, casa: em_cima = Taverna, casa: em_cima = Loja, casa: em_cima = Alfaiate, casa: em_cima = Boticário, casa: em_cima = Livraria, casa: em_cima = Joalheria, casa: escada_fora, casa: escada_fora = Auto, casa: escada_fora = Na frente, casa: escada_fora = À esquerda, casa: escada_fora = À direita, cidade: torre_portao, cidade: passagens, cidade: donos_cima, cidade: comercio_alto, cidade: sacadas, lugar: tipo = Construção com terreno: palácio, castelo, escola, mansão... com muro, pátios, jardins e prédios separados.
+
 ## 0.1.15
 
 - Entrar na sala funciona na primeira tentativa, mesmo em PCs mais lentos.

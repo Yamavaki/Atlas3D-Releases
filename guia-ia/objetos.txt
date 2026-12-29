@@ -62,6 +62,11 @@ arquibancada	Arquibancada	construcao	3 x 4.17 x 5.75
 cortina_palco	Cortina de palco	construcao	3.08 x 4.05 x 0.72
 recanto_janela	Recanto de janela	construcao	3.25 x 2.8 x 1.07
 muralha	Muralha	construcao	14.64 x 9.96 x 5.84
+ponte_ferro	Ponte de ferro com vão que levanta	construcao	40.18 x 22 x 16.16
+ponte_gotica	Ponte coberta gótica	construcao	40.01 x 18.34 x 13.12
+ponte_galeria	Ponte com galeria em dois andares	construcao	40 x 13.63 x 15.92
+ponte_ana	Ponte anã de blocos	construcao	40 x 14.1 x 12.72
+ponte_viaduto	Viaduto de montanha	construcao	40 x 6.48 x 9.22
 estante_parede	Estante de parede inteira	moveis	2.12 x 2.74 x 0.46
 estante_escada	Estante com escada	moveis	2.12 x 2.74 x 1.05
 lareira_monumental	Lareira monumental	construcao	3 x 2.98 x 1.11
@@ -7599,6 +7604,7 @@ vil_pira	Pira de lenha	decoracao	2 x 1.46 x 2
 vil_totem_palha	Efígie de palha	decoracao	3.04 x 4.4 x 1.92
 vil_tacho_oferendas	Pedra de oferendas	decoracao	1.45 x 0.81 x 1.34
 vil_guarita	Guarita de madeira	construcao	1.7 x 3.57 x 1.7
+vil_cancela	Cancela erguida	construcao	0.48 x 6.29 x 1.99
 vil_tenda_comando	Tenda do comando	construcao	6.51 x 4.79 x 6.51
 vil_tenda_soldado	Tenda de soldado	construcao	3.04 x 1.9 x 4.42
 vil_lancas	Lanças no cavalete	decoracao	2.09 x 2.67 x 1.13
@@ -7619,6 +7625,20 @@ vil_torre_muralha	Torre da muralha	construcao	5.62 x 10.74 x 5.62
 vil_portao_muralha	Portão da muralha	construcao	7.4 x 7.55 x 2.82
 vil_torre_vigia	Torre de vigia	construcao	3.5 x 7.95 x 3.78
 vil_portao_palicada	Portão da paliçada	construcao	4.9 x 4.4 x 1.88
+vei_carruagem_medieval	Carruagem de viagem	decoracao	3.78 x 3.51 x 7.51
+vei_carruagem_nobre	Carruagem nobre	decoracao	3.78 x 3.67 x 7.51
+vei_carruagem_gotica	Carruagem sombria	decoracao	3.78 x 3.94 x 7.21
+vei_carruagem_oriental	Carruagem oriental	decoracao	3.93 x 3.84 x 7.51
+vei_carruagem_elfica	Carruagem élfica	decoracao	3.78 x 3.67 x 7.31
+vei_carroca_anao	Carroça anã	decoracao	2.66 x 1.57 x 5.96
+vei_casa_mercante	Carroção de mercador	decoracao	4.33 x 4.29 x 8.51
+vei_casa_deserto	Carroção do deserto	decoracao	4.33 x 4.29 x 8.31
+vei_lona_mercante	Carroça de caravana	decoracao	2.86 x 3.11 x 6.32
+vei_lona_nordica	Carroça nórdica	decoracao	2.86 x 3.36 x 6.52
+vei_lona_pirata	Carroça de bandoleiros	decoracao	2.86 x 3.26 x 6.42
+vei_bois_orc	Carro de bois orc	decoracao	2.66 x 1.62 x 5.67
+vei_prisao	Carroça-prisão	decoracao	3.06 x 3.51 x 7.1
+vei_carruagem_quebrada	Carruagem quebrada	decoracao	5.09 x 3.56 x 7.74
 cam_balde_nilo	Cegonha de tirar água	construcao	1.51 x 3.03 x 4
 cam_banca_cestos	Banca de cestos	decoracao	2 x 1.09 x 0.8
 cam_banca_venda	Banca de vendinha com réstias	decoracao	2.01 x 1.86 x 0.8
