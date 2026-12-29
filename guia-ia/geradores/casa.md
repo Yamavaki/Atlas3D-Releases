@@ -6,10 +6,11 @@ Uma construção: casa, castelo, igreja, taverna, loja, torre, arena, tenda...
 - capricho (Detalhe): 0 (Simples), 1 (Normal), 2 (Rico)
 - porte (Tamanho): "auto", "pequena", "media", "grande", "enorme". Vale quando não se diz a largura e o fundo em "onde"
 - interior (Interior): "fora" (Exterior), "vazia", "baixo", "medio", "alto". Quanto existe por dentro
-- forma (Forma da planta): "bloco", "l" (Em L), "t" (Em T), "u" (Em U), "h" (Em H), "borboleta" (Borboleta (alas a 45°)), "rotunda", "patio" (Com pátio), "torre", "nave", "pagode", "redonda" (Casas redondas), "fileira", "cruz" (Torre em cruz), "lamina", "degraus" (Em degraus), "casco" (Casco virado), "longa" (Casa longa), "flor" (Pavilhões), "quebrada", "ze" (Em Z), "linha" (Corpo e pavilhões), "pente" (Em pente), "funda" (Comprida para o fundo), "gemeos" (Dois corpos), "ce" (Em C), "ypsilon" (Em Y), "escada" (Em escada), "jota" (Em J)
+- forma (Forma da planta): "bloco", "l" (Em L), "t" (Em T), "u" (Em U), "h" (Em H), "borboleta" (Borboleta (alas a 45°)), "rotunda", "patio" (Com pátio), "torre", "nave", "pagode", "redonda" (Casas redondas), "fileira", "cruz" (Torre em cruz), "lamina", "degraus" (Em degraus), "casco" (Casco virado), "longa" (Casa longa), "flor" (Pavilhões), "quebrada", "ze" (Em Z), "linha" (Corpo e pavilhões), "pente" (Em pente), "funda" (Comprida para o fundo), "gemeos" (Dois corpos), "ce" (Em C), "ypsilon" (Em Y), "escada" (Em escada), "jota" (Em J), "organica" (Colossal irregular), "coroada" (Colossal com torre no meio), "corte" (Colossal simétrica), "extensa" (Colossal comprida)
 - andares (Andares): 0 (Auto), 1, 2, 3, 4
 - estado (Estado): -1 (Auto), 0 (Nova), 1 (Gasta), 2 (Ruína)
 - detalhes (Achados): 0 (Nenhum), 0.6 (Alguns), 1 (Muitos). Detalhes narrativos nos cômodos
+- mobiliados (Quartos mobiliados): 0.15 (Poucos), 0.35 (Alguns), 1 (Todos). Palácio e castelo grandes: salões e galerias saem sempre completos; quantos dos outros quartos têm móveis. Menos quartos, mapa mais leve
 - variedade (Variação): 0 (Pouca), 0.6 (Média), 1 (Muita). Variação de móveis entre cômodos iguais
 - tecidos (Panos): 0 (Nenhum), 0.5 (Alguns), 1 (Muitos). Tapetes, toalhas, tapeçarias e bandeiras
 - bagunca (Arrumação): 0 (Organizados), 0.2 (Normal), 0.7 (Bagunça). Alinhamento dos móveis

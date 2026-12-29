@@ -97,9 +97,99 @@ morte	Caveira da morte	Ataques mágicos
 mao	Mão gigante	Ataques mágicos	
 chuva_de_laminas	Chuva de lâminas	Ataques mágicos	
 fogos	Fogos de artifício	Ataques mágicos	
+dragao	Dragão que ataca	Criaturas	voa até o alvo
+dragao_em_volta	Dragão em círculo	Criaturas	pode durar
+dragao_alado	Dragão de asas que mergulha	Criaturas	voa até o alvo
+sopro_do_dragao	Sopro do dragão	Criaturas	voa até o alvo
+leao	Leão que ataca	Criaturas	voa até o alvo
+espirito_leao	Espírito do leão	Criaturas	
+tigre	Tigre que ataca	Criaturas	voa até o alvo
+espirito_tigre	Espírito do tigre	Criaturas	
+lobo	Lobo que ataca	Criaturas	voa até o alvo
+matilha	Matilha que ataca	Criaturas	voa até o alvo
+espirito_lobo	Espírito do lobo	Criaturas	
+urso	Urso que ataca	Criaturas	voa até o alvo
+espirito_urso	Espírito do urso	Criaturas	
+serpente	Cobra que dá o bote	Criaturas	voa até o alvo
+serpente_em_volta	Cobra que aperta	Criaturas	pode durar
+garca	Garça que mergulha	Criaturas	voa até o alvo
+aguia	Águia que mergulha	Criaturas	voa até o alvo
+fenix	Fênix que mergulha	Criaturas	voa até o alvo
+fenix_renasce	Fênix que renasce	Criaturas	
+grifo	Grifo que mergulha	Criaturas	voa até o alvo
+cervo	Cervo que ataca	Criaturas	voa até o alvo
+gato	Gato que ataca	Criaturas	voa até o alvo
+cachorro	Cachorro que ataca	Criaturas	voa até o alvo
+javali	Javali que investe	Criaturas	voa até o alvo
+sapo	Sapo que pula	Criaturas	voa até o alvo
+leao_linha	Leão: investida em linha	Criaturas em linha	voa até o alvo
+tigre_linha	Tigre: investida em linha	Criaturas em linha	voa até o alvo
+gato_linha	Gato: investida em linha	Criaturas em linha	voa até o alvo
+lobo_linha	Lobo: investida em linha	Criaturas em linha	voa até o alvo
+cachorro_linha	Cachorro: investida em linha	Criaturas em linha	voa até o alvo
+urso_linha	Urso: investida em linha	Criaturas em linha	voa até o alvo
+cervo_linha	Cervo: investida em linha	Criaturas em linha	voa até o alvo
+javali_linha	Javali: investida em linha	Criaturas em linha	voa até o alvo
+sapo_linha	Sapo: investida em linha	Criaturas em linha	voa até o alvo
+serpente_linha	Cobra: investida em linha	Criaturas em linha	voa até o alvo
+aguia_linha	Águia: investida em linha	Criaturas em linha	voa até o alvo
+garca_linha	Garça: investida em linha	Criaturas em linha	voa até o alvo
+fenix_linha	Fênix: investida em linha	Criaturas em linha	voa até o alvo
+grifo_linha	Grifo: investida em linha	Criaturas em linha	voa até o alvo
+dragao_alado_linha	Dragão de asas: investida em linha	Criaturas em linha	voa até o alvo
+dragao_linha	Dragão: investida em linha	Criaturas em linha	voa até o alvo
+leao_area	Leão: explosão em área	Criaturas em área	
+tigre_area	Tigre: explosão em área	Criaturas em área	
+gato_area	Gato: explosão em área	Criaturas em área	
+lobo_area	Lobo: explosão em área	Criaturas em área	
+cachorro_area	Cachorro: explosão em área	Criaturas em área	
+urso_area	Urso: explosão em área	Criaturas em área	
+cervo_area	Cervo: explosão em área	Criaturas em área	
+javali_area	Javali: explosão em área	Criaturas em área	
+sapo_area	Sapo: explosão em área	Criaturas em área	
+serpente_area	Cobra: explosão em área	Criaturas em área	
+aguia_area	Águia: explosão em área	Criaturas em área	
+garca_area	Garça: explosão em área	Criaturas em área	
+fenix_area	Fênix: explosão em área	Criaturas em área	
+grifo_area	Grifo: explosão em área	Criaturas em área	
+dragao_alado_area	Dragão de asas: explosão em área	Criaturas em área	
+dragao_area	Dragão: explosão em área	Criaturas em área	
+leao_buff	Leão: buff	Criaturas de buff	
+tigre_buff	Tigre: buff	Criaturas de buff	
+gato_buff	Gato: buff	Criaturas de buff	
+lobo_buff	Lobo: buff	Criaturas de buff	
+cachorro_buff	Cachorro: buff	Criaturas de buff	
+urso_buff	Urso: buff	Criaturas de buff	
+cervo_buff	Cervo: buff	Criaturas de buff	
+javali_buff	Javali: buff	Criaturas de buff	
+sapo_buff	Sapo: buff	Criaturas de buff	
+serpente_buff	Cobra: buff	Criaturas de buff	
+aguia_buff	Águia: buff	Criaturas de buff	
+garca_buff	Garça: buff	Criaturas de buff	
+fenix_buff	Fênix: buff	Criaturas de buff	
+grifo_buff	Grifo: buff	Criaturas de buff	
+dragao_alado_buff	Dragão de asas: buff	Criaturas de buff	
+dragao_buff	Dragão: buff	Criaturas de buff	
+leao_debuff	Leão: debuff	Criaturas de debuff	
+tigre_debuff	Tigre: debuff	Criaturas de debuff	
+gato_debuff	Gato: debuff	Criaturas de debuff	
+lobo_debuff	Lobo: debuff	Criaturas de debuff	
+cachorro_debuff	Cachorro: debuff	Criaturas de debuff	
+urso_debuff	Urso: debuff	Criaturas de debuff	
+cervo_debuff	Cervo: debuff	Criaturas de debuff	
+javali_debuff	Javali: debuff	Criaturas de debuff	
+sapo_debuff	Sapo: debuff	Criaturas de debuff	
+serpente_debuff	Cobra: debuff	Criaturas de debuff	
+aguia_debuff	Águia: debuff	Criaturas de debuff	
+garca_debuff	Garça: debuff	Criaturas de debuff	
+fenix_debuff	Fênix: debuff	Criaturas de debuff	
+grifo_debuff	Grifo: debuff	Criaturas de debuff	
+dragao_alado_debuff	Dragão de asas: debuff	Criaturas de debuff	
+dragao_debuff	Dragão: debuff	Criaturas de debuff	
 nuvem	Nuvem e poça	Áreas e paredes	pode durar
 fumaca	Fumaça	Áreas e paredes	pode durar
 tornado	Redemoinho	Áreas e paredes	pode durar
+buraco_crescente	Buraco negro crescente	Áreas e paredes	pode durar
 parede	Parede de labaredas	Áreas e paredes	pode durar
 parede_solida	Parede de blocos	Áreas e paredes	pode durar
 parede_energia	Parede de força	Áreas e paredes	pode durar

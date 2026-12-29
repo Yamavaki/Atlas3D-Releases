@@ -7908,8 +7908,8 @@ teia_parede	Teia na parede	decoracao	1.44 x 1.4 x 0.12
 caixao_fechado	Caixão fechado	decoracao	0.76 x 0.53 x 2.08
 nicho_cranios	Nicho de crânios	decoracao	1.26 x 2.11 x 0.4
 nicho_estatua	Nicho com estátua	decoracao	1.26 x 2.46 x 0.44
-movel_coberto	Poltrona coberta	moveis	1.1 x 1.05 x 1.05
-mesa_coberta	Mesa coberta	moveis	1.96 x 0.82 x 1.11
+movel_coberto	Poltrona coberta	moveis	1.05 x 1 x 1
+mesa_coberta	Mesa coberta	moveis	1.83 x 0.8 x 1.09
 mesa_dissecacao	Mesa de dissecação	moveis	2.13 x 0.98 x 1.19
 vitral_alto	Vitral	decoracao	1.44 x 2.53 x 0.1
 latrina	Latrina	moveis	0.97 x 1.1 x 0.64

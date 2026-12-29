@@ -2,6 +2,23 @@
 
 Para a IA saber o que há de novo. A mais recente vem primeiro.
 
+## 0.1.15
+
+- Entrar na sala funciona na primeira tentativa, mesmo em PCs mais lentos.
+- Tokens pulam (Shift+Espaço), escalam, nadam, cavam e voam. A câmera do jogador fica no token, e a tecla H leva até ele.
+- Carroças com cavalos levam os tokens a bordo.
+- Tela nova de criar token, com recorte automático em imagens com cenário. Fichas podem ficar desconhecidas ou mudar de forma.
+- Imagens no chat, e telas nas cores da ficha.
+- O mestre provoca trovão, raio e terremoto, tranca portas, teleporta tokens e exclui uma construção inteira.
+- Nauren: cada pergunta do Automático abre na tela de quem decide, e há a Ação Remover Condição.
+- D&D: primeira etapa do Automático, com ataque, dano, testes e as ações do turno.
+- Palácios e castelos colossais, pontes com casas em cima, cidades dos dois lados do rio e casas em fileira.
+- Subterrâneo escuro de verdade, e águas que se misturam no encontro.
+- Áreas de magia ficam no mapa enquanto duram, e há criaturas mágicas novas nos efeitos.
+- PCs mais fracos: menos travadas ao abrir o mapa. Mapa com luz gerada refaz a luz uma vez.
+- Novo em efeitos, armas e molduras: dragao, dragao_em_volta, dragao_alado, sopro_do_dragao, leao, espirito_leao, tigre, espirito_tigre, lobo, matilha, espirito_lobo, urso, espirito_urso, serpente_em_volta, garca, aguia, fenix, fenix_renasce, grifo, cervo, gato, cachorro, javali, sapo, leao_linha, tigre_linha, gato_linha, lobo_linha, cachorro_linha, urso_linha, cervo_linha, javali_linha, sapo_linha, serpente_linha, aguia_linha, garca_linha, fenix_linha, grifo_linha, dragao_alado_linha, dragao_linha, leao_area, tigre_area, gato_area, lobo_area, cachorro_area, urso_area, cervo_area, javali_area, sapo_area, serpente_area, aguia_area, garca_area, fenix_area, grifo_area, dragao_alado_area, dragao_area, leao_buff, tigre_buff, gato_buff, lobo_buff e mais 29.
+- Novo em opções dos geradores: mapa: rio_largo, mapa: rio_largo = Não, mapa: rio_largo = 30 m, mapa: rio_largo = 40 m, mapa: rio_largo = 50 m, mapa: rio_largo = 60 m, mapa: rio_largo = 80 m, mapa: cidade.fileira, casa: forma = Colossal irregular, casa: forma = Colossal com torre no meio, casa: forma = Colossal simétrica, casa: forma = Colossal comprida, casa: mobiliados, casa: mobiliados = Poucos, casa: mobiliados = Alguns, casa: mobiliados = Todos, comodo: mobiliados, comodo: mobiliados = Poucos, comodo: mobiliados = Alguns, comodo: mobiliados = Todos, cidade: rio_largo, cidade: rio_largo = Não, cidade: rio_largo = 30 m, cidade: rio_largo = 40 m, cidade: rio_largo = 50 m, cidade: rio_largo = 60 m, cidade: rio_largo = 80 m, cidade: fileira, efeito: efeito = Dragão que ataca, efeito: efeito = Dragão em círculo, efeito: efeito = Dragão de asas que mergulha, efeito: efeito = Sopro do dragão, efeito: efeito = Leão que ataca, efeito: efeito = Espírito do leão, efeito: efeito = Tigre que ataca, efeito: efeito = Espírito do tigre, efeito: efeito = Lobo que ataca, efeito: efeito = Matilha que ataca, efeito: efeito = Espírito do lobo, efeito: efeito = Urso que ataca, efeito: efeito = Espírito do urso, efeito: efeito = Cobra que dá o bote, efeito: efeito = Cobra que aperta, efeito: efeito = Garça que mergulha, efeito: efeito = Águia que mergulha, efeito: efeito = Fênix que mergulha, efeito: efeito = Fênix que renasce, efeito: efeito = Grifo que mergulha, efeito: efeito = Cervo que ataca, efeito: efeito = Gato que ataca, efeito: efeito = Cachorro que ataca, efeito: efeito = Javali que investe, efeito: efeito = Sapo que pula, efeito: efeito = Leão: investida em linha, efeito: efeito = Tigre: investida em linha, efeito: efeito = Gato: investida em linha, efeito: efeito = Lobo: investida em linha, efeito: efeito = Cachorro: investida em linha, efeito: efeito = Urso: investida em linha, efeito: efeito = Cervo: investida em linha e mais 59.
+
 ## 0.1.14
 
 - Nauren: ao mover no combate, uma janela pergunta o tipo de movimento e com o que pagar, como Estamina ou Impulso, antes de o token andar.

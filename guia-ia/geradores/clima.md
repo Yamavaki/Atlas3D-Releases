@@ -9,6 +9,7 @@ O tempo: chuva, neve, nevoeiro... no mapa todo ou numa parte
 - cai (Queda (m/s)): de -4 a 25
 - vento (Vento (m/s)): de 0 a 25
 - escurece (Escurece o céu): de 0 a 1
+- fundo (Escurecer fundo): de 0 a 1
 - nevoa (Névoa ao longe): de 0 a 1
 - veu (Véu ou nevoeiro): de 0 a 1
 - veu_alto (Altura do nevoeiro (m)): de 0.3 a 8

@@ -33,6 +33,7 @@ O mapa inteiro de uma vez: relevo, clima, água, povoado, muralha e masmorra
 - tema (Povo e estilo): "campones", "vila" (Vila medieval), "nobre", "castelo", "sombrio", "enxaimel" (Enxaimel alemão), "gotico" (Gótico francês), "tudor" (Inglês Tudor), "alsaciano" (Alsaciano colorido), "normando", "cotswold" (Chalé inglês de pedra), "flamengo" (Flamengo de tijolo), "hanseatico" (Hanseático, gótico de tijolo), "alpino", "escoces" (Escocês, casa-torre), "saxao" (Saxão, casa comprida), "fronteira" (Fortim de troncos), "toscano" (Italiano, cidade de torres), "veneziano", "iberico", "romanico", "pescadores" (Vila de pescadores), "burgues" (Burguês rico), "brejo" (Vila de brejo, sobre barro), "elfico", "anao", "orc", "goblin", "halfling" (Pequenino), "gnomo", "drow", "infernal" (Tiefling e infernal), "draconato", "feerico" (Feérico e firbolg), "tritao" (Tritão e povo do mar), "celestial" (Aasimar e celestial), "golias" (Golias e gigantes), "gith" (Gith e astral), "reptiliano" (Povo lagarto e yuan-ti), "mortovivo" (Mortos-vivos e vampiros), "orc_torre" (Orc, torres de toras), "orc_couro" (Orc, tendas de couro), "orc_cidadela" (Orc, cidadela de rocha), "anao_montanha" (Anão, salão da montanha), "anao_ouro" (Anão, capital dourada), "anao_aldeia" (Anão, aldeia da encosta), "elfo_alto" (Alto elfo, cidade branca), "elfo_aguas" (Elfo das cascatas, cúpulas), "elfo_floresta" (Elfo da floresta), "elfo_ruina" (Elfo antigo, coberto de mato), "miconideo" (Povo cogumelo), "aarakocra" (Aarakocra, povo pássaro), "kobold", "minotauro", "gnoll", "tabaxi", "centauro", "forjado", "genasi", "duergar" (Duergar, anão cinzento), "tortle" (Tortle, povo tartaruga), "canais" (Cidade dos canais), "reino_branco" (Reino branco), "imperio_ferro" (Império de ferro), "porto_pirata" (Porto pirata), "gente_miuda" (Povo pequeno), "norte_gelado" (Norte gelado), "ilhas_nevoa" (Ilhas da névoa), "jardins_vento" (Jardins do vento), "montanha_estrelas" (Montanha das estrelas), "cid_gotica" (Cidade gótica), "cid_vampirica" (Cidade vampírica), "cid_progresso" (Cidade do progresso), "cid_baixo" (Cidade de baixo), "cid_deco" (Cidade art déco), "oriental", "nordico", "deserto", "japones", "chines", "arabe" (Árabe e mourisco), "egipcio", "indiano", "russo" (Russo e eslavo), "celta", "maia" (Maia e asteca), "romano", "grego", "mediterraneo", "espanhol" (Colonial espanhol), "bizantino", "vitoriano", "gelo" (Palácio de gelo), "cristal" (Palácio de cristal), "doces" (Casa de doces), "ossos" (Fortaleza de ossos), "astral" (Astral, fora do mundo), "queimado". Define casas, móveis e ruas
 - defesa (Defesa): "nenhuma" (Aberto), "palicada", "muralha", "fortaleza" (Muralha de fortaleza), "ruina" (Muralha em ruínas). Muralha ou cerca do povoado
 - cidade.riqueza (Economia): "Do local" (o normal), 0 (Pobre), 1 (Comum), 2 (Nobre), 3 (Real). Define construções, calçamento e interiores
+- rio_largo (Rio largo): "Não" (o normal), 30 (30 m), 40 (40 m), 50 (50 m), 60 (60 m), 80 (80 m). Divide a cidade em dois bairros, ligados por uma ponte de pedra
 - capricho (Detalhe): 0 (Simples), "Normal" (o normal), 2 (Rico). Nível de ornamentação das construções
 - cidade.detalhes (Objetos soltos): de 0 a 1, normal 0.6. Pratos, livros, velas e outros itens sobre os móveis
 - cidade.variedade (Variação): de 0 a 1, normal 0.6. Diferenças entre móveis do mesmo tipo
@@ -60,7 +61,8 @@ O mapa inteiro de uma vez: relevo, clima, água, povoado, muralha e masmorra
 - cidade.sobre_rua (Casas sobre a rua): de 0 a 4. Casas sobre arcos de pedra, com passagem por baixo
 - cidade.portal (Portal na entrada): de 0 a 1. Chance de portal em cada entrada do bairro
 - cidade.frente (Calçada): de 0.6 a 4 m. O passeio entre a rua e as casas
-- cidade.colado (Casas juntas): de 0 a 1. De casas soltas a paredes coladas
+- cidade.colado (Casas juntas): de 0 a 1. Distância entre as casas
+- cidade.fileira (Casas em fileira): de 0 a 1. Casas com parede em comum: 0 não usa, 1 forma ruas contínuas
 - cidade.jardins (Jardins): de 0 a 1. Quantas casas têm murinho, portão e jardim na frente
 - cidade.verde (Verde): de 0 a 1. Árvores, hortas e quintais
 - cidade.movimento (Movimento): de 0 a 1. Carroças, bancas e cargas nas ruas
@@ -105,6 +107,9 @@ Vão em `opcoes`, no `gerar`. O valor entre aspas é o que se escreve; entre par
 
 ## Só com certas escolhas
 
+- com rio_largo = 30, rio_largo = 40, rio_largo = 50, rio_largo = 60, rio_largo = 80: ponte_larg (Largura da ponte): 8 (8 m), "10 m" (o normal), 12 (12 m), 14 (14 m)
+- com rio_largo = 30, rio_largo = 40, rio_largo = 50, rio_largo = 60, rio_largo = 80: vida_ponte (Em cima da ponte): "livre" (Só a ponte), "casas" (Casas e lojas), "torres" (Torres com portão), "feira", "ruina" (Em ruínas). Casas, torres, feira ou ruína sobre a ponte
+- com rio_largo = 30, rio_largo = 40, rio_largo = 50, rio_largo = 60, rio_largo = 80: cais_ponte (Cais da ponte): "nenhum", "pilar" (No pilar), "pilar_duplo" (No pilar, dos dois lados), "largo" (Cais largo), "pier" (Com píer de madeira), "margem" (Na margem), "margem_dupla" (Na margem, dos dois lados), "passeio" (Passeio sob a ponte). Cais no rio com escada até o alto da ponte
 - com cidade.interiores = porcento: cidade.int_alto (Alto): de 0 a 100%, normal 0. Tudo: móveis, objetos soltos, quadros e tecidos
 - com cidade.interiores = porcento: cidade.int_medio (Médio): de 0 a 100%, normal 0. Maioria dos móveis, com menos decoração
 - com cidade.interiores = porcento: cidade.int_baixo (Baixo): de 0 a 100%, normal 0. Móveis essenciais e luzes
