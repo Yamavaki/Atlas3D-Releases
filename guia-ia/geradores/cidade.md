@@ -13,7 +13,7 @@ Um bairro de cidade, com ruas e casas
 - interiores (Nível de detalhe): "equilibrado" (Variado), "leve" (Poucas com interior), "fora" (Somente exterior), "vazia" (Todas sem móveis), "porcento" (Escolher a porcentagem), "casas" (Escolher quantas casas). Menos interiores melhoram o desempenho. Pode ser alterado em cada casa
 - alturas (Altura do mapa): "Do bairro" (o normal), "plano", "algum" (Algum desnível), "vertical", "sorteado". Acerta de uma vez desnível, passarelas, sacadas, donos em cima e escadas nos telhados
 - tracado (Traçado): "Do bairro" (o normal), "organico" (Seguindo o terreno), "reto" (Ruas retas, plano), "torto" (Ruas tortas, plano), "anel" (Em anel), "quadras" (Quadras fechadas). Traçado das ruas
-- praca (Centro): "Do bairro" (o normal), "" (Sem praça), "praca" (Praça com fonte), "praca_jardim" (Praça ajardinada), "feira", "poco_coberto" (Poço coberto), "coreto", "campo_treino" (Campo de treino), "mercado_mezanino" (Mercado com mezanino), "taverna_aberta" (Taverna ao ar livre). Espaço central do bairro
+- praca (Centro): "Do bairro" (o normal), "" (Sem praça), "praca" (Praça com fonte), "praca_jardim" (Praça ajardinada), "feira", "cemiterio", "poco_coberto" (Poço coberto), "coreto", "campo_treino" (Campo de treino), "mercado_mezanino" (Mercado com mezanino), "taverna_aberta" (Taverna ao ar livre). Espaço central do bairro
 - desnivel (Desnível): de 0 a 4 m. Quanto uma rua fica acima da outra: muros de arrimo, rampas, escadarias e ladeiras
 - penhasco (Cidade alta): de 0 a 12 m. Um penhasco separa a cidade baixa da alta, com ladeira para as carroças e escadaria
 - canal (Canal): de 0 a 1. Um canal com cais e pontes no meio de uma das ruas

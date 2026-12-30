@@ -777,6 +777,12 @@ mod_meio_fio	Meio-fio	decoracao	3.99 x 0.11 x 0.2
 mod_toldo	Toldo curvo	decoracao	3.24 x 0.75 x 1.17
 mod_antena	Antena de topo	decoracao	2 x 9.2 x 1.65
 mod_heliponto	Heliponto	decoracao	7.98 x 0.09 x 7.96
+mod_letreiro_pe_9	Letreiro em pé, Boate Vértice	luz	0.22 x 3.04 x 1.02
+mod_letreiro_pe_10	Letreiro em pé, Café Alba	luz	0.22 x 3.04 x 1.02
+mod_letreiro_pe_11	Letreiro em pé, Hotel Aurora	luz	0.22 x 3.04 x 1.02
+mod_letreiro_pe_12	Letreiro em pé, Orbe	luz	0.22 x 3.04 x 1.02
+mod_letreiro_pe_13	Letreiro em pé, Aberto	luz	0.22 x 3.04 x 1.02
+mod_letreiro_pe_14	Letreiro em pé, Lumo	luz	0.22 x 3.04 x 1.02
 mod_letreiro_pe_1	Letreiro em pé, karaokê	luz	0.22 x 3.04 x 1.02
 mod_letreiro_1	Letreiro Lumo	luz	3.24 x 0.86 x 0.21
 mod_letreiro_pe_2	Letreiro em pé, farmácia	luz	0.22 x 3.04 x 1.02
@@ -986,7 +992,6 @@ mod_poste_descer	Poste de descida	moveis	1.4 x 3.6 x 1.38
 mod_cofre	Porta de caixa-forte	moveis	2.8 x 2.7 x 0.63
 mod_bandeiras	Mastros de sala	moveis	1.2 x 2.45 x 0.3
 mod_esteira_ind	Esteira de produção	moveis	3 x 1.08 x 0.85
-mod_braco_robo	Braço robótico	moveis	1.57 x 2.14 x 0.83
 mod_prensa	Prensa hidráulica	moveis	1.92 x 3.05 x 1.21
 mod_tanque	Tanque de processo	moveis	1.95 x 3.15 x 1.72
 mod_caldeira	Caldeira com canos	moveis	3.18 x 3.7 x 1.67
@@ -1115,8 +1120,6 @@ mod_areia_obra	Monte de areia e tijolos	diversos	3.73 x 1.51 x 2
 mod_elevador_obra	Elevador de obra	construcao	1.63 x 12.01 x 1.99
 mod_betoneira	Betoneira	diversos	1.28 x 1.35 x 0.93
 mod_banheiro_quimico	Banheiro químico	construcao	1.16 x 2.5 x 1.17
-mod_conteiner	Contêiner	construcao	6.14 x 2.62 x 2.5
-mod_conteiner_2	Contêiner enferrujado	construcao	6.14 x 2.62 x 2.5
 mod_barreira	Barreira de concreto	construcao	2 x 0.9 x 0.6
 mod_arame	Arame farpado em rolo	construcao	3.02 x 1.3 x 0.94
 mod_sacos_areia	Muro de sacos de areia	construcao	2.54 x 0.98 x 0.42
@@ -1266,7 +1269,6 @@ mod_corrente_gancho	Corrente com gancho	armas	0.29 x 0 x 0.07
 mod_boneco_gigante	Boneco gigante de fábrica	decoracao	4 x 5.6 x 3.4
 mod_caixas_presente	Pilha de caixas de brinquedo	recipientes	2.31 x 1.75 x 0.84
 mod_escada_marinheiro	Escada de marinheiro	construcao	0.75 x 5.02 x 0.83
-mod_robo_soldador	Célula de robôs	armas	3.44 x 1.83 x 4.1
 mod_chassi	Chassi na linha	armas	4.1 x 1.45 x 1.66
 mod_luz_galpao	Luminária de galpão	luz	0.84 x 0 x 0.82
 mod_luz_tubo	Lâmpada de tubo pendurada	luz	1.6 x 0 x 0.2
@@ -1320,6 +1322,136 @@ mod_arcade_dupla	Simulador de corrida	moveis	2.2 x 1.77 x 2.06
 mod_divisoria_vidro	Divisória de vidro fosco	moveis	3.01 x 2.41 x 0.06
 mod_lareira_suspensa	Lareira suspensa	luz	1.7 x 3.35 x 1.67
 mod_cenario_estudio	Parede de cenário escorada	moveis	3.6 x 3 x 1.21
+mod_foguete	Foguete em pé	decoracao	7.44 x 32.2 x 6
+mod_foguete_deitado	Foguete na montagem	decoracao	31.75 x 5.4 x 5.3
+mod_estagio_foguete	Estágio de foguete	decoracao	5.15 x 4.13 x 3.85
+mod_motor_foguete	Motor de foguete	armas	2.4 x 3.25 x 2.4
+mod_capsula_espacial	Cápsula espacial	decoracao	3.8 x 3.5 x 3.8
+mod_satelite	Satélite na bancada	decoracao	7.44 x 3.47 x 1.87
+mod_torre_lancamento	Torre de lançamento	construcao	9.25 x 41.25 x 6
+mod_fuselagem	Seção de avião	decoracao	5.6 x 4.7 x 4.4
+mod_asa_aviao	Asa de avião no gabarito	decoracao	10.5 x 2.05 x 3.31
+mod_turbina_aviao	Turbina de avião no carrinho	armas	3.4 x 3 x 2.5
+mod_portico_montagem	Pórtico de montagem	armas	1.7 x 7.7 x 9.4
+mod_impressora_3d	Impressora 3D industrial	armas	4 x 3.72 x 3.22
+mod_mesa_laser	Mesa de corte a laser	armas	4.6 x 1.45 x 2.1
+mod_bateria_rack	Estante de baterias	armas	3.3 x 3.24 x 0.9
+mod_estante_drones	Estante de drones	recipientes	3.48 x 3 x 0.98
+mod_rack_servidores	Corredor de servidores	armas	3.6 x 2.8 x 0.91
+cyb_mesa_membros	Bancada de membros	armas	2.6 x 2.02 x 1
+cyb_nucleo_fusao	Núcleo de fusão	armas	7.2 x 6.4 x 7.2
+cyb_tanque_clone	Tanque de cultivo	recipientes	1.6 x 3.3 x 1.59
+cyb_esteira	Esteira iluminada	armas	3.1 x 0.88 x 1.03
+cyb_luz_tubo	Tubo de luz ciano	luz	1.7 x 0 x 0.16
+cyb_luz_tubo_rosa	Tubo de luz rosa	luz	1.7 x 0 x 0.16
+cyb_painel_parede	Painel de cabos aceso	construcao	2.4 x 3.2 x 0.38
+cyb_holo_mapa	Mesa com holograma	moveis	2.2 x 1.95 x 2.17
+cyb_bobina	Bobina de energia	armas	2.2 x 4.42 x 2.2
+mod_torre_resfriamento	Torre de resfriamento	construcao	19.06 x 26.1 x 19.06
+mod_esfera_gas	Esfera de gás	recipientes	8.58 x 9.86 x 8.24
+mod_tanque_oleo	Tanque de óleo	recipientes	15.25 x 10.7 x 15.25
+mod_ponte_tubos	Ponte de tubos	construcao	12 x 6.85 x 2.8
+mod_transformador	Transformador da subestação	armas	4.2 x 3.61 x 3
+mod_plataforma_lancamento	Plataforma de lançamento	construcao	18 x 7.1 x 18
+mod_lampada_cultivo	Lâmpada de cultivo	luz	1.4 x 0 x 0.5
+mod_bancada_mudas	Bancada de mudas	jardim	2.62 x 1.38 x 1.1
+mod_cortina_plastico	Cortina de plástico	construcao	2.61 x 2.55 x 0.07
+mod_exaustor	Exaustor com duto	armas	1.66 x 3.53 x 0.52
+mod_pacotes	Pacotes embalados	recipientes	1.18 x 0.44 x 0.52
+mod_balanca	Balança de bancada	armas	0.34 x 0.1 x 0.3
+mod_estante_secreta	Estante que esconde a porta	moveis	2.51 x 2.2 x 0.36
+mod_alambique	Alambique	recipientes	2.62 x 2.36 x 1.5
+mod_prensa_notas	Prensa de dinheiro falso	armas	2.83 x 1.45 x 1.08
+mod_varal_notas	Varal de notas secando	decoracao	2.86 x 2 x 0.06
+mod_carcaca_carro	Carro desmanchado	decoracao	4 x 1.7 x 1.75
+mod_frascos_brilho	Frascos brilhantes	recipientes	1.2 x 0.4 x 0.5
+mod_casco_trailer	Trailer	veiculos	8.52 x 3.3 x 2.46
+mod_lona_teto	Toldo de lona	construcao	5.8 x 2.85 x 3.8
+mod_forno_rotativo	Forno rotativo de cimento	construcao	14.32 x 7.73 x 3.75
+mod_moinho_bolas	Moinho de bolas	construcao	5.15 x 3.27 x 3.57
+mod_monte_calcario	Monte de calcário com esteira	decoracao	7.22 x 3.13 x 5.1
+mod_pallet_sacos	Pallet de sacos de cimento	recipientes	1.2 x 0.93 x 1.1
+mod_injetora	Injetora de plástico	construcao	5.2 x 2.65 x 1.38
+mod_saco_granulado	Sacos de plástico granulado	recipientes	3.23 x 1.3 x 1.14
+mod_engradados	Engradados de plástico	recipientes	1.92 x 1.58 x 0.43
+mod_autoclave	Autoclave de cozinhar latas	construcao	5.1 x 2.96 x 2.95
+mod_enchedora	Enchedora giratória	construcao	4.2 x 2.75 x 2.08
+mod_enchedora_frascos	Enchedora de frascos	construcao	4.2 x 2.75 x 2.08
+mod_pallet_latas	Pallet de latas	recipientes	1.2 x 1.41 x 1.1
+mod_tacho_creme	Tacho de creme	recipientes	2.37 x 3.1 x 2.04
+mod_expositor_cosmeticos	Expositor de cosméticos	moveis	1.5 x 2.1 x 0.45
+mod_navio_conteineiro	Navio porta-contêineres	veiculos	90.45 x 26.9 x 15.56
+mod_navio_petroleiro	Petroleiro	veiculos	94.56 x 23.4 x 17.18
+mod_navio_cruzeiro	Navio de cruzeiro	veiculos	93.71 x 27.4 x 17
+mod_fragata	Fragata	veiculos	69.61 x 18.6 x 10.06
+mod_submarino	Submarino	veiculos	35.23 x 6.8 x 6
+mod_rebocador	Rebocador	veiculos	15.41 x 10.4 x 6.4
+mod_barco_pesca	Barco de pesca	veiculos	13.27 x 7.01 x 6.47
+mod_barco_pesca_2	Barco de pesca vermelho	veiculos	13.27 x 7.01 x 6.47
+mod_lancha	Lancha	veiculos	8.94 x 1.8 x 2.78
+mod_iate	Iate	veiculos	27.7 x 10.03 x 6.38
+cyb_cargueiro	Cargueiro das corporações	veiculos	95.73 x 32.75 x 21.62
+cyb_catamara	Catamarã blindado	veiculos	16.55 x 4.67 x 7.06
+cyb_barcaca	Barcaça-mercado	veiculos	14 x 3.9 x 6.5
+mod_portainer	Guindaste de cais	construcao	17.6 x 37.3 x 54
+cyb_portainer	Guindaste de cais automático	construcao	15.3 x 33.4 x 37.76
+mod_transtainer	Pórtico de pátio	construcao	9.4 x 13.3 x 16.6
+cyb_transtainer	Pórtico de pátio automático	construcao	9.4 x 13.3 x 16.6
+mod_reach_stacker	Empilhadeira de contêiner	veiculos	9.43 x 6.77 x 6.17
+mod_muro_cais	Muro do cais	construcao	10.02 x 0.29 x 3.2
+cyb_muro_cais	Muro do cais iluminado	construcao	10.02 x 0.28 x 3.2
+mod_cabeco	Cabeço de amarração	construcao	0.9 x 0.82 x 0.9
+mod_pontao	Pontão flutuante	construcao	8 x 2.5 x 2.25
+mod_escada_navio	Escada de embarque do navio	construcao	11.36 x 7.24 x 1.64
+mod_farol	Farol moderno	construcao	6.8 x 21.5 x 6.8
+mod_boia_luz	Boia luminosa	construcao	2.2 x 3.1 x 2.2
+mod_braco_petroleo	Braços de carregar petróleo	construcao	7 x 9.98 x 10.74
+mod_carregador_graos	Carregador de grãos	construcao	5.84 x 21 x 34.76
+mod_silo_graos	Silo de grãos	construcao	7.8 x 17 x 7.8
+mod_redes_pesca	Redes e covos de pesca	decoracao	2.72 x 0.96 x 1.4
+mod_caixas_peixe	Caixas de peixe no gelo	comida	2.34 x 0.77 x 0.55
+mod_dc_fileira	Fileira de racks	armas	3.64 x 2.25 x 1.13
+mod_dc_fileira_2	Fileira de racks, armazenamento	armas	3.64 x 2.25 x 1.13
+mod_dc_fileira_branca	Fileira de racks brancos	armas	3.64 x 2.25 x 1.13
+mod_dc_fileira_rubra	Fileira de racks em alarme	armas	3.64 x 2.25 x 1.13
+mod_dc_fileira_morta	Fileira de racks desligada	armas	3.6 x 2.25 x 1.13
+mod_dc_rack	Rack de servidores	armas	0.6 x 2.25 x 1.13
+mod_dc_rack_aberto	Rack aberto em conserto	armas	1.27 x 2.25 x 1.77
+mod_dc_rack_caido	Racks tombados	armas	3.27 x 1.8 x 3.04
+mod_dc_gaiola	Gaiola de racks de cliente	armas	3.66 x 2.7 x 2.18
+mod_dc_rack_rede	Racks de rede e fibra	armas	2.72 x 2.46 x 0.62
+mod_dc_minerador	Estante de mineração	armas	3.04 x 2.25 x 0.66
+mod_dc_fitas	Biblioteca de fitas com robô	armas	4.3 x 2.72 x 1.05
+mod_dc_corredor_frio	Teto de vidro do corredor frio	construcao	3.61 x 2.57 x 2.05
+mod_dc_porta_corredor	Portal do corredor frio	construcao	2.4 x 2.66 x 0.23
+mod_dc_ar	Ar de precisão	armas	2.4 x 2.55 x 0.89
+mod_dc_resfriador	Resfriador de telhado	armas	5.85 x 2.03 x 2.3
+mod_dc_torre_fria	Torre de água gelada	armas	3.02 x 3.7 x 2.66
+mod_dc_parede_ventos	Parede de ventiladores	armas	3.6 x 3 x 0.39
+mod_dc_imersao	Tanque de imersão	recipientes	2.4 x 2.06 x 1.24
+mod_dc_bombas	Bombas de água gelada	armas	3.4 x 2.15 x 1.6
+mod_dc_canos_teto	Canos de água gelada do teto	construcao	6 x 0 x 0.9
+mod_dc_nobreak	Nobreaks	armas	3.6 x 2.46 x 0.87
+mod_dc_gerador	Gerador a diesel em cabine	armas	6.2 x 4.1 x 2.3
+mod_dc_cabos_teto	Bandeja de cabos do teto	construcao	3.6 x 0 x 0.66
+mod_dc_gas	Cilindros de gás contra incêndio	recipientes	3 x 2.8 x 0.51
+mod_dc_piso_aberto	Piso elevado aberto	construcao	2.09 x 0.08 x 1.34
+mod_dc_telao	Parede de monitoramento	armas	6.2 x 3.2 x 0.24
+mod_dc_console	Console curvo de operador	moveis	4.37 x 1.42 x 1.79
+mod_dc_carrinho	Carrinho de manutenção	moveis	0.94 x 1.41 x 0.63
+mod_dc_biometria	Cabine de biometria	construcao	2.08 x 2.66 x 1.9
+mod_dc_leitor	Leitor de íris e cartão	construcao	0.18 x 0.2 x 0.06
+mod_dc_triturador	Triturador de discos	armas	1.1 x 1.4 x 1.53
+mod_dc_discos	Caixas de discos	recipientes	1.66 x 0.82 x 0.69
+cyb_dc_fileira	Fileira de racks de neon	armas	3.61 x 2.55 x 1.26
+cyb_dc_fileira_rosa	Fileira de racks de neon rosa	armas	3.61 x 2.55 x 1.26
+cyb_dc_monolito	Monolito de dados	armas	2.46 x 3.3 x 1.06
+cyb_dc_nucleo	Núcleo da inteligência artificial	armas	5 x 7.04 x 5
+cyb_dc_cadeira	Cadeira de mergulho na rede	moveis	1.56 x 1.98 x 2.4
+cyb_dc_banheira	Banheira de gelo do hacker	recipientes	2.38 x 1.16 x 1
+cyb_dc_imersao	Tanque de imersão ácido	recipientes	2.4 x 2.06 x 1.24
+cyb_dc_cristal	Memória de cristal	armas	1.9 x 3.3 x 1.9
+cyb_dc_cabos_teto	Emaranhado de cabos do teto	construcao	4.87 x 0 x 1.85
 mod_frente_roupas	Vitrine de roupas	construcao	3 x 3.6 x 0.38
 mod_frente_produtos	Vitrine de produtos	construcao	3 x 3.6 x 0.34
 mod_frente_padaria	Vitrine com balcão	construcao	3 x 3.6 x 0.45
@@ -1517,6 +1649,94 @@ pol_bicicleta	Polícia: Bicicleta	veiculos	0.63 x 1.05 x 1.74
 pol_base	Polícia: Base móvel	veiculos	2.92 x 4.5 x 7.54
 cyb_policia	KYOMA Sentinela	veiculos	2.3 x 2.59 x 5.24
 cyb_moto_policia	KYOMA Rastro	veiculos	0.79 x 1.69 x 2.67
+mod_conteiner	Contêiner	construcao	6.06 x 2.6 x 2.44
+mod_conteiner_2	Contêiner enferrujado	construcao	6.06 x 2.6 x 2.44
+ctn_12	Contêiner longo	construcao	12.19 x 2.6 x 2.44
+ctn_alto	Contêiner alto	construcao	12.19 x 2.9 x 2.44
+ctn_mini	Contêiner pequeno	construcao	3 x 2.4 x 2.44
+ctn_mare	Contêiner Maré Alta	construcao	6.06 x 2.6 x 2.44
+ctn_voltara	Contêiner Voltara	construcao	12.19 x 2.6 x 2.44
+ctn_imperador	Contêiner Imperador	construcao	6.06 x 2.6 x 2.44
+ctn_aberta	Contêiner de portas abertas	construcao	6.06 x 2.6 x 2.44
+ctn_armas	Contêiner com armas	construcao	6.06 x 2.6 x 2.44
+ctn_vazio	Contêiner vazio aberto	construcao	6.06 x 2.6 x 2.44
+ctn_abandonado	Contêiner abandonado	construcao	6.06 x 2.6 x 2.44
+ctn_jaula	Contêiner jaula	construcao	6.06 x 2.6 x 2.44
+ctn_blindado	Contêiner blindado	construcao	6.06 x 2.7 x 2.44
+ctn_frio	Contêiner frigorífico	construcao	6.06 x 2.6 x 2.44
+ctn_frio_12	Frigorífico longo	construcao	12.19 x 2.9 x 2.44
+ctn_tanque	Contêiner tanque	construcao	6.06 x 2.6 x 2.44
+ctn_tanque_gas	Tanque de gás	construcao	6.06 x 2.6 x 2.44
+ctn_minerio	Contêiner de minério	construcao	6.06 x 1.6 x 2.44
+ctn_lona	Contêiner de lona	construcao	6.06 x 2.6 x 2.44
+ctn_sucata	Contêiner de sucata	construcao	6.06 x 2 x 2.44
+ctn_plataforma	Plataforma com canos	construcao	12.19 x 2.6 x 2.44
+ctn_toras	Plataforma com toras	construcao	6.06 x 2.6 x 2.44
+ctn_escritorio	Escritório de obra	construcao	6.06 x 3 x 2.44
+ctn_loja	Loja em contêiner	construcao	6.06 x 2.7 x 2.44
+ctn_gerador	Contêiner gerador	construcao	6.06 x 2.6 x 2.44
+cyb_ctn	Contêiner KYOMA	construcao	6.06 x 2.7 x 2.44
+cyb_ctn_12	Contêiner das corporações	construcao	12.19 x 2.9 x 2.44
+cyb_ctn_servidor	Contêiner de servidores	construcao	6.06 x 2.9 x 2.44
+cyb_ctn_frio	Criogenia	construcao	6.06 x 2.9 x 2.44
+cyb_ctn_loja	Barraca neon	construcao	6.06 x 2.8 x 2.44
+cyb_ctn_casa	Moradia em contêiner	construcao	6.06 x 2.7 x 2.44
+mod_pilha_conteiner_1	Pilha de contêineres	construcao	6.06 x 5.2 x 2.44
+cyb_pilha_conteiner_1	Pilha das corporações	construcao	6.06 x 5.2 x 2.44
+mod_pilha_conteiner_2	Pilha de contêineres	construcao	6.06 x 5.2 x 4.94
+cyb_pilha_conteiner_2	Pilha das corporações	construcao	6.06 x 5.2 x 4.94
+mod_pilha_conteiner_3	Pilha de contêineres	construcao	6.06 x 7.8 x 4.94
+cyb_pilha_conteiner_3	Pilha das corporações	construcao	6.06 x 7.8 x 4.94
+mod_pilha_conteiner_4	Pilha de contêineres	construcao	6.06 x 5.2 x 7.44
+cyb_pilha_conteiner_4	Pilha das corporações	construcao	6.06 x 5.2 x 7.44
+mod_pilha_conteiner_5	Pilha de contêineres	construcao	6.06 x 10.4 x 7.44
+cyb_pilha_conteiner_5	Pilha das corporações	construcao	6.06 x 10.4 x 7.44
+mod_braco_robo	Braço robótico	moveis	1.96 x 1.99 x 0.91
+rob_braco_leve	Braço leve	armas	1.18 x 1.65 x 0.61
+rob_braco_solda	Braço de solda	armas	1.54 x 1.56 x 0.84
+rob_braco_ventosa	Braço de ventosas	armas	2.28 x 2.03 x 0.95
+rob_braco_trilho	Braço no trilho	armas	4.07 x 2.11 x 0.86
+rob_braco_teto	Braço preso no teto	armas	1.49 x 1.5 x 0.76
+mod_braco_gigante	Braço robótico gigante	armas	3.48 x 4.58 x 2.05
+cyb_braco_robo	Braço das corporações	armas	1.66 x 1.66 x 0.76
+mod_robo_soldador	Célula de robôs	armas	3.5 x 1.55 x 3.87
+mod_agv	Carrinho robô	recipientes	1.7 x 1.13 x 1.06
+rob_agv_caixa	Carrinho com caixa	recipientes	1.7 x 1.07 x 1.06
+rob_agv_estante	Carrinho de estante	recipientes	1.7 x 1.81 x 1.06
+rob_agv_braco	Carrinho com braço	recipientes	1.7 x 1.7 x 1.06
+cyb_agv	Carrinho de servidor	recipientes	1.7 x 1.63 x 1.06
+cyb_androide	Androide na doca	decoracao	1.3 x 2.66 x 1
+cyb_androides_trilho	Androides no trilho	decoracao	4.4 x 2.72 x 0.42
+rob_androide	Androide	decoracao	0.66 x 1.86 x 0.35
+rob_guarda	Androide de guarda	decoracao	1 x 1.99 x 1.11
+rob_choque	Androide de choque	decoracao	1.04 x 2.09 x 0.57
+rob_operario	Androide operário	decoracao	0.57 x 1.89 x 0.99
+rob_carregador	Androide carregador	decoracao	0.76 x 2.03 x 1.3
+rob_garcom	Androide garçom	decoracao	0.78 x 1.82 x 0.55
+rob_esqueleto	Androide exposto	decoracao	0.61 x 1.83 x 0.99
+rob_caido	Androide destruído	decoracao	1.1 x 0.61 x 1.84
+cyb_mecha	Mecha	decoracao	6.11 x 9.87 x 3.99
+cyb_mecha_guerra	Mecha de guerra	decoracao	6.29 x 9.87 x 3.99
+cyb_mecha_carga	Mecha de carga	decoracao	2.3 x 3.7 x 2.25
+cyb_mecha_serra	Mecha de demolição	decoracao	3.53 x 5.33 x 4.09
+cyb_mecha_torso	Torso de mecha na montagem	decoracao	3 x 3.97 x 2.96
+cyb_mecha_membro	Braço de mecha no berço	decoracao	5.4 x 2.3 x 1.65
+rob_cao	Cão robô	decoracao	0.43 x 0.7 x 0.94
+rob_cao_policia	Cão robô da polícia	decoracao	0.48 x 0.99 x 1.06
+rob_cao_guerra	Cão robô de combate	decoracao	0.52 x 1.26 x 1.27
+rob_cao_inspecao	Cão robô de inspeção	decoracao	0.43 x 1.4 x 0.98
+rob_aranha	Aranha de combate	decoracao	2.97 x 2.15 x 2.51
+rob_aranha_gigante	Aranha gigante	decoracao	7.72 x 5.59 x 6.52
+rob_drone	Drone	decoracao	0.98 x 1.7 x 0.98
+rob_drone_guerra	Drone armado	decoracao	1.87 x 1.79 x 1.87
+rob_drone_carga	Drone de entrega	decoracao	1.57 x 1.76 x 1.57
+rob_torreta	Torreta	decoracao	1.31 x 1.09 x 1.52
+rob_torreta_teto	Torreta de teto	decoracao	0.54 x 0.68 x 0.86
+rob_desarma	Robô antibombas	decoracao	0.78 x 1.43 x 1.64
+rob_tanquinho	Robô de combate	decoracao	1.09 x 1.29 x 1.87
+rob_faxina	Robô de limpeza	decoracao	0.67 x 0.99 x 0.9
+rob_atendente	Robô atendente	decoracao	0.55 x 1.39 x 0.55
+rob_patrulha	Robô de patrulha	decoracao	0.8 x 1.72 x 0.8
 ast_altar	Altar astral	luz	2 x 2.04 x 1.1
 ast_arandela	Arandela astral	luz	0.25 x 0.41 x 0.36
 ast_arco	Portal para longe	luz	3.16 x 3.32 x 2.85
@@ -4353,6 +4573,257 @@ tri_quina_pe	Quina de coral (pé)	decoracao	1.21 x 0.9 x 1.29
 tri_quina_topo	Quina de coral (topo)	decoracao	0.8 x 1.95 x 0.79
 tri_rede	Rede com boias e estrelas	decoracao	2.02 x 2.39 x 0.29
 tri_tentaculos	Tentáculos do beiral	decoracao	1.13 x 1.05 x 0.52
+cem_anao_a	Túmulo simples anão	decoracao	0.68 x 0.72 x 0.33
+cem_anao_b	Túmulo anão	decoracao	0.95 x 1.33 x 0.62
+cem_anao_c	Túmulo rico anão	decoracao	1 x 1.86 x 0.85
+cem_anao_m	Túmulo de família anão	luz	3.2 x 2.55 x 2.51
+cem_ar_a	Túmulo simples do céu	decoracao	0.74 x 1.76 x 0.55
+cem_ar_b	Túmulo do céu	decoracao	2.27 x 1.6 x 0.55
+cem_ar_c	Túmulo rico do céu	decoracao	2.11 x 2.33 x 2.1
+cem_ar_m	Túmulo de família do céu	decoracao	2.96 x 3.2 x 2.96
+cem_arabe_a	Túmulo simples árabe	decoracao	0.7 x 0.72 x 1.59
+cem_arabe_b	Túmulo árabe	decoracao	0.62 x 1.36 x 1.9
+cem_arabe_c	Túmulo rico árabe	decoracao	1.2 x 1.11 x 2.2
+cem_arabe_m	Túmulo de família árabe	decoracao	2.6 x 4.34 x 2.6
+cem_astral_a	Túmulo simples de cristal	decoracao	0.64 x 1.1 x 0.44
+cem_astral_b	Túmulo de cristal	luz	0.75 x 1.5 x 0.72
+cem_astral_c	Túmulo rico de cristal	luz	1.53 x 2.35 x 0.95
+cem_astral_m	Túmulo de família de cristal	luz	2.26 x 2.88 x 2.1
+cem_banco	Banco de pedra do cemitério	decoracao	1.49 x 0.49 x 0.45
+cem_caixao	Caixão sobre os cavaletes	decoracao	0.82 x 1.28 x 1.9
+cem_celestial_a	Túmulo simples celestial	decoracao	0.42 x 1 x 0.15
+cem_celestial_b	Túmulo celestial	decoracao	1.44 x 1.62 x 0.49
+cem_celestial_c	Túmulo rico celestial	luz	0.98 x 2.32 x 0.98
+cem_celestial_m	Túmulo de família celestial	luz	2.26 x 3.33 x 1.67
+cem_celta_a	Túmulo simples celta	decoracao	0.5 x 1.1 x 0.29
+cem_celta_b	Túmulo celta	decoracao	0.86 x 1.35 x 0.25
+cem_celta_c	Túmulo rico celta	decoracao	1.34 x 2.49 x 0.9
+cem_celta_m	Túmulo de família celta	decoracao	3 x 1.42 x 2.82
+cem_chines_a	Túmulo simples chinês	decoracao	0.54 x 0.92 x 0.32
+cem_chines_b	Túmulo chinês	decoracao	1.2 x 1.52 x 0.6
+cem_chines_c	Túmulo rico chinês	decoracao	2.5 x 1.05 x 2.48
+cem_chines_m	Túmulo de família chinês	decoracao	3.5 x 3.54 x 3.5
+cem_classico_a	Túmulo simples clássico	decoracao	0.6 x 1.17 x 0.3
+cem_classico_b	Túmulo clássico	decoracao	0.85 x 1.59 x 0.85
+cem_classico_c	Túmulo rico clássico	decoracao	1.1 x 1.1 x 2.1
+cem_classico_m	Túmulo de família clássico	decoracao	2.5 x 2.83 x 2.6
+cem_cob_cascalho	Cova de cascalho	decoracao	0.99 x 0.12 x 1.93
+cem_cob_conchas	Cova de conchas	decoracao	0.94 x 0.12 x 1.76
+cem_cob_cristal	Cova de cristais	decoracao	0.97 x 0.21 x 1.8
+cem_cob_ladrilho	Cova de azulejo	decoracao	0.89 x 0.35 x 1.83
+cem_cob_laje	Laje de cova	decoracao	0.89 x 0.14 x 1.83
+cem_cob_madeira	Tampa de tábuas	decoracao	0.88 x 0.13 x 1.8
+cem_cob_moldura	Canteiro da cova	decoracao	0.99 x 0.28 x 1.93
+cem_cob_musgo	Leito de musgo	decoracao	0.92 x 0.25 x 1.85
+cem_cob_ossos	Cova marcada de ossos	decoracao	0.91 x 0.2 x 1.79
+cem_cob_pedras	Contorno de seixos	decoracao	1.02 x 0.13 x 1.97
+cem_cob_relva	Montinho de relva	decoracao	0.92 x 0.17 x 1.8
+cem_cob_terra	Cova recente	decoracao	0.98 x 0.26 x 1.83
+cem_coroa	Coroa de flores	decoracao	0.72 x 1.02 x 0.62
+cem_cova_aberta	Cova aberta	decoracao	2.03 x 1.43 x 2.14
+cem_cova_violada	Cova violada	decoracao	2.02 x 0.51 x 2.4
+cem_coveiro	Ferramentas do coveiro	decoracao	1.29 x 1.3 x 1
+cem_cristao_a	Túmulo simples de cruz	decoracao	0.6 x 1 x 0.12
+cem_cristao_b	Túmulo de cruz	decoracao	0.6 x 0.95 x 0.18
+cem_cristao_c	Túmulo rico de cruz	decoracao	0.9 x 1.61 x 0.6
+cem_cristao_m	Túmulo de família de cruz	decoracao	1.5 x 1.84 x 2.3
+cem_cruz_tombada	Cruz tombada	decoracao	0.66 x 0.24 x 0.89
+cem_cy_altar	Altar de neon	luz	1.47 x 1.75 x 0.7
+cem_cy_ancora	Túmulo de neon, âncora	decoracao	0.64 x 1.31 x 0.4
+cem_cy_ankh	Túmulo de neon, chave da vida	decoracao	0.64 x 1.31 x 0.4
+cem_cy_asa	Túmulo de neon, asas	decoracao	0.64 x 1.26 x 0.4
+cem_cy_capsula	Cápsula de criônica	luz	1.33 x 1.01 x 2.11
+cem_cy_caveira	Túmulo de neon, caveira	decoracao	0.64 x 1.26 x 0.48
+cem_cy_celta	Túmulo de neon, cruz de anel	decoracao	0.64 x 1.31 x 0.4
+cem_cy_chama	Túmulo de neon, chama	decoracao	0.64 x 1.3 x 0.4
+cem_cy_chifre	Túmulo de neon, chifres	decoracao	0.64 x 1.28 x 0.4
+cem_cy_cob_cinza	Cova de chapa	decoracao	0.9 x 0.14 x 1.79
+cem_cy_cob_circuito	Laje de circuito	decoracao	0.87 x 0.11 x 1.79
+cem_cy_cogumelo	Túmulo de neon, cogumelo	decoracao	0.64 x 1.28 x 0.4
+cem_cy_concha	Túmulo de neon, concha	decoracao	0.64 x 1.3 x 0.4
+cem_cy_crisantemo	Túmulo de neon, crisântemo	decoracao	0.64 x 1.28 x 0.4
+cem_cy_cristal	Túmulo de neon, cristal	decoracao	0.64 x 1.18 x 0.4
+cem_cy_cruz	Túmulo de neon, cruz	decoracao	0.64 x 1.31 x 0.4
+cem_cy_cruz_russa	Túmulo de neon, cruz de três braços	decoracao	0.64 x 1.31 x 0.4
+cem_cy_dragao	Túmulo de neon, dragão	decoracao	0.64 x 1.3 x 0.4
+cem_cy_drone	Drone do incenso	decoracao	0.96 x 2.01 x 0.98
+cem_cy_engrenagem	Túmulo de neon, engrenagem	decoracao	0.64 x 1.28 x 0.4
+cem_cy_espiral	Túmulo de neon, espiral	decoracao	0.64 x 1.29 x 0.4
+cem_cy_estrela	Túmulo de neon, estrela	decoracao	0.64 x 1.34 x 0.4
+cem_cy_ferradura	Túmulo de neon, ferradura	decoracao	0.64 x 1.3 x 0.4
+cem_cy_flor	Túmulo de neon, flor	decoracao	0.64 x 1.26 x 0.4
+cem_cy_folha	Túmulo de neon, folha	decoracao	0.64 x 1.34 x 0.4
+cem_cy_garra	Túmulo de neon, garras	decoracao	0.64 x 1.27 x 0.4
+cem_cy_holo	Memorial holográfico	luz	3.3 x 3.78 x 3.39
+cem_cy_lotus	Túmulo de neon, lótus	decoracao	0.64 x 1.26 x 0.4
+cem_cy_louro	Túmulo de neon, louros	decoracao	0.64 x 1.28 x 0.4
+cem_cy_lua	Túmulo de neon, lua	decoracao	0.64 x 1.26 x 0.4
+cem_cy_machado	Túmulo de neon, machado	decoracao	0.64 x 1.31 x 0.4
+cem_cy_martelo	Túmulo de neon, martelo	decoracao	0.64 x 1.26 x 0.4
+cem_cy_montanha	Túmulo de neon, montanha	decoracao	0.64 x 1.31 x 0.4
+cem_cy_nome	Túmulo de neon, nome	decoracao	0.64 x 1.22 x 0.4
+cem_cy_olho	Túmulo de neon, olho	decoracao	0.64 x 1.21 x 0.4
+cem_cy_onda	Túmulo de neon, onda	decoracao	0.64 x 1.24 x 0.4
+cem_cy_parede	Columbário de telas	luz	5.52 x 3.35 x 1.92
+cem_cy_pata	Túmulo de neon, pegada	decoracao	0.64 x 1.26 x 0.4
+cem_cy_pilha	Covas empilhadas	luz	3.09 x 2.01 x 2.18
+cem_cy_portao	Portal de neon do cemitério	luz	4.63 x 4.07 x 0.9
+cem_cy_poste	Poste-costela	luz	1.01 x 3.14 x 0.48
+cem_cy_runa	Túmulo de neon, runas	decoracao	0.64 x 1.31 x 0.4
+cem_cy_servidor	Servidor das memórias	luz	1.09 x 1.93 x 0.89
+cem_cy_sol	Túmulo de neon, sol	decoracao	0.64 x 1.3 x 0.4
+cem_cy_teia	Túmulo de neon, teia	decoracao	0.64 x 1.3 x 0.4
+cem_cy_torre	Torre de urnas	luz	2.9 x 6.22 x 2.9
+cem_cy_velas	Velas de LED	luz	0.43 x 0.28 x 0.34
+cem_dragao_a	Túmulo simples dracônico	decoracao	0.63 x 1.1 x 0.59
+cem_dragao_b	Túmulo dracônico	decoracao	0.82 x 1 x 0.86
+cem_dragao_c	Túmulo rico dracônico	decoracao	1.04 x 2.08 x 1.04
+cem_dragao_m	Túmulo de família dracônico	decoracao	1.97 x 2.23 x 3.22
+cem_drow_a	Túmulo simples drow	decoracao	0.43 x 1 x 0.38
+cem_drow_b	Túmulo drow	decoracao	1.08 x 1.6 x 0.47
+cem_drow_c	Túmulo rico drow	decoracao	1.11 x 2.15 x 0.95
+cem_drow_m	Túmulo de família drow	luz	2.59 x 3.72 x 2.6
+cem_egipcio_a	Túmulo simples egípcio	decoracao	0.55 x 0.85 x 0.18
+cem_egipcio_b	Túmulo egípcio	decoracao	1 x 1.4 x 0.55
+cem_egipcio_c	Túmulo rico egípcio	decoracao	1.35 x 2.3 x 1.36
+cem_egipcio_m	Túmulo de família egípcio	decoracao	2.9 x 1.5 x 3.18
+cem_elfico_a	Túmulo simples élfico	decoracao	0.42 x 0.95 x 0.13
+cem_elfico_b	Túmulo élfico	decoracao	0.92 x 1.45 x 0.15
+cem_elfico_c	Túmulo rico élfico	luz	1.9 x 2.12 x 0.99
+cem_elfico_m	Túmulo de família élfico	decoracao	2.78 x 3.9 x 2.9
+cem_engenho_a	Túmulo simples de engrenagem	decoracao	0.55 x 0.88 x 0.3
+cem_engenho_b	Túmulo de engrenagem	decoracao	0.84 x 1.56 x 0.55
+cem_engenho_c	Túmulo rico de engrenagem	luz	1.1 x 2.1 x 1.09
+cem_engenho_m	Túmulo de família de engrenagem	decoracao	2 x 3.32 x 2
+cem_felino_a	Túmulo simples felino	decoracao	0.52 x 0.86 x 0.18
+cem_felino_b	Túmulo felino	decoracao	0.61 x 1.08 x 0.69
+cem_felino_c	Túmulo rico felino	decoracao	0.99 x 2.26 x 0.99
+cem_felino_m	Túmulo de família felino	decoracao	3.1 x 1.55 x 2.78
+cem_flores_amarela	Calêndulas de cova	decoracao	0.35 x 0.43 x 0.37
+cem_flores_azul	Flores azuis de cova	decoracao	0.35 x 0.43 x 0.37
+cem_flores_branca	Lírios de cova	decoracao	0.35 x 0.43 x 0.37
+cem_flores_rosa	Flores de cova	decoracao	0.35 x 0.43 x 0.37
+cem_fungo_a	Túmulo simples de cogumelos	decoracao	0.75 x 0.8 x 0.6
+cem_fungo_b	Túmulo de cogumelos	decoracao	1.48 x 0.69 x 1.49
+cem_fungo_c	Túmulo rico de cogumelos	luz	1.29 x 1.2 x 2.19
+cem_fungo_m	Túmulo de família de cogumelos	luz	3.2 x 3.12 x 3.12
+cem_gigante_a	Túmulo simples de pedra bruta	decoracao	0.65 x 1.4 x 0.45
+cem_gigante_b	Túmulo de pedra bruta	decoracao	0.99 x 1.7 x 0.84
+cem_gigante_c	Túmulo rico de pedra bruta	decoracao	2.07 x 2.28 x 0.79
+cem_gigante_m	Túmulo de família de pedra bruta	decoracao	3.33 x 1.95 x 3.18
+cem_goblin_a	Túmulo simples goblin	decoracao	0.53 x 0.88 x 0.18
+cem_goblin_b	Túmulo goblin	decoracao	0.61 x 0.94 x 0.67
+cem_goblin_c	Túmulo rico goblin	decoracao	1.58 x 1.7 x 1.29
+cem_goblin_m	Túmulo de família goblin	decoracao	2.4 x 2.6 x 2.2
+cem_gotico_a	Túmulo simples gótico	decoracao	0.58 x 1.05 x 0.19
+cem_gotico_b	Túmulo gótico	decoracao	0.89 x 1.7 x 0.42
+cem_gotico_c	Túmulo rico gótico	decoracao	1.35 x 2.39 x 0.8
+cem_gotico_m	Túmulo de família gótico	decoracao	1.7 x 1.66 x 2.5
+cem_indiano_a	Túmulo simples indiano	decoracao	0.7 x 0.76 x 0.7
+cem_indiano_b	Túmulo indiano	decoracao	0.85 x 1.41 x 0.56
+cem_indiano_c	Túmulo rico indiano	decoracao	1.35 x 1.82 x 1.35
+cem_indiano_m	Túmulo de família indiano	decoracao	2.9 x 3.91 x 2.9
+cem_infernal_a	Túmulo simples infernal	decoracao	0.84 x 1 x 0.2
+cem_infernal_b	Túmulo infernal	luz	1.11 x 1.75 x 0.6
+cem_infernal_c	Túmulo rico infernal	decoracao	1.33 x 1.05 x 2.1
+cem_infernal_m	Túmulo de família infernal	luz	2.3 x 3.35 x 1.6
+cem_japones_a	Túmulo simples japonês	decoracao	0.62 x 0.88 x 0.62
+cem_japones_b	Túmulo japonês	decoracao	0.9 x 1.69 x 0.9
+cem_japones_c	Túmulo rico japonês	decoracao	1.04 x 2.04 x 1.04
+cem_japones_m	Túmulo de família japonês	luz	2.4 x 1.78 x 2.3
+cem_lampiao_alma	Lampião de cova	luz	0.18 x 0.32 x 0.16
+cem_lanterna_pedra	Lanterna de pedra do cemitério	luz	0.72 x 1.5 x 0.62
+cem_lapide_partida	Lápide partida	decoracao	0.76 x 0.46 x 0.92
+cem_latino_a	Túmulo simples colonial	decoracao	0.46 x 1.17 x 0.42
+cem_latino_b	Túmulo colonial	decoracao	0.79 x 1.83 x 0.6
+cem_latino_c	Túmulo rico colonial	decoracao	1.14 x 1.6 x 2.08
+cem_latino_m	Túmulo de família colonial	decoracao	3.02 x 2.53 x 1.1
+cem_maia_a	Túmulo simples maia	decoracao	0.62 x 0.65 x 0.43
+cem_maia_b	Túmulo maia	decoracao	0.95 x 1.49 x 0.6
+cem_maia_c	Túmulo rico maia	luz	1.5 x 1.48 x 1.2
+cem_maia_m	Túmulo de família maia	decoracao	3 x 3.25 x 3.19
+cem_mar_a	Túmulo simples do mar	decoracao	0.61 x 1.55 x 0.54
+cem_mar_b	Túmulo do mar	decoracao	1.24 x 1.09 x 0.49
+cem_mar_c	Túmulo rico do mar	decoracao	1.7 x 2.17 x 1.47
+cem_mar_m	Túmulo de família do mar	luz	2.17 x 3.15 x 2.17
+cem_md_ancora	Túmulo moderno, âncora	decoracao	0.79 x 1.08 x 0.36
+cem_md_ankh	Túmulo moderno, chave da vida	decoracao	0.79 x 1.15 x 0.36
+cem_md_arvore	Árvore da memória	decoracao	2.97 x 3.01 x 2.94
+cem_md_asa	Túmulo moderno, asas	decoracao	0.79 x 1.15 x 0.36
+cem_md_balizador	Luz de caminho	luz	0.24 x 0.7 x 0.24
+cem_md_banco	Banco curvo do cemitério	decoracao	2.03 x 0.47 x 0.69
+cem_md_casal	Túmulo de casal	decoracao	2.08 x 1.14 x 2.08
+cem_md_caveira	Túmulo moderno, caveira	decoracao	0.79 x 0.9 x 0.36
+cem_md_celta	Túmulo moderno, cruz de anel	decoracao	0.79 x 1.15 x 0.36
+cem_md_chama	Túmulo moderno, chama	decoracao	0.79 x 1.22 x 0.36
+cem_md_chifre	Túmulo moderno, chifres	decoracao	0.79 x 0.9 x 0.36
+cem_md_cob_grama	Canteiro com borda de aço	decoracao	0.92 x 0.26 x 1.86
+cem_md_cob_marmore	Lousa de granito	decoracao	0.87 x 0.12 x 1.79
+cem_md_cogumelo	Túmulo moderno, cogumelo	decoracao	0.79 x 0.9 x 0.36
+cem_md_columbario	Columbário redondo	decoracao	3.3 x 2.64 x 3.3
+cem_md_concha	Túmulo moderno, concha	decoracao	0.79 x 1.05 x 0.36
+cem_md_crisantemo	Túmulo moderno, crisântemo	decoracao	0.79 x 1.08 x 0.36
+cem_md_cristal	Túmulo moderno, cristal	decoracao	0.79 x 1.05 x 0.36
+cem_md_cruz	Túmulo moderno, cruz	decoracao	0.79 x 1.05 x 0.36
+cem_md_cruz_militar	Cruz militar	decoracao	0.57 x 0.95 x 0.08
+cem_md_cruz_russa	Túmulo moderno, cruz de três braços	decoracao	0.79 x 1.08 x 0.36
+cem_md_dragao	Túmulo moderno, dragão	decoracao	0.79 x 1.15 x 0.36
+cem_md_engrenagem	Túmulo moderno, engrenagem	decoracao	0.79 x 1.08 x 0.36
+cem_md_espiral	Túmulo moderno, espiral	decoracao	0.79 x 1.05 x 0.36
+cem_md_estrela	Túmulo moderno, estrela	decoracao	0.79 x 1.15 x 0.36
+cem_md_ferradura	Túmulo moderno, ferradura	decoracao	0.79 x 0.9 x 0.36
+cem_md_flor	Túmulo moderno, flor	decoracao	0.79 x 1.22 x 0.36
+cem_md_folha	Túmulo moderno, folha	decoracao	0.79 x 1.22 x 0.36
+cem_md_garra	Túmulo moderno, garras	decoracao	0.79 x 1.22 x 0.36
+cem_md_gavetas	Parede de gavetas em curva	decoracao	5.74 x 2.71 x 1.95
+cem_md_jazigo	Jazigo de concha	luz	2.78 x 2.74 x 2.98
+cem_md_lotus	Túmulo moderno, lótus	decoracao	0.79 x 1.08 x 0.36
+cem_md_louro	Túmulo moderno, louros	decoracao	0.79 x 1.05 x 0.36
+cem_md_lua	Túmulo moderno, lua	decoracao	0.79 x 1.22 x 0.36
+cem_md_machado	Túmulo moderno, machado	decoracao	0.79 x 1.05 x 0.36
+cem_md_martelo	Túmulo moderno, martelo	decoracao	0.79 x 0.9 x 0.36
+cem_md_militar	Lápide militar	decoracao	0.4 x 0.8 x 0.11
+cem_md_montanha	Túmulo moderno, montanha	decoracao	0.79 x 1.08 x 0.36
+cem_md_nome	Túmulo moderno, nome	decoracao	0.79 x 1.05 x 0.36
+cem_md_nomes	Muro dos nomes	decoracao	5.52 x 1.7 x 1.43
+cem_md_olho	Túmulo moderno, olho	decoracao	0.79 x 1.15 x 0.36
+cem_md_onda	Túmulo moderno, onda	decoracao	0.79 x 1.05 x 0.36
+cem_md_pata	Túmulo moderno, pegada	decoracao	0.79 x 1.05 x 0.36
+cem_md_pira	Chama eterna	luz	2.6 x 3.61 x 2.56
+cem_md_placa	Placa no gramado	decoracao	0.61 x 0.29 x 0.62
+cem_md_portao	Entrada do cemitério-parque	luz	5.6 x 3.6 x 1.07
+cem_md_runa	Túmulo moderno, runas	decoracao	0.79 x 1.05 x 0.36
+cem_md_sol	Túmulo moderno, sol	decoracao	0.79 x 1.05 x 0.36
+cem_md_teia	Túmulo moderno, teia	decoracao	0.79 x 1.05 x 0.36
+cem_md_tenda	Tenda da despedida	decoracao	3.07 x 3.4 x 3.07
+cem_md_tumulo	Túmulo de granito	decoracao	1.04 x 1.02 x 2.08
+cem_nordico_a	Túmulo simples nórdico	decoracao	0.63 x 1.25 x 0.4
+cem_nordico_b	Túmulo nórdico	decoracao	0.82 x 1.38 x 0.26
+cem_nordico_c	Túmulo rico nórdico	decoracao	1.04 x 2.08 x 0.84
+cem_nordico_m	Túmulo de família nórdico	decoracao	3.1 x 1.52 x 4.56
+cem_orc_a	Túmulo simples orc	decoracao	0.62 x 1.26 x 0.31
+cem_orc_b	Túmulo orc	decoracao	0.93 x 1.66 x 0.68
+cem_orc_c	Túmulo rico orc	decoracao	2.03 x 1.5 x 1.94
+cem_orc_m	Túmulo de família orc	decoracao	2.68 x 3 x 2.49
+cem_ossario	Ossário	decoracao	1.69 x 1.87 x 0.84
+cem_pequeno_a	Túmulo simples de pequenino	decoracao	0.85 x 0.51 x 0.4
+cem_pequeno_b	Túmulo de pequenino	decoracao	1.09 x 1.17 x 0.59
+cem_pequeno_c	Túmulo rico de pequenino	decoracao	1.88 x 0.85 x 2.01
+cem_pequeno_m	Túmulo de família de pequenino	decoracao	3.8 x 1.77 x 2.85
+cem_portao	Portão do cemitério	luz	3.92 x 4.36 x 1.59
+cem_russo_a	Túmulo simples eslavo	decoracao	0.62 x 1.3 x 0.09
+cem_russo_b	Túmulo eslavo	decoracao	0.96 x 1.68 x 0.3
+cem_russo_c	Túmulo rico eslavo	decoracao	1.57 x 1.4 x 2.17
+cem_russo_m	Túmulo de família eslavo	decoracao	2 x 4.32 x 2
+cem_sombra_a	Túmulo simples sombrio	decoracao	0.83 x 0.95 x 0.44
+cem_sombra_b	Túmulo sombrio	decoracao	0.81 x 1.72 x 0.68
+cem_sombra_c	Túmulo rico sombrio	luz	1.2 x 2.33 x 1.5
+cem_sombra_m	Túmulo de família sombrio	luz	1.96 x 2.85 x 1.86
+cem_velas	Velas da vigília	luz	0.39 x 0.31 x 0.41
+cem_vitoriano_a	Túmulo simples vitoriano	decoracao	0.74 x 1.12 x 0.36
+cem_vitoriano_b	Túmulo vitoriano	decoracao	0.84 x 1.87 x 0.84
+cem_vitoriano_c	Túmulo rico vitoriano	decoracao	1.09 x 2.97 x 1.09
+cem_vitoriano_m	Túmulo de família vitoriano	decoracao	1.88 x 2.48 x 2.38
 ale_alto	Bico de calha em dragão	decoracao	0.24 x 0.36 x 1.04
 ale_banca_brinquedo	Banca de brinquedos de madeira	decoracao	2.4 x 2.68 x 1.61
 ale_banca_flores	Banca de flores	decoracao	2.4 x 2.68 x 1.61

@@ -54,7 +54,7 @@ O mapa inteiro de uma vez: relevo, clima, água, povoado, muralha e masmorra
 - cidade.verde_vila (Vegetação): 1.7 (Muito verde), "Normal" (o normal), 0.3 (Limpo). Árvores, arbustos e vegetação rasteira
 - cidade.alturas (Altura do mapa): "Do bairro" (o normal), "plano", "algum" (Algum desnível), "vertical", "sorteado". Acerta de uma vez desnível, passarelas, sacadas, donos em cima e escadas nos telhados
 - cidade.tracado (Traçado): "Do bairro" (o normal), "organico" (Seguindo o terreno), "reto" (Ruas retas, plano), "torto" (Ruas tortas, plano), "anel" (Em anel), "quadras" (Quadras fechadas). Traçado das ruas
-- cidade.praca (Centro): "Do bairro" (o normal), "" (Sem praça), "praca" (Praça com fonte), "praca_jardim" (Praça ajardinada), "feira", "poco_coberto" (Poço coberto), "coreto", "campo_treino" (Campo de treino), "mercado_mezanino" (Mercado com mezanino), "taverna_aberta" (Taverna ao ar livre). Espaço central do bairro
+- cidade.praca (Centro): "Do bairro" (o normal), "" (Sem praça), "praca" (Praça com fonte), "praca_jardim" (Praça ajardinada), "feira", "cemiterio", "poco_coberto" (Poço coberto), "coreto", "campo_treino" (Campo de treino), "mercado_mezanino" (Mercado com mezanino), "taverna_aberta" (Taverna ao ar livre). Espaço central do bairro
 - cidade.desnivel (Desnível): de 0 a 4 m. Quanto uma rua fica acima da outra: muros de arrimo, rampas, escadarias e ladeiras
 - cidade.penhasco (Cidade alta): de 0 a 12 m. Um penhasco separa a cidade baixa da alta, com ladeira para as carroças e escadaria
 - cidade.canal (Canal): de 0 a 1. Um canal com cais e pontes no meio de uma das ruas

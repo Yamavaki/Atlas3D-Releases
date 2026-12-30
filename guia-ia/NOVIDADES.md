@@ -2,6 +2,22 @@
 
 Para a IA saber o que há de novo. A mais recente vem primeiro.
 
+## 0.1.18
+
+- Barcos modernos e cyberpunk: 26 modelos com interior, de lancha a cruzeiro com cabines, cassino e teatro.
+- Portos modernos, cyberpunk e medievais, marina de iates e praias com barcos em que se entra.
+- Fábricas colossais, distritos industriais e fábricas clandestinas, com máquinas próprias.
+- Datacenters de seis tipos, do prédio de bairro ao bunker na caverna e ao santuário de uma IA.
+- Cemitérios por povo e época, com estátuas, mausoléus e bairros próprios.
+- Contêineres em que se entra, com 17 interiores e portas que abrem e trancam, e robôs personalizáveis.
+- Cidades abandonadas, com carros largados, bloqueios e acampamentos.
+- Cidades modernas: prédios sem se atravessar e de frente para a rua, e ruas claras à noite.
+- Carros variados, com os populares em maioria. Ajuste em "Carros de luxo e esportivos".
+- Construções colossais e lugares em vários níveis em quase toda cidade.
+- Porto medieval e distrito industrial mais leves.
+- Novo em objetos: mod_letreiro_pe_9, mod_letreiro_pe_10, mod_letreiro_pe_11, mod_letreiro_pe_12, mod_letreiro_pe_13, mod_letreiro_pe_14, mod_foguete, mod_foguete_deitado, mod_estagio_foguete, mod_motor_foguete, mod_capsula_espacial, mod_satelite, mod_torre_lancamento, mod_fuselagem, mod_asa_aviao, mod_turbina_aviao, mod_portico_montagem, mod_impressora_3d, mod_mesa_laser, mod_bateria_rack, mod_estante_drones, mod_rack_servidores, cyb_mesa_membros, cyb_nucleo_fusao, cyb_tanque_clone, cyb_esteira, cyb_luz_tubo, cyb_luz_tubo_rosa, cyb_painel_parede, cyb_holo_mapa, cyb_bobina, mod_torre_resfriamento, mod_esfera_gas, mod_tanque_oleo, mod_ponte_tubos, mod_transformador, mod_plataforma_lancamento, mod_lampada_cultivo, mod_bancada_mudas, mod_cortina_plastico, mod_exaustor, mod_pacotes, mod_balanca, mod_estante_secreta, mod_alambique, mod_prensa_notas, mod_varal_notas, mod_carcaca_carro, mod_frascos_brilho, mod_casco_trailer, mod_lona_teto, mod_forno_rotativo, mod_moinho_bolas, mod_monte_calcario, mod_pallet_sacos, mod_injetora, mod_saco_granulado, mod_engradados, mod_autoclave, mod_enchedora e mais 411.
+- Novo em opções dos geradores: mapa: cidade.praca = Cemitério, comodo: tipo = Sala limpa, comodo: tipo = Controle de qualidade, comodo: tipo = Estufa escondida, comodo: tipo = Embalagem, comodo: tipo = Sala do dinheiro, comodo: tipo = Sala de operação da rede, comodo: tipo = Nobreaks e baterias, comodo: tipo = Casa de bombas, comodo: tipo = Sala da fibra, comodo: tipo = Arquivo de fitas, comodo: tipo = Triagem e destruição de discos, comodo: tipo = Gás contra incêndio, comodo: tipo = Toca dos hackers, comodo: tipo = Câmara das memórias, cidade: praca = Cemitério, lugar: tipo = Cemitério, lugar: tipo = Cemitério com capela, lugar: tipo = Necrópole de grandes famílias, lugar: tipo = Jardim das urnas, lugar: tipo = Cemitério militar, lugar: tipo = Cemitério abandonado, lugar: tipo = Cemitério profanado, barco: modelo = Jet-ski, barco: modelo = Lancha, barco: modelo = Lancha com capota, barco: modelo = Bote inflável, barco: modelo = Lancha de patrulha, barco: modelo = Pesqueiro de aço, barco: modelo = Rebocador, barco: modelo = Iate pequeno, barco: modelo = Iate médio, barco: modelo = Iate grande, barco: modelo = Cargueiro geral, barco: modelo = Porta-contêineres, barco: modelo = Petroleiro, barco: modelo = Cruzeiro, barco: modelo = Jet-ski cyberpunk, barco: modelo = Moto flutuante, barco: modelo = Lancha cyberpunk, barco: modelo = Interceptador, barco: modelo = Patrulha corporativa, barco: modelo = Catador de sucata, barco: modelo = Iate cyberpunk, barco: modelo = Iate boate, barco: modelo = Iate de magnata, barco: modelo = Cargueiro cyberpunk, barco: modelo = Porta-contêineres autônomo, barco: modelo = Cassino flutuante, barco: cor_casa, barco: cor_casa2, barco: cor_piso, barco: cor_vidro, barco: cor_neon, barco: cor_luz, barco: cor_estofado, barco: cor_alerta, barco: cor_tela.
+
 ## 0.1.17
 
 - Cidades modernas e cyberpunk: torres, lojas, aeroporto, shopping, ruas com sentido, pontes e bairros por classe, em 12 estilos.
