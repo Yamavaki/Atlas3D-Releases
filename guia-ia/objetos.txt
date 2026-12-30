@@ -20,6 +20,7 @@ flores	Flores	natureza	0.37 x 0.4 x 0.31
 balcao_mod	Balcão modular	construcao	1 x 1.07 x 1
 cerca	Cerca	construcao	1 x 1.1 x 1
 trilho_mina	Trilho de mina	construcao	3.19 x 0.66 x 1
+trilho_bonde	Trilho de bonde	construcao	3.19 x 0.66 x 1
 ponte_madeira	Ponte de madeira	construcao	3.19 x 1.24 x 1.91
 passarela	Passarela de tábuas	construcao	3.06 x 0.01 x 1.66
 ponte_corda	Ponte de corda	construcao	3.59 x 1.25 x 1.43
@@ -67,6 +68,7 @@ ponte_gotica	Ponte coberta gótica	construcao	40.01 x 18.34 x 13.12
 ponte_galeria	Ponte com galeria em dois andares	construcao	40 x 13.63 x 15.92
 ponte_ana	Ponte anã de blocos	construcao	40 x 14.1 x 12.72
 ponte_viaduto	Viaduto de montanha	construcao	40 x 6.48 x 9.22
+ponte_elevado	Viaduto urbano	construcao	40 x 12 x 12
 estante_parede	Estante de parede inteira	moveis	2.12 x 2.74 x 0.46
 estante_escada	Estante com escada	moveis	2.12 x 2.74 x 1.05
 lareira_monumental	Lareira monumental	construcao	3 x 2.98 x 1.11
@@ -755,6 +757,766 @@ vam_portao	Portão de lanças (vampiro)	decoracao	3.6 x 3.78 x 0.52
 vam_poste	Poste de duas lanternas sombrio	luz	1.58 x 3.65 x 0.52
 vam_rosacea	Rosácea sombrio	decoracao	2.2 x 2.1 x 0.2
 vam_tumulo	Túmulo com agulha sombrio	decoracao	1.3 x 2.64 x 2.2
+mod_poste	Poste de rua	luz	0.38 x 5.97 x 2.2
+mod_arandela	Arandela de parede	luz	0.13 x 0.22 x 0.19
+cyb_arandela	Arandela rosa	luz	0.13 x 0.22 x 0.19
+cyb_poste	Poste de luz fria	luz	0.38 x 6.04 x 2.2
+mod_poste_fios	Poste de fiação	decoracao	1.9 x 8.25 x 6
+mod_semaforo	Semáforo	decoracao	0.42 x 5.47 x 3.16
+mod_semaforo_esq	Semáforo de mão inglesa	decoracao	0.42 x 5.47 x 3.16
+mod_hidrante	Hidrante	decoracao	0.52 x 0.81 x 0.43
+mod_lixeira	Lixeira de rua	decoracao	0.56 x 1.02 x 0.44
+mod_banco	Banco curvo	moveis	2.21 x 0.47 x 0.66
+mod_balizador	Balizador com luz	luz	0.19 x 1.01 x 0.18
+mod_sacos	Sacos de lixo	decoracao	1.55 x 0.71 x 1.02
+mod_maquina_venda	Máquina de bebidas	luz	1.1 x 1.95 x 0.87
+mod_ar	Ar-condicionado de parede	decoracao	1.02 x 0.67 x 0.44
+mod_faixa_pedestre	Faixa de pedestre	decoracao	4.98 x 0.01 x 3
+mod_linha_rua	Linha da rua	decoracao	2.2 x 0.01 x 0.14
+mod_meio_fio	Meio-fio	decoracao	3.99 x 0.11 x 0.2
+mod_toldo	Toldo curvo	decoracao	3.24 x 0.75 x 1.17
+mod_antena	Antena de topo	decoracao	2 x 9.2 x 1.65
+mod_heliponto	Heliponto	decoracao	7.98 x 0.09 x 7.96
+mod_letreiro_pe_1	Letreiro em pé, karaokê	luz	0.22 x 3.04 x 1.02
+mod_letreiro_1	Letreiro Lumo	luz	3.24 x 0.86 x 0.21
+mod_letreiro_pe_2	Letreiro em pé, farmácia	luz	0.22 x 3.04 x 1.02
+mod_letreiro_2	Letreiro Lumo claro	luz	3.24 x 0.86 x 0.21
+mod_letreiro_pe_3	Letreiro em pé, hotel	luz	0.22 x 3.04 x 1.02
+mod_letreiro_3	Letreiro Boate Vértice	luz	3.24 x 0.86 x 0.21
+mod_letreiro_pe_4	Letreiro em pé, massas	luz	0.22 x 3.04 x 1.02
+mod_letreiro_4	Letreiro Café Alba	luz	3.24 x 0.86 x 0.21
+mod_letreiro_pe_5	Letreiro em pé, café	luz	0.22 x 3.04 x 1.02
+mod_letreiro_5	Letreiro Hotel Aurora	luz	3.24 x 0.86 x 0.21
+mod_letreiro_pe_6	Letreiro em pé, bar	luz	0.22 x 3.04 x 1.02
+mod_letreiro_6	Letreiro Ramen	luz	3.24 x 0.86 x 0.21
+mod_letreiro_pe_7	Letreiro em pé, hotel dourado	luz	0.22 x 3.04 x 1.02
+mod_letreiro_7	Letreiro Orbe	luz	3.24 x 0.86 x 0.21
+mod_letreiro_pe_8	Letreiro em pé, ramen	luz	0.22 x 3.04 x 1.02
+mod_letreiro_8	Letreiro Aberto	luz	3.24 x 0.86 x 0.21
+cyb_telao_1	Telão, rosto	luz	3.26 x 6.3 x 0.71
+cyb_painel_1	Painel largo, Vértice	luz	5.14 x 2.61 x 0.52
+cyb_telao_2	Telão, refresco	luz	3.26 x 6.3 x 0.71
+cyb_painel_2	Painel largo, Lumo	luz	5.14 x 2.61 x 0.52
+cyb_telao_3	Telão, viagem	luz	3.26 x 6.3 x 0.71
+cyb_painel_3	Painel largo, ramen	luz	5.14 x 2.61 x 0.52
+cyb_telao_4	Telão, carpas	luz	3.26 x 6.3 x 0.71
+cyb_painel_4	Painel largo, Aurora	luz	5.14 x 2.61 x 0.52
+cyb_aro	Aros acesos	luz	2.16 x 1.08 x 0.35
+cyb_carpa	Holograma de carpa	luz	1.7 x 3.05 x 2.85
+cyb_fita	Fita de luz	luz	3 x 0.03 x 0.05
+mod_loja_gondola	Gôndola de loja	moveis	2.42 x 1.51 x 0.86
+mod_loja_parede	Prateleira de parede	moveis	2.01 x 2.05 x 0.47
+mod_loja_geladeira	Geladeira de bebidas	luz	1.61 x 2.2 x 0.76
+mod_loja_balcao	Balcão de caixa	moveis	2.59 x 1.41 x 0.93
+mod_loja_cafe	Café e macarrão instantâneo	moveis	1.84 x 1.99 x 0.65
+mod_loja_freezer	Freezer de sorvete	moveis	1.7 x 0.9 x 0.77
+mod_loja_revistas	Estante de revistas	moveis	1.43 x 1.45 x 0.4
+mod_bancada	Bancada de janela	moveis	2.4 x 1.13 x 0.4
+mod_banqueta	Banqueta	moveis	0.4 x 0.75 x 0.4
+mod_cestos	Cestos de compra	decoracao	0.46 x 0.61 x 0.3
+mod_luz_teto	Luminária de teto	luz	1.5 x 0.08 x 0.36
+mod_elevador	Porta de elevador	luz	1.79 x 2.62 x 0.1
+mod_cabine	Cabine de elevador	luz	1.99 x 2.2 x 1.98
+mod_escada_emergencia	Escada de emergência	decoracao	2 x 4.51 x 2.3
+mod_recepcao	Balcão de recepção	moveis	2.73 x 1.51 x 1.05
+mod_catraca	Catracas	moveis	2.22 x 1.01 x 1.2
+mod_sofa_curvo	Sofá curvo	moveis	3.27 x 0.86 x 1.37
+mod_mesa_baixa	Mesa de centro	moveis	1.32 x 0.48 x 0.75
+mod_mesa_alta	Mesa de bar	moveis	0.7 x 1.19 x 0.69
+mod_bar	Balcão de bar aceso	luz	3.67 x 1.26 x 1.14
+mod_estante_bar	Estante de garrafas	luz	3 x 2.48 x 0.51
+mod_dj	Mesa de DJ	luz	3.7 x 1.6 x 0.78
+mod_pista	Pista de dança acesa	luz	4.3 x 0.05 x 4.3
+mod_pendente	Luminária pendente	luz	1.04 x 1.1 x 0.88
+mod_vaso	Vaso de concreto com planta	decoracao	1.57 x 1.57 x 1.27
+mod_guarda_vidro	Guarda-corpo de vidro	decoracao	2 x 1.07 x 0.07
+mod_nome_loja_1	Placa pintada: Padaria Aurora	luz	2.62 x 0.67 x 0.46
+mod_nome_loja_2	Placa pintada: Livraria do Farol	luz	2.62 x 0.67 x 0.46
+mod_nome_loja_3	Placa pintada: Café Verbena	luz	2.62 x 0.67 x 0.46
+mod_nome_loja_4	Placa pintada: Boticário Lírio	luz	2.62 x 0.67 x 0.46
+mod_nome_loja_5	Placa pintada: Flores da Íris	luz	2.62 x 0.67 x 0.46
+mod_nome_loja_6	Placa pintada: Vinhos Carvalho	luz	2.62 x 0.67 x 0.46
+mod_nome_loja_7	Placa pintada: Relojoaria Meridiano	luz	2.62 x 0.67 x 0.46
+mod_nome_loja_8	Placa pintada: Chocolates Alba	luz	2.62 x 0.67 x 0.46
+mod_toldo_loja	Toldo de loja	decoracao	2.6 x 0.01 x 1.07
+mod_lousa	Lousa de calçada	decoracao	0.63 x 1.09 x 0.5
+mod_mesa_bistro	Mesinha de café com cadeiras	moveis	1.69 x 0.92 x 0.71
+mod_jardineira	Jardineira de calçada	decoracao	1.08 x 0.68 x 0.44
+mod_cordao_luzes	Cordão de luzes sobre a rua	luz	6.01 x 0.01 x 0.06
+mod_cama	Cama de solteiro	moveis	1.18 x 1.1 x 2.15
+mod_cama_grande	Cama de casal	moveis	1.82 x 1.1 x 2.15
+mod_beliche	Beliche de ferro	moveis	1.01 x 1.85 x 2.02
+mod_cadeira	Cadeira moderna	moveis	0.45 x 0.8 x 0.49
+mod_cadeira_madeira	Cadeira de madeira curva	moveis	0.45 x 0.8 x 0.49
+mod_cadeira_preta	Cadeira preta	moveis	0.45 x 0.8 x 0.49
+mod_poltrona	Poltrona de braços	moveis	0.93 x 0.89 x 0.75
+mod_sofa	Sofá de três lugares	moveis	2.18 x 0.81 x 0.86
+mod_mesa	Mesa redonda	moveis	0.84 x 0.75 x 0.84
+mod_mesa_quadrada	Mesa quadrada	moveis	0.78 x 0.76 x 0.78
+mod_mesa_grande	Mesa de jantar	moveis	1.9 x 0.84 x 0.92
+mod_mesinha	Criado-mudo	moveis	0.44 x 0.72 x 0.41
+mod_escrivaninha	Escrivaninha com computador	moveis	1.36 x 1.23 x 0.66
+mod_armario	Guarda-roupa de correr	moveis	1.8 x 2.2 x 0.62
+mod_comoda	Cômoda	moveis	1.12 x 0.82 x 0.48
+mod_estante	Estante de livros moderna	moveis	1.23 x 2.05 x 0.31
+mod_prateleira	Estante de metal	moveis	1.5 x 1.95 x 0.44
+mod_caixas	Caixas de papelão	moveis	1.22 x 0.82 x 0.61
+mod_tambor	Tambores	moveis	1.22 x 0.88 x 1.1
+mod_tv	Rack com televisão	luz	1.7 x 1.27 x 0.41
+mod_fogao	Fogão com coifa	moveis	0.76 x 2.52 x 0.67
+mod_pia	Bancada com pia	moveis	1.84 x 2.12 x 0.63
+mod_geladeira	Geladeira	moveis	0.84 x 1.86 x 0.73
+mod_ilha	Ilha de cozinha	moveis	2.1 x 1.05 x 1.04
+mod_banheira	Banheira oval	moveis	1.82 x 0.94 x 0.79
+mod_box	Chuveiro com box	moveis	0.93 x 2.13 x 0.9
+mod_lavatorio	Lavatório com espelho	moveis	0.86 x 1.94 x 0.49
+mod_latrina	Vaso sanitário	moveis	0.4 x 0.77 x 0.67
+mod_mictorio	Mictórios	moveis	1.78 x 1.42 x 0.4
+mod_biombo	Divisória ripada	moveis	1.7 x 1.91 x 0.24
+mod_luz_pe	Luminária de pé	luz	0.69 x 1.73 x 0.33
+mod_espelho	Espelho de parede	moveis	0.8 x 0.72 x 0.04
+mod_planta	Planta em vaso alto	moveis	1.21 x 1.7 x 1.21
+mod_lareira	Lareira embutida	luz	1.9 x 2.5 x 0.43
+mod_altar	Altar liso	moveis	1.9 x 1.17 x 0.8
+mod_tapete	Tapete de listras	moveis	2.4 x 0.01 x 1.6
+mod_vitrine_doces	Vitrine de doces e salgados	luz	1.8 x 1.31 x 0.74
+mod_balcao	Balcão com caixa	moveis	2.12 x 1.34 x 0.78
+mod_maquina_cafe	Bancada de café expresso	moveis	2.02 x 1.93 x 0.7
+mod_estante_paes	Estante de pães	moveis	1.6 x 1.99 x 0.5
+mod_forno	Forno de padaria	moveis	1.5 x 2.6 x 1.01
+mod_cozinha_ind	Fogão industrial com coifa	moveis	2 x 2.7 x 0.92
+mod_bancada_inox	Bancada de inox	moveis	1.8 x 1.61 x 0.7
+mod_geladeira_inox	Geladeira de inox	moveis	1.3 x 2.07 x 0.81
+mod_cabine_mesa	Mesa de cabine com sofás	moveis	2.15 x 1.12 x 1.24
+mod_ilha_frutas	Banca de frutas	moveis	1.8 x 0.88 x 1.1
+mod_acougue	Balcão de carnes	luz	2.16 x 1.26 x 0.86
+mod_caixa_mercado	Caixa com esteira	moveis	0.73 x 2.24 x 2.3
+mod_rack_alto	Porta-pallets	moveis	2.8 x 4.2 x 1.08
+mod_pallet	Pallet cheio	moveis	1.15 x 1.07 x 1
+mod_esteira_sushi	Balcão de sushi com esteira	moveis	3.5 x 1.45 x 1.4
+mod_menu_aceso	Cardápio aceso	luz	2.4 x 0.72 x 0.06
+mod_torneiras_chope	Balcão de chope	moveis	2.12 x 1.68 x 0.78
+mod_arara	Arara de roupas	moveis	1.54 x 1.52 x 0.66
+mod_arara_redonda	Arara redonda	moveis	1.65 x 1.45 x 1.63
+mod_mesa_roupas	Mesa de roupas dobradas	moveis	1.6 x 0.95 x 0.9
+mod_parede_roupas	Parede de roupas	moveis	2.4 x 2.4 x 0.66
+mod_parede_sapatos	Parede de tênis	luz	2.2 x 2.4 x 0.34
+mod_parede_bolsas	Parede de bolsas	moveis	2 x 2.4 x 0.34
+mod_manequim	Manequim vestido	moveis	0.64 x 1.77 x 0.39
+mod_manequim_2	Manequim de vestido	moveis	0.72 x 1.77 x 0.58
+mod_provador	Provadores	moveis	2.05 x 2.15 x 1.12
+mod_vitrine_joias	Balcão de joias	luz	1.62 x 1.04 x 0.54
+mod_torre_joias	Vitrine alta de joias	luz	0.56 x 1.85 x 0.56
+mod_banco_sapato	Banco de provar sapatos	moveis	1.24 x 0.45 x 0.48
+mod_maca	Cama de hospital	moveis	1.14 x 1.9 x 2.14
+mod_cadeira_dentista	Cadeira de dentista	luz	1.1 x 1.98 x 2.01
+mod_mesa_cirurgia	Mesa de cirurgia com foco	luz	1.9 x 2.73 x 2
+mod_ressonancia	Ressonância	moveis	2.1 x 2.1 x 3.15
+mod_monitor_hospital	Monitor de sinais	moveis	0.48 x 1.39 x 0.5
+mod_espera	Cadeiras de espera	moveis	2.2 x 0.89 x 0.52
+mod_bancada_lab	Bancada de laboratório	moveis	2.11 x 1.72 x 0.73
+mod_parede_farmacia	Prateleira de farmácia	luz	2 x 2.42 x 0.45
+mod_cadeira_salao	Cadeira de salão com espelho	luz	1 x 2.07 x 1.34
+mod_lavatorio_salao	Lavatório de cabelo	moveis	1.38 x 1.03 x 1.28
+mod_mesa_unhas	Mesa de unhas	moveis	1.1 x 1.17 x 0.5
+mod_maca_massagem	Maca de massagem	moveis	0.74 x 0.82 x 1.9
+mod_ofuro	Ofurô	moveis	2 x 0.8 x 2.34
+mod_esteira	Esteira de correr	moveis	0.84 x 1.53 x 1.9
+mod_bike	Bicicleta ergométrica	moveis	0.52 x 1.39 x 1.19
+mod_supino	Banco de supino	moveis	2 x 1.3 x 1.5
+mod_halteres	Estante de halteres	moveis	1.96 x 1.08 x 0.48
+mod_estacao_peso	Estação de musculação	moveis	1.2 x 2.14 x 1.23
+mod_saco_boxe	Saco de pancada	moveis	1.06 x 2.39 x 1.26
+mod_ringue	Ringue	moveis	5.55 x 2.18 x 5.1
+mod_pilates	Aparelho de pilates	moveis	0.71 x 0.86 x 2.3
+mod_colchonete	Colchonetes e bola	moveis	2.1 x 0.62 x 1.7
+mod_lavadoras	Lavadoras e secadoras	luz	2.14 x 1.97 x 0.75
+mod_mesa_celular	Mesa de aparelhos	moveis	2 x 1.1 x 0.9
+mod_bancada_conserto	Bancada de conserto	luz	1.74 x 1.95 x 0.7
+mod_caixa_eletronico	Caixas eletrônicos	luz	1.8 x 1.7 x 0.79
+mod_guiche	Guichê de atendimento	moveis	1.56 x 2.25 x 0.69
+mod_copiadora	Copiadora	moveis	0.87 x 1.14 x 0.64
+mod_armarios_guarda	Armários de guardar	moveis	1.86 x 1.95 x 0.49
+mod_porta_deposito	Portas de depósito	moveis	2.8 x 2.6 x 0.22
+mod_pet_gaiolas	Canil da loja	moveis	2.4 x 1.86 x 0.6
+mod_aquarios	Parede de aquários	luz	2.2 x 2.08 x 0.5
+mod_racao	Sacos de ração	moveis	1.76 x 1.14 x 0.49
+mod_banho_pet	Mesa de banho e tosa	moveis	1.3 x 1.71 x 0.72
+mod_elevador_carro	Elevador de carro	moveis	3.4 x 2.82 x 1.97
+mod_pneus	Pilha de pneus	moveis	1.38 x 0.85 x 1.25
+mod_ferramentas	Carrinho e painel de ferramentas	moveis	1.9 x 2.1 x 0.58
+mod_bomba	Bomba de combustível	luz	1.7 x 2.05 x 1
+mod_parede_tintas	Parede de tintas	moveis	2 x 2.2 x 0.39
+mod_parede_madeira	Tábuas e canos à venda	moveis	2.99 x 2.4 x 0.61
+mod_expo_movel	Conjunto de sala à venda	moveis	3.61 x 1.01 x 2.8
+mod_parede_eletronicos	Parede de televisões	luz	3 x 2.5 x 0.44
+mod_cadeira_rodinha	Cadeira de escritório	moveis	0.59 x 1.09 x 0.62
+mod_cadeira_chefe	Cadeira de diretor	moveis	0.72 x 1.36 x 0.66
+mod_baia	Mesas de trabalho com divisória	moveis	2.85 x 1.3 x 1.46
+mod_mesa_chefe	Mesa de diretor	moveis	2.09 x 1.24 x 0.78
+mod_mesa_reuniao	Mesa de reunião	moveis	3.2 x 0.78 x 1.2
+mod_arquivo	Arquivos de aço	moveis	1.42 x 1.32 x 0.62
+mod_servidor	Bastidores de servidor	luz	1.94 x 2.05 x 0.81
+mod_quadro_branco	Quadro branco	moveis	2.2 x 1.24 x 0.09
+mod_telao_sala	Telão de apresentação	luz	2.64 x 1.47 x 0.04
+mod_bebedouro	Bebedouro	moveis	0.34 x 1.36 x 0.37
+mod_carteira	Carteira escolar	moveis	0.64 x 0.86 x 1.1
+mod_caca_niquel	Máquinas caça-níquel	luz	1.87 x 1.78 x 0.63
+mod_roleta	Mesa de roleta	moveis	2.9 x 1.05 x 1.44
+mod_mesa_cartas	Mesa de vinte e um	moveis	2.2 x 0.98 x 0.88
+mod_sinuca	Mesa de sinuca	luz	2.6 x 2.6 x 1.5
+mod_fliperama	Fliperamas	luz	1.61 x 1.95 x 0.85
+mod_poltrona_cinema	Fileira de poltronas	moveis	2.56 x 1.09 x 0.71
+mod_tela_cinema	Tela de cinema	luz	7.21 x 3.97 x 0.5
+mod_palco	Palco com luzes	luz	4.84 x 3.13 x 2.64
+mod_caixa_som	Torre de som	moveis	0.7 x 1.85 x 0.59
+mod_karaoke	Aparelho de karaokê	luz	2.14 x 1.61 x 0.45
+mod_boliche	Pista de boliche	moveis	1.55 x 1.7 x 9.2
+mod_pipoca	Balcão de pipoca	luz	2.12 x 1.86 x 0.78
+mod_tribuna	Bancada do juiz	moveis	4.2 x 3.2 x 2
+mod_juri	Bancada do júri	moveis	3.8 x 1.36 x 2.05
+mod_cela	Grade de cela	moveis	2.6 x 2.46 x 0.78
+mod_detector	Detector de metais	luz	1.08 x 2.25 x 0.51
+mod_raio_x	Raio X de malas	moveis	2.6 x 1.93 x 0.88
+mod_mesa_comando	Mesa tática acesa	luz	2.7 x 1.29 x 1.7
+mod_parede_telas	Parede de monitores	luz	3.4 x 2.7 x 0.87
+mod_armario_armas	Armário de armas	moveis	1.85 x 2.11 x 0.43
+mod_uniformes	Uniformes de bombeiro	moveis	2.79 x 2.1 x 0.43
+mod_poste_descer	Poste de descida	moveis	1.4 x 3.6 x 1.38
+mod_cofre	Porta de caixa-forte	moveis	2.8 x 2.7 x 0.63
+mod_bandeiras	Mastros de sala	moveis	1.2 x 2.45 x 0.3
+mod_esteira_ind	Esteira de produção	moveis	3 x 1.08 x 0.85
+mod_braco_robo	Braço robótico	moveis	1.57 x 2.14 x 0.83
+mod_prensa	Prensa hidráulica	moveis	1.92 x 3.05 x 1.21
+mod_tanque	Tanque de processo	moveis	1.95 x 3.15 x 1.72
+mod_caldeira	Caldeira com canos	moveis	3.18 x 3.7 x 1.67
+mod_reator	Reator aceso	luz	3 x 4.25 x 3
+mod_torno_ind	Torno mecânico	moveis	2 x 1.3 x 0.6
+mod_painel_controle	Painel de controle	luz	1.8 x 1.8 x 0.69
+mod_turbina	Turbina de energia	moveis	3.6 x 3.04 x 2.17
+mod_cadinho	Cadinho de aço derretido	luz	3.2 x 2.3 x 2.12
+mod_triturador	Triturador de sucata	moveis	4.12 x 2.46 x 1.8
+mod_fardos	Fardos prensados	moveis	2.3 x 1.59 x 0.96
+mod_sucata	Monte de sucata	moveis	3.88 x 1.41 x 3.3
+mod_tear_ind	Máquina de costura industrial	moveis	1.16 x 1.12 x 0.6
+mod_barris_toxicos	Barris com resíduo	luz	1.5 x 0.9 x 1.87
+cyb_antenas	Antenas e pratos do futuro	decoracao	2.22 x 4.34 x 1.25
+cyb_batente_v	Batente blindado	decoracao	1.66 x 2.48 x 0.73
+cyb_cabos	Feixe de cabos	decoracao	0.67 x 2.8 x 0.21
+cyb_coroa	Beira de laje com tubos	decoracao	2 x 0.52 x 0.42
+cyb_dutos_laje	Dutos e ventiladores	decoracao	2.98 x 1.31 x 1.96
+cyb_folha	Porta blindada com luz	decoracao	1 x 2.2 x 0.11
+cyb_folha_2	Porta de chapa velha	decoracao	1 x 2.2 x 0.2
+cyb_fresta_v	Respiro blindado	decoracao	0.98 x 0.76 x 0.9
+cyb_janela	Janela blindada com neon	decoracao	2.32 x 1.76 x 0.37
+cyb_janela_rosa	Janela blindada de neon rosa	decoracao	2.32 x 1.76 x 0.37
+cyb_janela_rosa_v	Janela blindada de neon rosa	decoracao	2.32 x 1.76 x 0.87
+cyb_janela_v	Janela blindada com neon	decoracao	2.32 x 1.76 x 0.87
+cyb_janela_velha	Janela remendada	decoracao	2.14 x 1.82 x 0.49
+cyb_janela_velha_v	Janela remendada	decoracao	2.14 x 1.82 x 0.99
+cyb_neon	Tubo de neon	luz	0.3 x 2.6 x 0.12
+cyb_placas	Placas de metal	decoracao	1.95 x 2.68 x 0.08
+cyb_portal	Portal de neon	decoracao	3.5 x 3.35 x 0.78
+cyb_portal_2	Entrada de sucata	decoracao	3.16 x 3.08 x 1.35
+cyb_portal_2_v	Entrada de sucata	decoracao	3.16 x 3.08 x 1.97
+cyb_portal_v	Portal de neon	decoracao	3.5 x 3.35 x 1.4
+cyb_sacada	Sacada de chapa com cabos	decoracao	2.5 x 1.6 x 1.13
+cyb_sacada_v	Sacada de chapa com cabos	decoracao	2.5 x 1.6 x 1.64
+mod_batente_claro_v	Batente branco	decoracao	1.66 x 2.48 x 0.73
+mod_batente_v	Batente de aço	decoracao	1.66 x 2.48 x 0.73
+mod_caixa_dagua	Caixa d'água azul	decoracao	1.96 x 1.47 x 1.9
+mod_camera	Câmera de segurança	decoracao	0.12 x 0.18 x 0.57
+mod_cartazes	Cartazes colados	decoracao	1.82 x 1.46 x 0.02
+mod_condensadora	Condensadoras	decoracao	2.8 x 1.34 x 1.21
+mod_coroa	Guarda-corpo de laje	decoracao	2 x 0.56 x 0.34
+mod_coroa_rufo	Rufo de laje	decoracao	2 x 0.06 x 0.36
+mod_coroa_vidro	Guarda-corpo de vidro da laje	decoracao	2 x 0.69 x 0.34
+mod_duto	Prumada de canos	decoracao	0.29 x 3 x 0.14
+mod_fita_luz	Faixa de luz de fachada	luz	0.06 x 2.4 x 0.05
+mod_folha	Porta de vidro	decoracao	1 x 2.2 x 0.19
+mod_folha_branca	Porta branca lisa	decoracao	1 x 2.2 x 0.16
+mod_folha_grade	Porta de ferro e vidro	decoracao	1 x 2.2 x 0.14
+mod_folha_madeira	Porta de ripas	decoracao	1 x 2.2 x 0.18
+mod_folha_metal	Porta corta-fogo	decoracao	1 x 2.2 x 0.18
+mod_fresta_v	Basculante	decoracao	0.98 x 0.76 x 0.9
+mod_hidraulica	Gás e registro	decoracao	0.45 x 1.4 x 0.22
+mod_horta_laje	Jardim de laje	decoracao	2.52 x 0.78 x 1.88
+mod_janela	Janela de esquadria preta	decoracao	1.96 x 1.6 x 0.24
+mod_janela_aba	Janela de aba curva pastel	decoracao	2.74 x 1.84 x 0.69
+mod_janela_aba_v	Janela de aba curva pastel	decoracao	2.74 x 1.84 x 1.19
+mod_janela_ar	Janela com ar-condicionado	decoracao	1.96 x 1.6 x 0.49
+mod_janela_ar_v	Janela com ar-condicionado	decoracao	2 x 1.6 x 0.99
+mod_janela_brise	Janela com brise de madeira	decoracao	2.1 x 1.7 x 0.4
+mod_janela_brise_v	Janela com brise de madeira	decoracao	2.1 x 1.7 x 0.9
+mod_janela_caixa	Janela de moldura saliente	decoracao	2 x 1.7 x 0.42
+mod_janela_caixa_v	Janela de moldura saliente	decoracao	2 x 1.7 x 0.92
+mod_janela_grade	Janela com grade	decoracao	1.96 x 1.6 x 0.3
+mod_janela_grade_v	Janela com grade	decoracao	2 x 1.6 x 0.8
+mod_janela_guilhotina	Janela de guilhotina com verga	decoracao	2.16 x 1.92 x 0.32
+mod_janela_guilhotina_v	Janela de guilhotina com verga	decoracao	2.16 x 1.92 x 0.82
+mod_janela_treli	Janela de treliça de papel	decoracao	2.1 x 1.71 x 0.35
+mod_janela_treli_v	Janela de treliça de papel	decoracao	2.1 x 1.71 x 0.85
+mod_janela_v	Janela de esquadria preta	decoracao	2 x 1.6 x 0.74
+mod_jardim_parede	Jardim vertical	decoracao	1.51 x 2.4 x 0.32
+mod_maquinas_laje	Casa de máquinas	decoracao	2.8 x 4.5 x 2.2
+mod_medidores	Medidores de luz	decoracao	1 x 1.8 x 0.25
+mod_parabolica	Antenas parabólicas	decoracao	1.65 x 1.35 x 0.89
+mod_pergola_laje	Pérgola com espreguiçadeiras	decoracao	3.2 x 2.54 x 2.7
+mod_piscina_laje	Piscina de cobertura	decoracao	5.2 x 1.01 x 3.2
+mod_portal	Entrada com marquise de aço	decoracao	3.4 x 3.96 x 1.6
+mod_portal_2	Entrada de moldura saliente	decoracao	2.56 x 2.88 x 0.6
+mod_portal_2_v	Entrada de moldura saliente	decoracao	2.56 x 2.88 x 1.22
+mod_portal_curvo	Entrada de laje curva	decoracao	4 x 2.98 x 1.5
+mod_portal_curvo_v	Entrada de laje curva	decoracao	4 x 2.98 x 2.12
+mod_portal_galpao	Entrada de galpão	decoracao	3.2 x 3.53 x 1
+mod_portal_galpao_v	Entrada de galpão	decoracao	3.2 x 3.53 x 1.62
+mod_portal_luz	Entrada de moldura acesa	decoracao	3 x 2.9 x 0.7
+mod_portal_luz_v	Entrada de moldura acesa	decoracao	3 x 2.9 x 1.32
+mod_portal_madeira	Entrada de beiral de madeira	decoracao	3.2 x 3.05 x 1.25
+mod_portal_madeira_v	Entrada de beiral de madeira	decoracao	3.2 x 3.05 x 1.82
+mod_portal_publico	Entrada de prédio público	decoracao	5.2 x 4.6 x 1.75
+mod_portal_publico_v	Entrada de prédio público	decoracao	5.2 x 4.6 x 2.32
+mod_portal_toldo	Entrada com toldo	decoracao	2.5 x 3.47 x 1.6
+mod_portal_toldo_v	Entrada com toldo	decoracao	2.5 x 3.47 x 2.22
+mod_portal_v	Entrada com marquise de aço	decoracao	3.4 x 3.96 x 2.22
+mod_reservatorio	Reservatório de madeira	decoracao	2.16 x 4.05 x 2.13
+mod_sacada	Sacada de vidro	decoracao	2.7 x 1.6 x 1.17
+mod_sacada_curva	Sacada de peitoril curvo	decoracao	2.94 x 1.6 x 1.24
+mod_sacada_curva_v	Sacada de peitoril curvo	decoracao	2.94 x 1.6 x 1.74
+mod_sacada_ferro	Sacada de ferro com varal	decoracao	2.3 x 1.6 x 1.02
+mod_sacada_ferro_v	Sacada de ferro com varal	decoracao	2.3 x 1.6 x 1.52
+mod_sacada_planta	Sacada jardim	decoracao	2.7 x 1.6 x 1.26
+mod_sacada_planta_v	Sacada jardim	decoracao	2.7 x 1.6 x 1.76
+mod_sacada_v	Sacada de vidro	decoracao	2.7 x 1.6 x 1.67
+mod_solar	Painéis solares	decoracao	2.6 x 0.69 x 2.43
+mod_varal_laje	Varal de laje	decoracao	2.86 x 1.7 x 1
+mod_dinheiro	Pilhas de dinheiro	diversos	1.24 x 0.59 x 0.84
+mod_ouro	Barras de ouro	diversos	1.2 x 0.49 x 0.9
+mod_caixas_deposito	Parede de caixas de depósito	moveis	2 x 2.4 x 0.76
+mod_cofre_parede	Cofre de escritório	moveis	0.8 x 1.15 x 0.72
+mod_lasers	Grade de lasers	diversos	2.12 x 2.2 x 0.12
+mod_grelha_duto	Duto de ar aberto	construcao	1.39 x 0.91 x 0.11
+mod_buraco_tunel	Boca de túnel na parede	construcao	1.68 x 1.96 x 1.03
+mod_bueiro_aberto	Bueiro aberto	construcao	2.56 x 0.55 x 1.95
+mod_gondola	Plataforma de limpar vidro	construcao	3.24 x 14 x 0.82
+mod_escada_rolante	Escada rolante	construcao	8.38 x 4.56 x 1.4
+mod_elevador_vidro	Elevador panorâmico	construcao	2.5 x 3.62 x 2.5
+mod_fonte	Fonte de jatos	natureza	4.7 x 2.6 x 4.7
+mod_quiosque	Quiosque redondo	construcao	3.9 x 3.05 x 3.9
+mod_lustre_espiral	Lustre em espiral	luz	3.48 x 0.01 x 3.2
+mod_faixa_promocao	Faixa pendurada	decoracao	1.24 x 0 x 0.04
+mod_banco_jardim	Banco em volta do canteiro	moveis	3.1 x 1.7 x 3.1
+mod_andaime	Andaime	construcao	2.05 x 4.1 x 0.95
+mod_guindaste_torre	Guindaste de torre	construcao	36.03 x 40.03 x 3.2
+mod_cone	Cones de obra	diversos	1.56 x 0.65 x 0.61
+mod_tapume	Tapume de obra	construcao	3.03 x 2.3 x 0.13
+mod_vergalhao	Colunas com ferragem	construcao	2.85 x 3.7 x 1.37
+mod_areia_obra	Monte de areia e tijolos	diversos	3.73 x 1.51 x 2
+mod_elevador_obra	Elevador de obra	construcao	1.63 x 12.01 x 1.99
+mod_betoneira	Betoneira	diversos	1.28 x 1.35 x 0.93
+mod_banheiro_quimico	Banheiro químico	construcao	1.16 x 2.5 x 1.17
+mod_conteiner	Contêiner	construcao	6.14 x 2.62 x 2.5
+mod_conteiner_2	Contêiner enferrujado	construcao	6.14 x 2.62 x 2.5
+mod_barreira	Barreira de concreto	construcao	2 x 0.9 x 0.6
+mod_arame	Arame farpado em rolo	construcao	3.02 x 1.3 x 0.94
+mod_sacos_areia	Muro de sacos de areia	construcao	2.54 x 0.98 x 0.42
+mod_torre_vigia	Torre de vigia	construcao	3.4 x 7.45 x 3.47
+mod_guarita	Guarita	construcao	2.3 x 2.32 x 2.3
+mod_cancela	Cancela	construcao	4.41 x 1.1 x 0.4
+mod_tenda_militar	Tenda de campanha	construcao	6.62 x 2.9 x 6.08
+mod_ourico	Ouriços antitanque	construcao	3.12 x 1.26 x 1.6
+mod_camuflagem	Rede de camuflagem	construcao	6.2 x 3.23 x 5.2
+mod_caixas_municao	Caixas de munição	diversos	1.75 x 0.82 x 0.64
+mod_cerca_alambrado	Alambrado	construcao	3.07 x 2.4 x 0.07
+mod_mastro_bandeira	Mastro alto	decoracao	1.6 x 9.24 x 1.6
+mod_guarda_sol	Guarda-sol e toalha	diversos	2.6 x 2.3 x 2.5
+mod_guarda_sol_2	Guarda-sol azul	diversos	2.6 x 2.3 x 2.5
+mod_espreguicadeira	Espreguiçadeiras	moveis	1.82 x 0.85 x 1.88
+mod_salva_vidas	Posto salva-vidas	construcao	2.85 x 5.2 x 4.7
+mod_quiosque_praia	Quiosque de praia	construcao	5.2 x 3.95 x 4.2
+mod_pranchas	Pranchas de surfe	diversos	2.3 x 2.14 x 0.39
+mod_rede_volei	Rede de vôlei	diversos	8.1 x 2.5 x 0.1
+mod_roda_gigante	Roda-gigante	construcao	20.12 x 20.5 x 6.8
+mod_barraca_parque	Barraca do parque	construcao	2.9 x 2.9 x 2.23
+mod_carrossel	Carrossel	construcao	7.58 x 4.9 x 7.39
+mod_bilheteria	Máquinas de bilhete	diversos	2.6 x 1.95 x 0.66
+mod_placa_estacao	Placa da estação	luz	3 x 0 x 0.17
+mod_banco_estacao	Banco de estação	moveis	2.4 x 0.92 x 0.49
+mod_portas_plataforma	Portas de vidro da plataforma	construcao	3 x 2.4 x 0.31
+mod_faixa_tatil	Faixa amarela da plataforma	construcao	3 x 0.02 x 0.4
+mod_trilho	Trilho de metrô	construcao	3 x 0.26 x 2.55
+mod_ponto_onibus	Ponto de ônibus	construcao	3.9 x 2.52 x 1.5
+mod_entrada_metro	Entrada do metrô	construcao	4.8 x 3.78 x 5.53
+mod_viaduto_pilar	Pilar de viaduto	construcao	7.6 x 6.6 x 1.7
+mod_checkin	Balcões de check-in	moveis	4.77 x 2.7 x 1.19
+mod_carrossel_malas	Esteira de bagagem	diversos	6 x 2.07 x 2.3
+mod_esteira_rolante	Esteira rolante de pessoas	construcao	6.28 x 1.01 x 1.4
+mod_painel_voos	Painel de voos	luz	4 x 1.7 x 0.13
+mod_carrinho_malas	Carrinho com malas	diversos	0.6 x 1.08 x 1.05
+mod_trem_malas	Comboio de bagagem	diversos	6.83 x 1.65 x 1.35
+mod_ponte_embarque	Ponte de embarque	construcao	3.3 x 6.2 x 15.92
+mod_escada_aviao	Escada de avião	construcao	1.74 x 4.37 x 4.8
+mod_torre_controle	Torre de controle	construcao	11.01 x 36 x 11.01
+mod_biruta	Biruta	decoracao	2.28 x 5.22 x 0.61
+mod_radar	Antena de radar	construcao	4.83 x 9.5 x 2.17
+mod_luz_pista	Luz de pista	luz	0.32 x 0.42 x 0.3
+mod_aviao_asas	Asas e turbinas do avião	veiculos	32.25 x 6.7 x 12
+mod_aviao_cauda	Cauda do avião	veiculos	9.2 x 11.5 x 9.6
+mod_aviao_nariz	Nariz do avião	veiculos	3.9 x 6.25 x 5
+mod_aviao	Avião comercial (só por fora)	veiculos	32.25 x 11.5 x 40.6
+mod_aviao_carga	Avião cargueiro (só por fora)	veiculos	37.09 x 12.58 x 44.79
+mod_jatinho	Jatinho (só por fora)	veiculos	13.2 x 5.69 x 13.99
+mod_marco_torre_ferro	Torre de ferro vermelha	construcao	15.45 x 55 x 15.45
+mod_marco_agulha	Torre do mirante	construcao	13.06 x 58 x 13.06
+mod_marco_bracos	Estátua de braços abertos	construcao	13.6 x 17.75 x 4.8
+mod_marco_museu	Museu suspenso	construcao	27.3 x 14 x 12.3
+mod_marco_piramide	Pirâmide de vidro	construcao	26.17 x 17.8 x 26.17
+mod_marco_esfera	Esfera de telões	construcao	19.95 x 19.2 x 19.95
+mod_marco_letreiro	Letreiro de cassino	luz	5.2 x 10.89 x 2
+mod_marco_bondinho	Bondinho no cabo	veiculos	18 x 4.23 x 2.86
+mod_marco_arco_portal	Portal do templo vermelho	construcao	10.5 x 8.37 x 1.07
+mod_marco_palmeira	Palmeira com luzes	natureza	6 x 8.32 x 5.73
+cyb_capsula	Cápsulas de dormir	moveis	2 x 2.4 x 2.1
+cyb_cama_cirurgia	Cadeira de implantes	moveis	2.13 x 2.73 x 2.12
+cyb_holograma	Holograma em pé	luz	1.5 x 2.46 x 1.5
+cyb_holo_peixe	Carpa holográfica gigante	luz	9.1 x 1.6 x 5.02
+cyb_poste_danca	Tablado com poste de luz	moveis	2.08 x 2.9 x 2.08
+cyb_fios	Emaranhado de fios	decoracao	8.02 x 0.57 x 0.92
+cyb_drone	Drone de vigia	veiculos	1.94 x 0.16 x 1.92
+cyb_barraca	Barraca de macarrão	construcao	3 x 3.2 x 2
+cyb_chamine	Chaminé de fábrica	construcao	4.8 x 23.51 x 4.93
+cyb_tubulacao	Tubulação elevada	construcao	8 x 4.59 x 2
+cyb_passarela	Passarela entre prédios	construcao	6 x 2.66 x 2.3
+mod_estatua	Escultura moderna	decoracao	1.26 x 1.85 x 0.9
+mod_posto_cobertura	Cobertura de posto	construcao	15.56 x 5.63 x 11.12
+mod_posto_ilha	Ilha com bomba de gasolina	construcao	3.24 x 2.21 x 1.14
+mod_posto_totem	Totem de preços do posto	construcao	2.3 x 6.6 x 0.9
+mod_posto_calibrador	Calibrador de pneu	construcao	1.02 x 1.69 x 0.38
+mod_lava_rapido	Lava-rápido	construcao	3.96 x 3.42 x 7.16
+mod_gelo_posto	Freezer de gelo	moveis	1.7 x 1.69 x 0.86
+mod_garagem_coberta	Garagem aberta	construcao	3.6 x 2.72 x 5.57
+mod_cerca_viva	Cerca viva aparada	natureza	2.13 x 1.08 x 0.63
+mod_churrasqueira	Churrasqueira de quintal	moveis	1.5 x 3 x 1.3
+mod_portao_garagem	Portão de garagem	construcao	3.5 x 2.5 x 0.3
+mod_placa_pare	Placa de pare	construcao	0.74 x 2.77 x 0.09
+mod_placa_rua	Placa com nome de rua	construcao	0.95 x 2.92 x 0.95
+mod_placa_limite	Placa de velocidade	construcao	0.64 x 2.6 x 0.1
+mod_portico	Pórtico de avenida	construcao	0.57 x 6.8 x 8.63
+mod_bicicletario	Bicicletário	construcao	2.51 x 0.94 x 1.68
+mod_parquimetro	Parquímetro	construcao	0.2 x 1.39 x 0.15
+mod_banca_jornal	Banca de jornal	construcao	3.5 x 2.62 x 2.97
+mod_orelhao	Orelhão	construcao	0.92 x 2.2 x 0.78
+mod_caixa_correio	Caixa de correio	construcao	0.42 x 1.4 x 0.35
+mod_piscina_curva	Piscina de condomínio	construcao	12.12 x 1.01 x 7.39
+mod_parquinho	Parquinho	construcao	7.8 x 3.3 x 5.8
+mod_quadra_esporte	Quadra de esporte	construcao	15 x 3.75 x 8.4
+mod_grade_condominio	Grade de condomínio	construcao	3.04 x 2.25 x 0.26
+mod_fila	Fila com fita	moveis	3.94 x 1 x 3.02
+mod_totem_pedido	Totem de autoatendimento	moveis	0.64 x 1.95 x 0.4
+mod_carrinhos	Carrinhos de compra	moveis	1.24 x 1.01 x 2.58
+mod_ponta_promocao	Ponta de gôndola em promoção	moveis	1.24 x 1.94 x 0.53
+mod_prateleira_onda	Prateleira em onda	moveis	3.29 x 1.37 x 1.15
+mod_quiosque_redondo	Ilha redonda de atendimento	moveis	3.69 x 3 x 3.69
+mod_banco_onda	Banco em onda com plantas	moveis	4 x 1.52 x 2.26
+mod_sofa_roda	Sofá redondo com jardim no meio	moveis	3 x 1.69 x 2.98
+mod_mesa_coletiva	Mesa comprida com bancos	moveis	3.6 x 0.9 x 1.76
+mod_mesa_degraus	Mesa de exposição em degraus	moveis	2 x 1.27 x 2
+mod_painel_senha	Painel de senhas	moveis	1.2 x 0.5 x 0.09
+mod_antifurto	Portal antifurto	moveis	1.6 x 1.66 x 0.46
+mod_lustre_aneis	Lustre de anéis	luz	3.07 x 0.01 x 3.06
+mod_jardim_interno	Jardim interno com árvore	natureza	4.35 x 3.85 x 4.33
+mod_guiches_banco	Guichês do banco	moveis	5.5 x 2.72 x 1.42
+mod_porta_cofre	Porta redonda do cofre	construcao	4.29 x 3.37 x 2.73
+mod_caixas_24h	Caixas eletrônicos em arco	moveis	5.25 x 2.35 x 1.64
+mod_mesa_gerente	Mesa de atendimento	moveis	2.28 x 1.23 x 2.46
+mod_mesa_contagem	Mesa de contar dinheiro	moveis	2.2 x 1.19 x 0.9
+mod_grade_cofre	Grade com portão	construcao	4.04 x 2.6 x 0.81
+mod_coluna_nobre	Coluna de mármore	construcao	1.24 x 6.3 x 1.24
+mod_escultura_touro	Escultura do saguão	moveis	2.2 x 3.16 x 2.2
+mod_arvore_teto	Coluna em árvore	construcao	6.52 x 6.93 x 6.71
+mod_raio_x_pista	Pista de raio X	moveis	2.87 x 2.4 x 6
+mod_cabine_passaporte	Cabines de passaporte	moveis	4.64 x 2.55 x 1.72
+mod_poltronas_portao	Poltronas do portão	moveis	3.61 x 1.04 x 1.32
+mod_balcao_portao	Balcão do portão de embarque	moveis	3.2 x 2.9 x 1.01
+mod_ilha_checkin	Ilha de check-in	moveis	9.4 x 3.3 x 3.32
+mod_painel_gigante	Painel de voos gigante	moveis	9.53 x 5 x 1.28
+mod_placa_portao	Placa de portão	moveis	2.4 x 0.8 x 0.12
+mod_avioes_suspensos	Escultura de aviões	moveis	6.57 x 0 x 5.35
+mod_onibus_patio	Ônibus de pátio	construcao	10.84 x 2.75 x 2.74
+mod_caminhao_tanque_aviao	Caminhão de combustível do pátio	construcao	7.4 x 2.75 x 2.2
+mod_elevador_carga	Elevador de carga do avião	construcao	6.4 x 4.56 x 2.5
+cyb_escadaria	Escadaria de fora	construcao	7.24 x 5.53 x 2.24
+cyb_viga_neon	Viga com neon	construcao	6.02 x 0.33 x 0.6
+cyb_loja_caixote	Barraco de loja	construcao	3.2 x 4.2 x 3.22
+mod_ponte_rolante	Ponte rolante	armas	14.15 x 1.26 x 2.6
+mod_alto_forno	Alto-forno	armas	7.13 x 12.4 x 6.26
+mod_panela_aco	Panela de aço derretido	recipientes	2.12 x -0.02 x 2.1
+mod_silo	Silo	recipientes	3.18 x 8.7 x 3.21
+mod_tanque_alto	Tanque com escada	recipientes	4.15 x 5.55 x 4.03
+mod_tubos_teto	Feixe de tubos do teto	construcao	6.1 x 0 x 1.6
+mod_tubos_parede	Tubos e registros	construcao	2.2 x 3.6 x 0.55
+mod_coluna_processo	Coluna de processo	armas	3.13 x 11.11 x 3.29
+mod_prensa_grande	Prensa gigante	armas	3.9 x 5.2 x 2.42
+mod_esteira_alta	Esteira que sobe	armas	8.07 x 4.31 x 1.28
+mod_rolos_papel	Máquina de rolos	armas	5.95 x 2.8 x 2.62
+mod_bobinas	Bobinas empilhadas	recipientes	3.14 x 2.84 x 1.64
+mod_trilho_carne	Trilho de peças penduradas	comida	4 x 0 x 0.39
+mod_quadro_eletrico	Quadros de força	armas	2.38 x 3.41 x 0.49
+mod_corrente_gancho	Corrente com gancho	armas	0.29 x 0 x 0.07
+mod_boneco_gigante	Boneco gigante de fábrica	decoracao	4 x 5.6 x 3.4
+mod_caixas_presente	Pilha de caixas de brinquedo	recipientes	2.31 x 1.75 x 0.84
+mod_escada_marinheiro	Escada de marinheiro	construcao	0.75 x 5.02 x 0.83
+mod_robo_soldador	Célula de robôs	armas	3.44 x 1.83 x 4.1
+mod_chassi	Chassi na linha	armas	4.1 x 1.45 x 1.66
+mod_luz_galpao	Luminária de galpão	luz	0.84 x 0 x 0.82
+mod_luz_tubo	Lâmpada de tubo pendurada	luz	1.6 x 0 x 0.2
+mod_luz_emergencia	Luz de emergência	luz	0.26 x -0.06 x 0.17
+mod_misturador	Misturador aberto	recipientes	3.6 x 2.15 x 3.33
+mod_contencao	Câmara de contenção	recipientes	1.7 x 3.7 x 1.74
+mod_contencao_quebrada	Câmara de contenção quebrada	recipientes	1.92 x 1.84 x 2.78
+mod_criatura_tanque	Aquário de contenção	recipientes	5.2 x 3.5 x 2.81
+mod_grade_cela	Grade de cela	construcao	3 x 2.57 x 0.06
+mod_cela_dentro	Cela mobiliada	moveis	2.82 x 1.12 x 0.86
+mod_cadeira_presa	Cadeira de contenção	moveis	0.98 x 2.17 x 1.05
+mod_boca_esgoto	Boca de esgoto	construcao	2.7 x 2.5 x 0.5
+mod_agua_canal	Água do canal	diversos	4 x 0.7 x 2.52
+mod_arco_esgoto	Arco de tijolo do esgoto	construcao	9.46 x 3.95 x 0.58
+mod_arco_esgoto_menor	Arco de tijolo estreito	construcao	6.06 x 3.95 x 0.58
+mod_cano_esgoto	Cano que despeja	construcao	1.56 x 2.72 x 0.75
+mod_bomba_agua	Bomba e tubulação	armas	2.72 x 2.83 x 1.3
+mod_ventilador	Ventilador gigante	armas	3.2 x 3.18 x 0.63
+mod_comporta	Comporta	construcao	3.1 x 4.1 x 0.84
+mod_anel_tunel	Anel de túnel	construcao	4.29 x 3.45 x 0.4
+mod_mapa_linhas	Mapa das linhas	decoracao	2.4 x 2.4 x 0.11
+mod_carro_linha	Carrinho de manutenção	veiculos	3.24 x 1.55 x 1.72
+mod_nichos_ossos	Parede de nichos com ossos	caverna	3.02 x 2.76 x 0.7
+mod_entulho	Desabamento	diversos	4.63 x 1.72 x 3.68
+mod_missil	Míssil no silo	armas	4.43 x 11.4 x 3.4
+mod_barraca_pano	Barraca de lona	moveis	2.9 x 2.36 x 2.25
+mod_parede_escalada	Parede de escalada	moveis	4 x 5 x 2.4
+mod_boulder	Bloco de escalada	moveis	3.3 x 2.9 x 2.88
+mod_piscina_raias	Piscina de raias	moveis	12.52 x 0.85 x 5.6
+mod_tatame	Tatame	tecidos	3.99 x 0.04 x 3.99
+mod_leg_press	Leg press	moveis	1.15 x 1.62 x 2.21
+mod_crossover	Farro Vento	veiculos	2.15 x 1.66 x 4.4
+mod_gaiola_cross	Gaiola de treino	moveis	4.1 x 2.8 x 1.77
+mod_remo	Remo	moveis	0.6 x 1.14 x 2.35
+mod_pneu_corda	Pneu e cordas de batalha	moveis	2.69 x 0.42 x 2.26
+mod_caixas_salto	Caixas de salto	moveis	2.8 x 1 x 0.76
+mod_barra_danca	Barra de dança com espelho	moveis	3 x 2.4 x 0.5
+mod_cama_elastica	Cama elástica	moveis	3 x 0.12 x 2.98
+mod_octogono	Octógono	moveis	6.65 x 2 x 6.65
+mod_armas_dojo	Suporte de armas de treino	moveis	2.3 x 1.8 x 0.36
+mod_bike_aro	Bicicleta de aula	moveis	0.55 x 1.17 x 1.25
+mod_cabine_dj	Cabine de DJ	moveis	4.55 x 2.2 x 1.61
+mod_pista_acesa	Pista de dança acesa	tecidos	4 x 0.05 x 4
+mod_pilar_garrafas	Torre de garrafas	moveis	2.5 x 3.64 x 2.5
+mod_teppan	Balcão de chapa	moveis	4.77 x 3.4 x 2.65
+mod_aquario_parede	Aquário de parede	decoracao	3.6 x 2.45 x 0.6
+mod_pedestal_vitrine	Pedestal com vitrine	decoracao	0.6 x 1.73 x 0.6
+mod_esqueleto_grande	Esqueleto de fera antiga	decoracao	7.06 x 3.57 x 2.2
+mod_inflavel	Barreira inflável	moveis	2.5 x 1.55 x 1
+mod_arcade_dupla	Simulador de corrida	moveis	2.2 x 1.77 x 2.06
+mod_divisoria_vidro	Divisória de vidro fosco	moveis	3.01 x 2.41 x 0.06
+mod_lareira_suspensa	Lareira suspensa	luz	1.7 x 3.35 x 1.67
+mod_cenario_estudio	Parede de cenário escorada	moveis	3.6 x 3 x 1.21
+mod_frente_roupas	Vitrine de roupas	construcao	3 x 3.6 x 0.38
+mod_frente_produtos	Vitrine de produtos	construcao	3 x 3.6 x 0.34
+mod_frente_padaria	Vitrine com balcão	construcao	3 x 3.6 x 0.45
+mod_frente_porta	Porta de vidro de loja	construcao	3 x 3.6 x 0.88
+mod_frente_vidro	Vidro de escritório	construcao	3 x 3.6 x 0.24
+mod_frente_saguao	Portaria de prédio	construcao	2.98 x 3.31 x 1.4
+mod_frente_ripas	Parede de ripas com jardim	construcao	3 x 3.6 x 0.56
+mod_frente_aco	Porta de enrolar	construcao	3 x 3.6 x 0.34
+mod_frente_garagem	Entrada de garagem	construcao	3 x 3.6 x 0.48
+mod_frente_banco	Caixa eletrônico na parede	construcao	3 x 3.6 x 0.36
+mod_frente_madeira	Frente de restaurante japonês	construcao	3.1 x 3.6 x 0.95
+mod_frente_farmacia	Vitrine de farmácia	construcao	3 x 3.6 x 0.39
+cyb_frente_bar	Frente de bar de neon	construcao	3 x 3.6 x 0.39
+cyb_frente_grade	Frente gradeada	construcao	3 x 3.6 x 0.39
+cyb_frente_mercado	Balcão de rua com telas	construcao	3 x 3.6 x 0.58
+cyb_frente_porta	Porta blindada com neon	construcao	3 x 3.6 x 0.25
+mod_carro	Farro Pico	veiculos	1.99 x 1.52 x 3.89
+mod_suv	Reinhart Terra	veiculos	2.2 x 1.82 x 4.73
+mod_esportivo	Ferrano GT-V	veiculos	2.09 x 1.26 x 4.6
+cyb_carro	KYOMA Lâmina	veiculos	2.06 x 1.25 x 4.81
+mod_sedan	Farro Linea	veiculos	2.07 x 1.45 x 4.72
+mod_quadrado	Imperador 84	veiculos	2.11 x 1.43 x 5.03
+mod_musculo	Ferrano Bronco 70	veiculos	2.06 x 1.33 x 4.79
+mod_classico	Gota 48	veiculos	1.8 x 1.53 x 4.34
+mod_jipe	Reinhart Rocha	veiculos	2.05 x 2.05 x 4.41
+mod_picape	Farro Touro	veiculos	2.19 x 1.83 x 5.67
+mod_van	Voltara Carga	veiculos	2.22 x 2.23 x 5.15
+mod_cunha	Ferrano Punhal	veiculos	2.12 x 1.15 x 4.57
+mod_conversivel	Ferrano Brisa	veiculos	1.98 x 1.2 x 4.39
+mod_compacto	Voltara Gota	veiculos	1.92 x 1.56 x 3.36
+mod_micro	Voltara Mini	veiculos	1.82 x 1.58 x 2.7
+mod_hatch	Farro Rali	veiculos	2.04 x 1.44 x 4.12
+mod_suv_luxo	Reinhart Monarca	veiculos	2.24 x 1.78 x 5.11
+mod_sedan_luxo	Reinhart Senhor	veiculos	2.12 x 1.45 x 5.14
+mod_eletrico	Voltara S	veiculos	2.12 x 1.38 x 4.91
+mod_limusine	Imperador Longo	veiculos	2.11 x 1.43 x 7.63
+mod_perua	Farro Linea Perua	veiculos	2.07 x 1.5 x 4.71
+mod_cupe	Reinhart Duque	veiculos	2.12 x 1.34 x 4.71
+mod_retro	Solano 17	veiculos	2.11 x 1.36 x 4.96
+mod_taxi	Táxi	veiculos	2.07 x 1.62 x 4.72
+mod_monovolume	Farro Família	veiculos	2.17 x 1.88 x 4.84
+mod_lotacao	Voltara Turma	veiculos	2.22 x 2.42 x 5.95
+mod_kei	Farro Cubo	veiculos	1.85 x 1.72 x 3.41
+mod_picape_simples	Farro Peão	veiculos	2.04 x 1.62 x 5.21
+mod_roadster	Ferrano Mosca	veiculos	1.79 x 1.15 x 3.85
+cyb_limusine	KYOMA Império	veiculos	2.26 x 2.16 x 5.85
+cyb_perua	Dínamo Coruja	veiculos	2.18 x 2.18 x 4.93
+cyb_rua	KYOMA Faísca	veiculos	1.9 x 1.42 x 4.15
+cyb_blindado	KYOMA Muralha	veiculos	2.34 x 2.59 x 5.24
+cyb_supercarro	KYOMA Katana	veiculos	2.12 x 1.24 x 4.62
+pol_carro	Polícia: Linea	veiculos	2.07 x 2.22 x 4.85
+pol_suv	Polícia: Terra	veiculos	2.2 x 2.51 x 4.86
+pol_perseguicao	Polícia: Perseguição	veiculos	2.09 x 1.32 x 4.6
+pol_van	Polícia: Camburão	veiculos	2.22 x 2.39 x 5.25
+soc_ambulancia	Ambulância	veiculos	2.22 x 2.48 x 5.25
+mil_jipe	Jipe militar	veiculos	2.33 x 2.56 x 4.88
+mil_picape	Picape tática	veiculos	2.19 x 2.25 x 5.63
+voo_sedan	KYOMA Nuvem	veiculos	2.67 x 1.73 x 4.91
+voo_taxi	Táxi aéreo	veiculos	3.27 x 1.97 x 4.7
+voo_cunha	Ferrano Retorno	veiculos	2.29 x 1.5 x 4.56
+voo_esportivo	KYOMA Falcão	veiculos	2.82 x 1.57 x 4.81
+voo_ambulancia	Ambulância aérea	veiculos	3.46 x 2.74 x 5.11
+voo_policia	Polícia: Vespa	veiculos	2.62 x 2.5 x 4.7
+voo_carga	Voltara Condor	veiculos	2.8 x 3.34 x 5.9
+pop_agata	Farro Ágata	veiculos	1.98 x 1.47 x 4.15
+pop_agata_seda	Farro Ágata Sedã	veiculos	2 x 1.46 x 4.47
+pop_brio	Solano Brio	veiculos	1.98 x 1.47 x 4.02
+pop_chute	Farro Chute	veiculos	1.91 x 1.47 x 3.97
+pop_chute86	Farro Chute 86	veiculos	1.91 x 1.37 x 3.94
+pop_serena	Tanaka Serena	veiculos	2.04 x 1.45 x 4.65
+pop_vertice	Tanaka Vértice	veiculos	2.07 x 1.38 x 4.64
+pop_marola	Dínamo Marola	veiculos	2.01 x 1.59 x 4.29
+pop_gaivota	Dínamo Gaivota	veiculos	1.96 x 1.55 x 3.82
+pop_mare	Dínamo Maré	veiculos	2.12 x 1.38 x 4.86
+pop_grilo	Farro Grilo	veiculos	1.85 x 1.54 x 3.65
+pop_caixote	Farro Caixote	veiculos	1.88 x 1.48 x 3.76
+pop_joaninha	Gota Joaninha	veiculos	1.8 x 1.5 x 4.14
+pop_duna	Solano Duna	veiculos	2.07 x 1.69 x 4.34
+pop_mutuca	Farro Mutuca	veiculos	1.96 x 1.61 x 4.57
+pop_romaria	Gota Romaria	veiculos	1.95 x 1.93 x 4.34
+lux_fidalgo	Albion Fidalgo	veiculos	2.06 x 1.27 x 4.73
+lux_fidalgo_aberto	Albion Fidalgo Aberto	veiculos	2.04 x 1.22 x 4.65
+lux_majestade	Albion Majestade	veiculos	2.24 x 1.64 x 5.58
+lux_nobre	Albion Majestade Campo	veiculos	2.28 x 1.85 x 5.36
+esp_relampago	Imperador Relâmpago	veiculos	2.09 x 1.35 x 4.76
+esp_potro	Imperador Potro	veiculos	2.09 x 1.38 x 4.75
+esp_potro_aberto	Imperador Potro Aberto	veiculos	2.08 x 1.28 x 4.77
+esp_trovao	Imperador Trovão	veiculos	2.1 x 1.4 x 4.94
+esp_rubra	Ferrano Rubra	veiculos	2.09 x 1.17 x 4.56
+esp_rubra_aberta	Ferrano Rubra Aberta	veiculos	2.07 x 1.15 x 4.5
+esp_corsa	Ferrano Corsário	veiculos	2.06 x 1.25 x 4.69
+esp_fera	Taurino Fera	veiculos	2.16 x 1.15 x 4.52
+esp_fera_corrida	Taurino Fera Corsa	veiculos	2.16 x 1.22 x 4.56
+esp_chifre	Taurino Chifre	veiculos	2.3 x 1.6 x 5.04
+esp_nove	Reinhart Nove	veiculos	1.98 x 1.29 x 4.39
+esp_lince	Albion Lince	veiculos	2.09 x 1.15 x 4.6
+lux_soberano	Valmont Soberano	veiculos	2.21 x 1.21 x 4.56
+lux_forte	Reinhart Forte	veiculos	2.22 x 1.82 x 5.03
+bli_escolta	Imperador Escolta	veiculos	2.26 x 1.91 x 5.42
+bli_presidencial	Imperador Presidente	veiculos	2.27 x 2.43 x 6.18
+bli_fortaleza	Reinhart Fortaleza	veiculos	2.48 x 2.92 x 5.23
+bli_valente	Reinhart Forte Blindado	veiculos	2.22 x 1.94 x 5.12
+bli_seda	Reinhart Senhor Blindado	veiculos	2.12 x 1.45 x 5.14
+moto_esportiva	Farro Vespão	veiculos	0.7 x 1.1 x 2.07
+moto_classica	Farro Estrada	veiculos	0.74 x 1.25 x 2.28
+moto_custom	Imperador Chopper	veiculos	0.75 x 1.36 x 2.57
+scooter	Voltara Zum	veiculos	0.69 x 1.26 x 1.84
+moto_trilha	Farro Barro	veiculos	0.82 x 1.16 x 2.22
+cyb_moto	KYOMA Cometa	veiculos	0.79 x 1.14 x 2.67
+bici_urbana	Bicicleta urbana	veiculos	0.63 x 1.02 x 1.8
+bici_corrida	Bicicleta de corrida	veiculos	0.46 x 1.03 x 1.72
+bici_montanha	Bicicleta de montanha	veiculos	0.63 x 1.02 x 1.74
+cam_leve	Farro Lida	veiculos	2.5 x 2.77 x 5.11
+cam_bau	Voltara Frete	veiculos	2.84 x 3.35 x 7.54
+cam_aberto	Farro Lida Aberto	veiculos	2.5 x 2.12 x 5.11
+cam_tanque	Voltara Tanque	veiculos	2.84 x 2.92 x 7.56
+cam_cacamba	Bruto Caçamba	veiculos	3.08 x 3.53 x 8.71
+cam_betoneira	Bruto Betoneira	veiculos	3.08 x 3.41 x 8.09
+cam_lixo	Voltara Coleta	veiculos	2.84 x 3.08 x 7.74
+cam_reboque	Farro Guincho	veiculos	2.84 x 2.44 x 7.64
+cam_bombeiro	Bruto Bombeiros	veiculos	3.08 x 3.13 x 7.84
+cam_guindaste	Bruto Guindaste	veiculos	3.08 x 3.71 x 10.94
+cam_carreta	Imperador Rodovia	veiculos	3.08 x 3.99 x 15.41
+cam_carreta_tanque	Reinhart Longa	veiculos	3.08 x 3.47 x 13.61
+cam_conteiner	Voltara Porto	veiculos	3.08 x 3.75 x 14.77
+cyb_caminhao	KYOMA Colosso	veiculos	2.54 x 4.3 x 14.21
+bli_forte	Bruto Cofre	veiculos	2.84 x 2.86 x 5.71
+mil_tropa	Caminhão de tropa	veiculos	3.08 x 3.09 x 8.16
+mil_combustivel	Tanque militar	veiculos	3.08 x 3.25 x 8.18
+mil_misseis	Lançador de mísseis	veiculos	3.08 x 4.15 x 9.16
+mil_radar	Radar móvel	veiculos	3.08 x 4.52 x 8.56
+oni_urbano	Voltara Cidade	veiculos	3.14 x 3.26 x 11.14
+oni_micro	Voltara Bairro	veiculos	2.8 x 2.96 x 7.14
+oni_rodoviario	Imperador Leito	veiculos	3.16 x 3.91 x 12.64
+oni_escolar	Voltara Escola	veiculos	2.96 x 2.95 x 9.11
+oni_casa	Farro Nômade	veiculos	2.92 x 3.21 x 7.54
+cyb_onibus	KYOMA Linha 9	veiculos	3.14 x 3.26 x 11.14
+pol_onibus	Ônibus da polícia	veiculos	3.04 x 3.16 x 9.19
+maq_escavadeira	Bruto Escavadeira	veiculos	2.62 x 4.55 x 6.9
+maq_carregadeira	Bruto Carregadeira	veiculos	3.1 x 3.41 x 6.19
+maq_trator	Bruto Trator	veiculos	2.26 x 2.89 x 4.24
+maq_empilhadeira	Bruto Empilhadeira	veiculos	1.3 x 2.25 x 3.55
+mil_tanque	Tanque Javali	veiculos	3.65 x 3.88 x 9.5
+mil_tanque_areia	Tanque Escorpião	veiculos	3.65 x 3.88 x 9.5
+mil_blindado	Blindado Tatu 8x8	veiculos	2.75 x 3.6 x 7.26
+mil_transporte	Transporte Jabuti	veiculos	2.95 x 3.35 x 5.41
+mil_patrulha	Patrulha Onça	veiculos	2.62 x 2.98 x 5.98
+pol_blindado	Blindado de choque	veiculos	2.62 x 2.69 x 6.78
+mil_canhao	Obuseiro	veiculos	2.94 x 1.72 x 6.3
+mil_helicoptero	Helicóptero Gavião	veiculos	10 x 3.44 x 11.06
+pol_helicoptero	Helicóptero da polícia	veiculos	10 x 3.44 x 11.06
+voo_helicoptero	Imperador Beija-flor	veiculos	10 x 3.44 x 11.06
+mil_caca	Caça Falcão	veiculos	9.98 x 4.1 x 13.5
+mil_rotor	Transporte Garça	veiculos	16.2 x 4.2 x 12.1
+voo_moto	KYOMA Libélula	veiculos	1.58 x 1.26 x 2.98
+voo_cabine	Voltara Bolha	veiculos	4.64 x 2.25 x 4.24
+voo_heli_bolha	Voltara Mosquito	veiculos	5.12 x 2.96 x 9.98
+voo_heli_leve	Farro Sagui	veiculos	8.58 x 3.22 x 11.22
+voo_heli_tv	Helicóptero da TV	veiculos	8.58 x 3.22 x 11.22
+voo_heli_executivo	Albion Martim	veiculos	10.67 x 3.94 x 12.39
+voo_heli_carga	Bruto Cegonha	veiculos	14.63 x 5.72 x 16.22
+soc_helicoptero	Helicóptero ambulância	veiculos	10.04 x 3.66 x 11.51
+soc_heli_salvamento	Helicóptero de salvamento	veiculos	12.51 x 4.73 x 14.45
+soc_heli_bombeiro	Helicóptero dos bombeiros	veiculos	14.63 x 5.72 x 16.22
+pol_heli_leve	Polícia: Águia	veiculos	8.58 x 3.22 x 11.22
+pol_heli_tatico	Polícia: Operações aéreas	veiculos	12.51 x 4.73 x 14.45
+pol_heli_vigia	Polícia: Vigia	veiculos	7.4 x 2.48 x 6.2
+mil_heli_assalto	Helicóptero Anum	veiculos	12.51 x 4.73 x 14.45
+mil_heli_ataque	Helicóptero Carcará	veiculos	11.38 x 4.44 x 13.32
+mil_heli_transporte	Helicóptero Jamanta	veiculos	10.95 x 5.12 x 20.25
+soc_amb_uti	Ambulância UTI	veiculos	2.28 x 2.69 x 5.86
+soc_amb_bau	Ambulância com baú	veiculos	2.04 x 2.23 x 6
+soc_amb_xadrez	Ambulância de quadros	veiculos	2.22 x 2.58 x 5.41
+soc_medico	Carro do médico	veiculos	2.07 x 1.76 x 4.37
+soc_amb_antiga	Ambulância antiga	veiculos	1.95 x 2.07 x 4.34
+soc_resgate_4x4	Resgate 4x4	veiculos	2.05 x 2.11 x 4.41
+soc_bombeiro_van	Bombeiros: Resgate	veiculos	2.26 x 2.56 x 5.55
+soc_moto	Moto do socorro	veiculos	0.74 x 1.77 x 2.07
+mil_ambulancia	Ambulância militar	veiculos	2.04 x 2.5 x 5.99
+cyb_ambulancia	KYOMA Socorro	veiculos	2.19 x 3 x 5.62
+pol_ronda	Polícia: Ronda	veiculos	1.98 x 2.21 x 4.15
+pol_picape	Polícia: Patrulha com cela	veiculos	2.19 x 2.61 x 5.63
+pol_classico	Polícia: Imperador 84	veiculos	2.11 x 1.58 x 5.12
+pol_quadros	Polícia: Estrada	veiculos	2.07 x 2.21 x 4.75
+pol_rodoviaria	Polícia: Rodovia	veiculos	2.04 x 2.22 x 4.69
+pol_disfarcada	Polícia: Disfarçada	veiculos	2.07 x 1.53 x 4.68
+pol_ambiental	Polícia: Ambiental	veiculos	2.05 x 2.1 x 4.41
+pol_xerife	Polícia: Xerife	veiculos	2.2 x 2.51 x 4.86
+pol_operacoes	Polícia: Operações	veiculos	2.48 x 2.92 x 5.31
+pol_vitrine	Polícia: Rubra	veiculos	2.09 x 1.29 x 4.59
+pol_moto	Polícia: Moto	veiculos	0.74 x 1.77 x 2.07
+pol_moto_estrada	Polícia: Moto clássica	veiculos	0.74 x 1.55 x 2.28
+pol_moto_trilha	Polícia: Moto de trilha	veiculos	0.82 x 1.67 x 2.22
+pol_bicicleta	Polícia: Bicicleta	veiculos	0.63 x 1.05 x 1.74
+pol_base	Polícia: Base móvel	veiculos	2.92 x 4.5 x 7.54
+cyb_policia	KYOMA Sentinela	veiculos	2.3 x 2.59 x 5.24
+cyb_moto_policia	KYOMA Rastro	veiculos	0.79 x 1.69 x 2.67
 ast_altar	Altar astral	luz	2 x 2.04 x 1.1
 ast_arandela	Arandela astral	luz	0.25 x 0.41 x 0.36
 ast_arco	Portal para longe	luz	3.16 x 3.32 x 2.85
@@ -10015,3 +10777,357 @@ quadro-largos.floresta_rio-grega-m1640	O rio da floresta	decoracao	1.64 x 0.68 x
 quadro-largos.banquete-entalhada-kvelho-m1640	O banquete dos heróis	decoracao	1.64 x 0.7 x 0.07
 quadro-largos.dragao_cidade-corda-kgasta-m1640	O dragão sobre a cidade	decoracao	1.64 x 0.64 x 0.04
 quadro-largos.procissao-trancada-m1640	A procissão	decoracao	1.64 x 0.67 x 0.06
+quadro-mc_moda.velour-letreiro-fo-m890	VELOUR, moda	decoracao	0.6 x 0.89 x 0.07
+quadro-mc_moda.zuvi-telao-m890	ZUVI, tênis	decoracao	0.61 x 0.89 x 0.05
+quadro-mc_moda.ondra-letreiro-kbranca-m890	Ondra, perfume	decoracao	0.6 x 0.89 x 0.07
+quadro-mc_moda.kobu-telao-kprata-m890	KOBU, moda urbana	decoracao	0.61 x 0.89 x 0.05
+quadro-mc_moda.mareva-letreiro-fo-m890	Mareva, praia	decoracao	0.6 x 0.89 x 0.07
+quadro-mc_moda.tictus-letreiro-m890	Tictus, relógios	decoracao	0.6 x 0.89 x 0.07
+quadro-mc_sabor.zuko-letreiro-klatao-m890	ZUKO, refrigerante	decoracao	0.6 x 0.89 x 0.07
+quadro-mc_sabor.tokka-letreiro-fo-m890	TOKKA, macarrão	decoracao	0.6 x 0.89 x 0.07
+quadro-mc_sabor.burgol-telao-m890	BURGOL, hambúrguer	decoracao	0.61 x 0.89 x 0.05
+quadro-mc_sabor.alba-letreiro-kbranca-m890	Café Alba	decoracao	0.6 x 0.89 x 0.07
+quadro-mc_sabor.geluno-telao-kbranca-m890	Geluno, sorvete	decoracao	0.61 x 0.89 x 0.05
+quadro-mc_sabor.bravur-telao-m890	Bravur, cerveja	decoracao	0.61 x 0.89 x 0.05
+quadro-mc_tec.nimbra-telao-kprata-m890	NIMBRA, celular	decoracao	0.61 x 0.89 x 0.05
+quadro-mc_tec.orbe-telao-m890	ORBE, som	decoracao	0.61 x 0.89 x 0.05
+quadro-mc_tec.pixo-telao-m890	PIXO, jogos	decoracao	0.61 x 0.89 x 0.05
+quadro-mc_tec.credora-letreiro-fo-m890	Credora, banco	decoracao	0.6 x 0.89 x 0.07
+quadro-mc_tec.vivaz-telao-m890	Vivaz, academia	decoracao	0.61 x 0.89 x 0.05
+quadro-mc_tec.astravia-letreiro-m890	Astravia, voos	decoracao	0.6 x 0.89 x 0.07
+quadro-mc_neon.neuralix-letreiro-kbranca-m890	NEURALIX, implantes	decoracao	0.6 x 0.89 x 0.07
+quadro-mc_neon.kyoma-telao-m890	KYOMA, braço mecânico	decoracao	0.61 x 0.89 x 0.05
+quadro-mc_neon.pulsa-telao-m890	PULSA, energético	decoracao	0.61 x 0.89 x 0.05
+quadro-mc_neon.hana-letreiro-kprata-m890	Hana, cantora virtual	decoracao	0.6 x 0.89 x 0.07
+quadro-mc_neon.vertice-letreiro-kbranca-m890	Vértice, boate	decoracao	0.6 x 0.89 x 0.07
+quadro-mc_neon.sinteco-telao-kbranca-m890	SINTEKO, comida sintética	decoracao	0.61 x 0.89 x 0.05
+quadro-mc_cinema.ultimo_trem-placa-m890	O último trem	decoracao	0.6 x 0.89 x 0.02
+quadro-mc_cinema.cobra_seul-placa-m890	Operação Cobra	decoracao	0.6 x 0.89 x 0.02
+quadro-mc_cinema.kaiju-placa-m890	Maré de aço	decoracao	0.6 x 0.89 x 0.02
+quadro-mc_cinema.amor-cartaz-m890	Verão em Mareva	decoracao	0.6 x 0.89 x 0.01
+quadro-mc_cinema.casa13-placa-kbranca-m890	Casa 13	decoracao	0.6 x 0.89 x 0.02
+quadro-mc_cinema.orbita-placa-kbranca-m890	Órbita zero	decoracao	0.6 x 0.89 x 0.02
+quadro-mc_rua.festival-placa-m890	Festival de jazz	decoracao	0.6 x 0.89 x 0.02
+quadro-mc_rua.banda-cartaz-kgrafite-m890	Show de rock	decoracao	0.6 x 0.89 x 0.01
+quadro-mc_rua.luta-placa-m890	Noite de luta	decoracao	0.6 x 0.89 x 0.02
+quadro-mc_rua.feira-placa-kbranca-m890	Feira de vinil	decoracao	0.6 x 0.89 x 0.02
+quadro-mc_rua.circo-cartaz-m890	Circo Solar	decoracao	0.6 x 0.89 x 0.01
+quadro-mc_rua.museu-placa-m890	Museu da cidade	decoracao	0.6 x 0.89 x 0.02
+quadro-mc_telao.mega-telao-m1030	Mega promoção	decoracao	1.03 x 0.7 x 0.06
+quadro-mc_telao.lumo-telao-m1030	LUMO 24h	decoracao	1.03 x 0.7 x 0.06
+quadro-mc_telao.pizza-telao-m1030	Forno Tutti	decoracao	1.03 x 0.7 x 0.06
+quadro-mc_telao.zuko_l-telao-kprata-m1030	ZUKO gelado	decoracao	1.03 x 0.7 x 0.06
+quadro-mc_telao.sale-letreiro-m1030	Liquidação VELOUR	decoracao	1.03 x 0.7 x 0.09
+quadro-mc_telao.brinco-letreiro-m1030	Mundo Pipoko	decoracao	1.03 x 0.7 x 0.09
+quadro-mc_carros.ferrano-letreiro-kbranca-m1030	Ferrano, supercarro	decoracao	1.03 x 0.7 x 0.09
+quadro-mc_carros.reinhart-letreiro-m1030	Reinhart, esportivo	decoracao	1.03 x 0.7 x 0.09
+quadro-mc_carros.volta-telao-m1030	Voltara, carro elétrico	decoracao	1.03 x 0.7 x 0.06
+quadro-mc_carros.moto-telao-m1030	Farro, motos	decoracao	1.03 x 0.7 x 0.06
+quadro-mc_carros.ilha-telao-kprata-m1030	Astravia, ilhas	decoracao	1.03 x 0.7 x 0.06
+quadro-mc_carros.cruzeiro-telao-kprata-m1030	Cruzeiros Boreal	decoracao	1.03 x 0.7 x 0.06
+quadro-mc_holo.carpa-telao-m1030	Carpas de luz	decoracao	1.03 x 0.7 x 0.06
+quadro-mc_holo.olho-letreiro-m1030	Olhar NEURALIX	decoracao	1.03 x 0.7 x 0.09
+quadro-mc_holo.kyoma_l-telao-kprata-m1030	KYOMA Motors	decoracao	1.03 x 0.7 x 0.06
+quadro-mc_holo.macarrao-letreiro-kbranca-m1030	Tokka Neon	decoracao	1.03 x 0.7 x 0.09
+quadro-mc_holo.seguranca-letreiro-ft-m1030	Bastion, segurança	decoracao	1.03 x 0.7 x 0.09
+quadro-mc_holo.mundo-letreiro-m1030	Nova Órbita	decoracao	1.03 x 0.7 x 0.09
+quadro-mc_logo1.velour-placa-fo-kbranca-m490	VELOUR	decoracao	0.49 x 0.49 x 0.01
+quadro-mc_logo1.zuvi-letreiro-fo-kbranca-m490	ZUVI	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo1.kobu-letreiro-fo-m490	KOBU	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo1.mareva-placa-fo-klatao-m490	MAREVA	decoracao	0.49 x 0.49 x 0.01
+quadro-mc_logo1.ondra-placa-fo-kprata-m490	ONDRA	decoracao	0.49 x 0.49 x 0.01
+quadro-mc_logo1.tictus-placa-fo-m490	TICTUS	decoracao	0.49 x 0.49 x 0.01
+quadro-mc_logo1.vivaz-letreiro-fo-m490	VIVAZ	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo1.ferrano-placa-fo-m490	FERRANO	decoracao	0.49 x 0.49 x 0.01
+quadro-mc_logo1.reinhart-letreiro-m490	REINHART	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo2.lumo-placa-fo-kprata-m490	LUMO	decoracao	0.49 x 0.49 x 0.01
+quadro-mc_logo2.tokka-placa-fo-kprata-m490	TOKKA	decoracao	0.49 x 0.49 x 0.01
+quadro-mc_logo2.burgol-letreiro-m490	BURGOL	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo2.alba-placa-fo-m490	CAFÉ ALBA	decoracao	0.49 x 0.49 x 0.01
+quadro-mc_logo2.geluno-letreiro-fo-m490	GELUNO	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo2.zuko-letreiro-fo-m490	ZUKO	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo2.bravur-letreiro-fo-m490	BRAVUR	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo2.pipoko-letreiro-fo-kprata-m490	PIPOKO	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo2.tutti-letreiro-fo-m490	FORNO TUTTI	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo3.nimbra-letreiro-fo-m490	NIMBRA	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo3.orbe-placa-kprata-m490	ORBE	decoracao	0.49 x 0.49 x 0.01
+quadro-mc_logo3.pixo-letreiro-fo-kbranca-m490	PIXO	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo3.credora-placa-fo-m490	CREDORA	decoracao	0.49 x 0.49 x 0.01
+quadro-mc_logo3.astravia-letreiro-fo-m490	ASTRAVIA	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo3.vitalis-placa-fo-m490	FARMÁCIA VITA	decoracao	0.49 x 0.49 x 0.01
+quadro-mc_logo3.miauro-placa-fo-m490	MIAURO	decoracao	0.49 x 0.49 x 0.01
+quadro-mc_logo3.aurora-letreiro-fo-kbranca-m490	HOTEL AURORA	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo3.voltara-letreiro-fo-kprata-m490	VOLTARA	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo4.neuralix-letreiro-fo-m490	NEURALIX	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo4.kyoma-placa-fo-m490	KYOMA	decoracao	0.49 x 0.49 x 0.01
+quadro-mc_logo4.bastion-letreiro-m490	BASTION	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo4.pulsa-letreiro-fo-m490	PULSA	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo4.vertice-placa-fo-kbranca-m490	VÉRTICE	decoracao	0.49 x 0.49 x 0.01
+quadro-mc_logo4.sinteko-letreiro-kbranca-m490	SINTEKO	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_logo4.orbita-placa-fo-kbranca-m490	NOVA ÓRBITA	decoracao	0.49 x 0.49 x 0.01
+quadro-mc_logo4.corvo-placa-fo-kbranca-m490	CORVO	decoracao	0.49 x 0.49 x 0.01
+quadro-mc_logo4.hidra-letreiro-kprata-m490	HIDRA	decoracao	0.49 x 0.49 x 0.05
+quadro-mc_placa1.tokka-placa-m1640	Placa TOKKA	decoracao	1.64 x 0.57 x 0.03
+quadro-mc_placa1.alba-placa-m1640	Placa Café Alba	decoracao	1.64 x 0.57 x 0.03
+quadro-mc_placa1.burgol-placa-m1640	Placa BURGOL	decoracao	1.64 x 0.57 x 0.03
+quadro-mc_placa2.lumo-placa-klatao-m1640	Placa LUMO	decoracao	1.64 x 0.57 x 0.03
+quadro-mc_placa2.vita-letreiro-kbranca-m1640	Placa Farmácia Vita	decoracao	1.64 x 0.58 x 0.1
+quadro-mc_placa2.credora-placa-m1640	Placa Credora	decoracao	1.64 x 0.57 x 0.03
+quadro-mc_placa3.velour-placa-kprata-m1640	Placa VELOUR	decoracao	1.64 x 0.57 x 0.03
+quadro-mc_placa3.zuvi-letreiro-klatao-m1640	Placa ZUVI	decoracao	1.64 x 0.58 x 0.1
+quadro-mc_placa3.kobu-letreiro-m1640	Placa KOBU	decoracao	1.64 x 0.58 x 0.1
+quadro-mc_placa4.vertice-letreiro-klatao-m1640	Placa Vértice	decoracao	1.64 x 0.58 x 0.1
+quadro-mc_placa4.karaoke-placa-kprata-m1640	Placa Karaokê Hana	decoracao	1.64 x 0.57 x 0.03
+quadro-mc_placa4.aurora-placa-klatao-m1640	Placa Hotel Aurora	decoracao	1.64 x 0.57 x 0.03
+quadro-mc_placa5.pixo-placa-klatao-m1640	Placa PIXO	decoracao	1.64 x 0.57 x 0.03
+quadro-mc_placa5.orbe-letreiro-m1640	Placa ORBE	decoracao	1.64 x 0.58 x 0.1
+quadro-mc_placa5.pipoko-placa-m1640	Placa Pipoko	decoracao	1.64 x 0.57 x 0.03
+quadro-mc_placa6.neuralix-letreiro-kprata-m1640	Placa NEURALIX	decoracao	1.64 x 0.58 x 0.1
+quadro-mc_placa6.kyoma-letreiro-m1640	Placa KYOMA	decoracao	1.64 x 0.58 x 0.1
+quadro-mc_placa6.bastion-letreiro-m1640	Placa BASTION	decoracao	1.64 x 0.58 x 0.1
+tec_pais_ad	Bandeira: Andorra	tecidos	3.2 x 5 x 0.3
+tec_pais_ae	Bandeira: Emirados Árabes Unidos	tecidos	3.2 x 5 x 0.3
+tec_pais_af	Bandeira: Afeganistão	tecidos	3.2 x 5 x 0.3
+tec_pais_ag	Bandeira: Antígua e Barbuda	tecidos	3.2 x 5 x 0.3
+tec_pais_ai	Bandeira: Anguila	tecidos	3.2 x 5 x 0.3
+tec_pais_al	Bandeira: Albânia	tecidos	3.2 x 5 x 0.3
+tec_pais_am	Bandeira: Armênia	tecidos	3.2 x 5 x 0.3
+tec_pais_ao	Bandeira: Angola	tecidos	3.2 x 5 x 0.3
+tec_pais_aq	Bandeira: Antártida	tecidos	3.2 x 5 x 0.3
+tec_pais_ar	Bandeira: Argentina	tecidos	3.2 x 5 x 0.3
+tec_pais_as	Bandeira: Samoa Americana	tecidos	3.2 x 5 x 0.3
+tec_pais_at	Bandeira: Áustria	tecidos	3.2 x 5 x 0.3
+tec_pais_au	Bandeira: Austrália	tecidos	3.2 x 5 x 0.3
+tec_pais_aw	Bandeira: Aruba	tecidos	3.2 x 5 x 0.3
+tec_pais_ax	Bandeira: Ilhas Aland	tecidos	3.2 x 5 x 0.3
+tec_pais_az	Bandeira: Azerbaijão	tecidos	3.2 x 5 x 0.3
+tec_pais_ba	Bandeira: Bósnia e Herzegovina	tecidos	3.2 x 5 x 0.3
+tec_pais_bb	Bandeira: Barbados	tecidos	3.2 x 5 x 0.3
+tec_pais_bd	Bandeira: Bangladesh	tecidos	3.2 x 5 x 0.3
+tec_pais_be	Bandeira: Bélgica	tecidos	3.2 x 5 x 0.3
+tec_pais_bf	Bandeira: Burquina Faso	tecidos	3.2 x 5 x 0.3
+tec_pais_bg	Bandeira: Bulgária	tecidos	3.2 x 5 x 0.3
+tec_pais_bh	Bandeira: Barein	tecidos	3.2 x 5 x 0.3
+tec_pais_bi	Bandeira: Burundi	tecidos	3.2 x 5 x 0.3
+tec_pais_bj	Bandeira: Benin	tecidos	3.2 x 5 x 0.3
+tec_pais_bm	Bandeira: Bermudas	tecidos	3.2 x 5 x 0.3
+tec_pais_bn	Bandeira: Brunei	tecidos	3.2 x 5 x 0.3
+tec_pais_bo	Bandeira: Bolívia	tecidos	3.2 x 5 x 0.3
+tec_pais_br	Bandeira: Brasil	tecidos	3.2 x 5 x 0.3
+tec_pais_bs	Bandeira: Bahamas	tecidos	3.2 x 5 x 0.3
+tec_pais_bt	Bandeira: Butão	tecidos	3.2 x 5 x 0.3
+tec_pais_bw	Bandeira: Botsuana	tecidos	3.2 x 5 x 0.3
+tec_pais_by	Bandeira: Bielorrússia	tecidos	3.2 x 5 x 0.3
+tec_pais_bz	Bandeira: Belize	tecidos	3.2 x 5 x 0.3
+tec_pais_ca	Bandeira: Canadá	tecidos	3.2 x 5 x 0.3
+tec_pais_cc	Bandeira: Ilhas Cocos (Keeling)	tecidos	3.2 x 5 x 0.3
+tec_pais_cd	Bandeira: República Democrática do Congo	tecidos	3.2 x 5 x 0.3
+tec_pais_cf	Bandeira: República Centro-Africana	tecidos	3.2 x 5 x 0.3
+tec_pais_cg	Bandeira: República do Congo	tecidos	3.2 x 5 x 0.3
+tec_pais_ch	Bandeira: Suíça	tecidos	3.2 x 5 x 0.3
+tec_pais_ci	Bandeira: Costa do Marfim	tecidos	3.2 x 5 x 0.3
+tec_pais_ck	Bandeira: Ilhas Cook	tecidos	3.2 x 5 x 0.3
+tec_pais_cl	Bandeira: Chile	tecidos	3.2 x 5 x 0.3
+tec_pais_cm	Bandeira: Camarões	tecidos	3.2 x 5 x 0.3
+tec_pais_cn	Bandeira: China	tecidos	3.2 x 5 x 0.3
+tec_pais_co	Bandeira: Colômbia	tecidos	3.2 x 5 x 0.3
+tec_pais_cr	Bandeira: Costa Rica	tecidos	3.2 x 5 x 0.3
+tec_pais_cu	Bandeira: Cuba	tecidos	3.2 x 5 x 0.3
+tec_pais_cv	Bandeira: Cabo Verde	tecidos	3.2 x 5 x 0.3
+tec_pais_cw	Bandeira: Curaçao	tecidos	3.2 x 5 x 0.3
+tec_pais_cx	Bandeira: Ilha Christmas	tecidos	3.2 x 5 x 0.3
+tec_pais_cy	Bandeira: Chipre	tecidos	3.2 x 5 x 0.3
+tec_pais_cz	Bandeira: Tchéquia	tecidos	3.2 x 5 x 0.3
+tec_pais_de	Bandeira: Alemanha	tecidos	3.2 x 5 x 0.3
+tec_pais_dj	Bandeira: Djibuti	tecidos	3.2 x 5 x 0.3
+tec_pais_dk	Bandeira: Dinamarca	tecidos	3.2 x 5 x 0.3
+tec_pais_dm	Bandeira: Dominica	tecidos	3.2 x 5 x 0.3
+tec_pais_do	Bandeira: República Dominicana	tecidos	3.2 x 5 x 0.3
+tec_pais_dz	Bandeira: Argélia	tecidos	3.2 x 5 x 0.3
+tec_pais_ec	Bandeira: Equador	tecidos	3.2 x 5 x 0.3
+tec_pais_ee	Bandeira: Estônia	tecidos	3.2 x 5 x 0.3
+tec_pais_eg	Bandeira: Egito	tecidos	3.2 x 5 x 0.3
+tec_pais_eh	Bandeira: Saara Ocidental	tecidos	3.2 x 5 x 0.3
+tec_pais_er	Bandeira: Eritreia	tecidos	3.2 x 5 x 0.3
+tec_pais_es	Bandeira: Espanha	tecidos	3.2 x 5 x 0.3
+tec_pais_et	Bandeira: Etiópia	tecidos	3.2 x 5 x 0.3
+tec_pais_eu	Bandeira: União Europeia	tecidos	3.2 x 5 x 0.3
+tec_pais_fi	Bandeira: Finlândia	tecidos	3.2 x 5 x 0.3
+tec_pais_fj	Bandeira: Fiji	tecidos	3.2 x 5 x 0.3
+tec_pais_fk	Bandeira: Ilhas Malvinas	tecidos	3.2 x 5 x 0.3
+tec_pais_fm	Bandeira: Micronésia	tecidos	3.2 x 5 x 0.3
+tec_pais_fo	Bandeira: Ilhas Faroé	tecidos	3.2 x 5 x 0.3
+tec_pais_fr	Bandeira: França	tecidos	3.2 x 5 x 0.3
+tec_pais_ga	Bandeira: Gabão	tecidos	3.2 x 5 x 0.3
+tec_pais_gb	Bandeira: Reino Unido	tecidos	3.2 x 5 x 0.3
+tec_pais_gb_eng	Bandeira: Inglaterra	tecidos	3.2 x 5 x 0.3
+tec_pais_gb_nir	Bandeira: Irlanda do Norte	tecidos	3.2 x 5 x 0.3
+tec_pais_gb_sct	Bandeira: Escócia	tecidos	3.2 x 5 x 0.3
+tec_pais_gb_wls	Bandeira: País de Gales	tecidos	3.2 x 5 x 0.3
+tec_pais_gd	Bandeira: Granada	tecidos	3.2 x 5 x 0.3
+tec_pais_ge	Bandeira: Geórgia	tecidos	3.2 x 5 x 0.3
+tec_pais_gg	Bandeira: Guernsey	tecidos	3.2 x 5 x 0.3
+tec_pais_gh	Bandeira: Gana	tecidos	3.2 x 5 x 0.3
+tec_pais_gi	Bandeira: Gibraltar	tecidos	3.2 x 5 x 0.3
+tec_pais_gl	Bandeira: Groenlândia	tecidos	3.2 x 5 x 0.3
+tec_pais_gm	Bandeira: Gâmbia	tecidos	3.2 x 5 x 0.3
+tec_pais_gn	Bandeira: Guiné	tecidos	3.2 x 5 x 0.3
+tec_pais_gq	Bandeira: Guiné Equatorial	tecidos	3.2 x 5 x 0.3
+tec_pais_gr	Bandeira: Grécia	tecidos	3.2 x 5 x 0.3
+tec_pais_gs	Bandeira: Ilhas Geórgia do Sul e Sandwich do Sul	tecidos	3.2 x 5 x 0.3
+tec_pais_gt	Bandeira: Guatemala	tecidos	3.2 x 5 x 0.3
+tec_pais_gu	Bandeira: Guam	tecidos	3.2 x 5 x 0.3
+tec_pais_gw	Bandeira: Guiné-Bissau	tecidos	3.2 x 5 x 0.3
+tec_pais_gy	Bandeira: Guiana	tecidos	3.2 x 5 x 0.3
+tec_pais_hk	Bandeira: Hong Kong	tecidos	3.2 x 5 x 0.3
+tec_pais_hn	Bandeira: Honduras	tecidos	3.2 x 5 x 0.3
+tec_pais_hr	Bandeira: Croácia	tecidos	3.2 x 5 x 0.3
+tec_pais_ht	Bandeira: Haiti	tecidos	3.2 x 5 x 0.3
+tec_pais_hu	Bandeira: Hungria	tecidos	3.2 x 5 x 0.3
+tec_pais_id	Bandeira: Indonésia	tecidos	3.2 x 5 x 0.3
+tec_pais_ie	Bandeira: Irlanda	tecidos	3.2 x 5 x 0.3
+tec_pais_il	Bandeira: Israel	tecidos	3.2 x 5 x 0.3
+tec_pais_im	Bandeira: Ilha de Man	tecidos	3.2 x 5 x 0.3
+tec_pais_in	Bandeira: Índia	tecidos	3.2 x 5 x 0.3
+tec_pais_iq	Bandeira: Iraque	tecidos	3.2 x 5 x 0.3
+tec_pais_ir	Bandeira: Irã	tecidos	3.2 x 5 x 0.3
+tec_pais_is	Bandeira: Islândia	tecidos	3.2 x 5 x 0.3
+tec_pais_it	Bandeira: Itália	tecidos	3.2 x 5 x 0.3
+tec_pais_je	Bandeira: Jersey	tecidos	3.2 x 5 x 0.3
+tec_pais_jm	Bandeira: Jamaica	tecidos	3.2 x 5 x 0.3
+tec_pais_jo	Bandeira: Jordânia	tecidos	3.2 x 5 x 0.3
+tec_pais_jp	Bandeira: Japão	tecidos	3.2 x 5 x 0.3
+tec_pais_ke	Bandeira: Quênia	tecidos	3.2 x 5 x 0.3
+tec_pais_kg	Bandeira: Quirguistão	tecidos	3.2 x 5 x 0.3
+tec_pais_kh	Bandeira: Camboja	tecidos	3.2 x 5 x 0.3
+tec_pais_ki	Bandeira: Quiribati	tecidos	3.2 x 5 x 0.3
+tec_pais_km	Bandeira: Comores	tecidos	3.2 x 5 x 0.3
+tec_pais_kn	Bandeira: São Cristóvão e Névis	tecidos	3.2 x 5 x 0.3
+tec_pais_kp	Bandeira: Coreia do Norte	tecidos	3.2 x 5 x 0.3
+tec_pais_kr	Bandeira: Coreia do Sul	tecidos	3.2 x 5 x 0.3
+tec_pais_kw	Bandeira: Kuwait	tecidos	3.2 x 5 x 0.3
+tec_pais_ky	Bandeira: Ilhas Cayman	tecidos	3.2 x 5 x 0.3
+tec_pais_kz	Bandeira: Cazaquistão	tecidos	3.2 x 5 x 0.3
+tec_pais_la	Bandeira: Laos	tecidos	3.2 x 5 x 0.3
+tec_pais_lb	Bandeira: Líbano	tecidos	3.2 x 5 x 0.3
+tec_pais_lc	Bandeira: Santa Lúcia	tecidos	3.2 x 5 x 0.3
+tec_pais_li	Bandeira: Liechtenstein	tecidos	3.2 x 5 x 0.3
+tec_pais_lk	Bandeira: Sri Lanka	tecidos	3.2 x 5 x 0.3
+tec_pais_lr	Bandeira: Libéria	tecidos	3.2 x 5 x 0.3
+tec_pais_ls	Bandeira: Lesoto	tecidos	3.2 x 5 x 0.3
+tec_pais_lt	Bandeira: Lituânia	tecidos	3.2 x 5 x 0.3
+tec_pais_lu	Bandeira: Luxemburgo	tecidos	3.2 x 5 x 0.3
+tec_pais_lv	Bandeira: Letônia	tecidos	3.2 x 5 x 0.3
+tec_pais_ly	Bandeira: Líbia	tecidos	3.2 x 5 x 0.3
+tec_pais_ma	Bandeira: Marrocos	tecidos	3.2 x 5 x 0.3
+tec_pais_mc	Bandeira: Mônaco	tecidos	3.2 x 5 x 0.3
+tec_pais_md	Bandeira: Moldávia	tecidos	3.2 x 5 x 0.3
+tec_pais_me	Bandeira: Montenegro	tecidos	3.2 x 5 x 0.3
+tec_pais_mg	Bandeira: Madagascar	tecidos	3.2 x 5 x 0.3
+tec_pais_mh	Bandeira: Ilhas Marshall	tecidos	3.2 x 5 x 0.3
+tec_pais_mk	Bandeira: Macedônia do Norte	tecidos	3.2 x 5 x 0.3
+tec_pais_ml	Bandeira: Mali	tecidos	3.2 x 5 x 0.3
+tec_pais_mm	Bandeira: Mianmar	tecidos	3.2 x 5 x 0.3
+tec_pais_mn	Bandeira: Mongólia	tecidos	3.2 x 5 x 0.3
+tec_pais_mo	Bandeira: Macau	tecidos	3.2 x 5 x 0.3
+tec_pais_mp	Bandeira: Ilhas Marianas do Norte	tecidos	3.2 x 5 x 0.3
+tec_pais_mq	Bandeira: Martinica	tecidos	3.2 x 5 x 0.3
+tec_pais_mr	Bandeira: Mauritânia	tecidos	3.2 x 5 x 0.3
+tec_pais_ms	Bandeira: Montserrat	tecidos	3.2 x 5 x 0.3
+tec_pais_mt	Bandeira: Malta	tecidos	3.2 x 5 x 0.3
+tec_pais_mu	Bandeira: Maurício	tecidos	3.2 x 5 x 0.3
+tec_pais_mv	Bandeira: Maldivas	tecidos	3.2 x 5 x 0.3
+tec_pais_mw	Bandeira: Malaui	tecidos	3.2 x 5 x 0.3
+tec_pais_mx	Bandeira: México	tecidos	3.2 x 5 x 0.3
+tec_pais_my	Bandeira: Malásia	tecidos	3.2 x 5 x 0.3
+tec_pais_mz	Bandeira: Moçambique	tecidos	3.2 x 5 x 0.3
+tec_pais_na	Bandeira: Namíbia	tecidos	3.2 x 5 x 0.3
+tec_pais_nc	Bandeira: Nova Caledônia	tecidos	3.2 x 5 x 0.3
+tec_pais_ne	Bandeira: Níger	tecidos	3.2 x 5 x 0.3
+tec_pais_nf	Bandeira: Ilha Norfolk	tecidos	3.2 x 5 x 0.3
+tec_pais_ng	Bandeira: Nigéria	tecidos	3.2 x 5 x 0.3
+tec_pais_ni	Bandeira: Nicarágua	tecidos	3.2 x 5 x 0.3
+tec_pais_nl	Bandeira: Países Baixos	tecidos	3.2 x 5 x 0.3
+tec_pais_no	Bandeira: Noruega	tecidos	3.2 x 5 x 0.3
+tec_pais_np	Bandeira: Nepal	tecidos	2.62 x 5 x 0.3
+tec_pais_nr	Bandeira: Nauru	tecidos	3.2 x 5 x 0.3
+tec_pais_nu	Bandeira: Niue	tecidos	3.2 x 5 x 0.3
+tec_pais_nz	Bandeira: Nova Zelândia	tecidos	3.2 x 5 x 0.3
+tec_pais_om	Bandeira: Omã	tecidos	3.2 x 5 x 0.3
+tec_pais_pa	Bandeira: Panamá	tecidos	3.2 x 5 x 0.3
+tec_pais_pe	Bandeira: Peru	tecidos	3.2 x 5 x 0.3
+tec_pais_pf	Bandeira: Polinésia Francesa	tecidos	3.2 x 5 x 0.3
+tec_pais_pg	Bandeira: Papua-Nova Guiné	tecidos	3.2 x 5 x 0.3
+tec_pais_ph	Bandeira: Filipinas	tecidos	3.2 x 5 x 0.3
+tec_pais_pk	Bandeira: Paquistão	tecidos	3.2 x 5 x 0.3
+tec_pais_pl	Bandeira: Polônia	tecidos	3.2 x 5 x 0.3
+tec_pais_pn	Bandeira: Ilhas Pitcairn	tecidos	3.2 x 5 x 0.3
+tec_pais_pr	Bandeira: Porto Rico	tecidos	3.2 x 5 x 0.3
+tec_pais_ps	Bandeira: Palestina	tecidos	3.2 x 5 x 0.3
+tec_pais_pt	Bandeira: Portugal	tecidos	3.2 x 5 x 0.3
+tec_pais_pw	Bandeira: Palau	tecidos	3.2 x 5 x 0.3
+tec_pais_py	Bandeira: Paraguai	tecidos	3.2 x 5 x 0.3
+tec_pais_qa	Bandeira: Catar	tecidos	3.2 x 5 x 0.3
+tec_pais_ro	Bandeira: Romênia	tecidos	3.2 x 5 x 0.3
+tec_pais_rs	Bandeira: Sérvia	tecidos	3.2 x 5 x 0.3
+tec_pais_ru	Bandeira: Rússia	tecidos	3.2 x 5 x 0.3
+tec_pais_rw	Bandeira: Ruanda	tecidos	3.2 x 5 x 0.3
+tec_pais_sa	Bandeira: Arábia Saudita	tecidos	3.2 x 5 x 0.3
+tec_pais_sb	Bandeira: Ilhas Salomão	tecidos	3.2 x 5 x 0.3
+tec_pais_sc	Bandeira: Seicheles	tecidos	3.2 x 5 x 0.3
+tec_pais_sd	Bandeira: Sudão	tecidos	3.2 x 5 x 0.3
+tec_pais_se	Bandeira: Suécia	tecidos	3.2 x 5 x 0.3
+tec_pais_sg	Bandeira: Singapura	tecidos	3.2 x 5 x 0.3
+tec_pais_sh	Bandeira: Santa Helena	tecidos	3.2 x 5 x 0.3
+tec_pais_si	Bandeira: Eslovênia	tecidos	3.2 x 5 x 0.3
+tec_pais_sk	Bandeira: Eslováquia	tecidos	3.2 x 5 x 0.3
+tec_pais_sl	Bandeira: Serra Leoa	tecidos	3.2 x 5 x 0.3
+tec_pais_sm	Bandeira: San Marino	tecidos	3.2 x 5 x 0.3
+tec_pais_sn	Bandeira: Senegal	tecidos	3.2 x 5 x 0.3
+tec_pais_so	Bandeira: Somália	tecidos	3.2 x 5 x 0.3
+tec_pais_sr	Bandeira: Suriname	tecidos	3.2 x 5 x 0.3
+tec_pais_ss	Bandeira: Sudão do Sul	tecidos	3.2 x 5 x 0.3
+tec_pais_st	Bandeira: São Tomé e Príncipe	tecidos	3.2 x 5 x 0.3
+tec_pais_sv	Bandeira: El Salvador	tecidos	3.2 x 5 x 0.3
+tec_pais_sx	Bandeira: Sint Maarten	tecidos	3.2 x 5 x 0.3
+tec_pais_sy	Bandeira: Síria	tecidos	3.2 x 5 x 0.3
+tec_pais_sz	Bandeira: Essuatíni	tecidos	3.2 x 5 x 0.3
+tec_pais_tc	Bandeira: Ilhas Turcas e Caicos	tecidos	3.2 x 5 x 0.3
+tec_pais_td	Bandeira: Chade	tecidos	3.2 x 5 x 0.3
+tec_pais_tf	Bandeira: Territórios Franceses do Sul	tecidos	3.2 x 5 x 0.3
+tec_pais_tg	Bandeira: Togo	tecidos	3.2 x 5 x 0.3
+tec_pais_th	Bandeira: Tailândia	tecidos	3.2 x 5 x 0.3
+tec_pais_tj	Bandeira: Tadjiquistão	tecidos	3.2 x 5 x 0.3
+tec_pais_tk	Bandeira: Tokelau	tecidos	3.2 x 5 x 0.3
+tec_pais_tl	Bandeira: Timor-Leste	tecidos	3.2 x 5 x 0.3
+tec_pais_tm	Bandeira: Turcomenistão	tecidos	3.2 x 5 x 0.3
+tec_pais_tn	Bandeira: Tunísia	tecidos	3.2 x 5 x 0.3
+tec_pais_to	Bandeira: Tonga	tecidos	3.2 x 5 x 0.3
+tec_pais_tr	Bandeira: Turquia	tecidos	3.2 x 5 x 0.3
+tec_pais_tt	Bandeira: Trinidad e Tobago	tecidos	3.2 x 5 x 0.3
+tec_pais_tv	Bandeira: Tuvalu	tecidos	3.2 x 5 x 0.3
+tec_pais_tw	Bandeira: Taiwan	tecidos	3.2 x 5 x 0.3
+tec_pais_tz	Bandeira: Tanzânia	tecidos	3.2 x 5 x 0.3
+tec_pais_ua	Bandeira: Ucrânia	tecidos	3.2 x 5 x 0.3
+tec_pais_ug	Bandeira: Uganda	tecidos	3.2 x 5 x 0.3
+tec_pais_un	Bandeira: Nações Unidas	tecidos	3.2 x 5 x 0.3
+tec_pais_us	Bandeira: Estados Unidos	tecidos	3.2 x 5 x 0.3
+tec_pais_uy	Bandeira: Uruguai	tecidos	3.2 x 5 x 0.3
+tec_pais_uz	Bandeira: Uzbequistão	tecidos	3.2 x 5 x 0.3
+tec_pais_va	Bandeira: Cidade do Vaticano	tecidos	3.2 x 5 x 0.3
+tec_pais_vc	Bandeira: São Vicente e Granadinas	tecidos	3.2 x 5 x 0.3
+tec_pais_ve	Bandeira: Venezuela	tecidos	3.2 x 5 x 0.3
+tec_pais_vg	Bandeira: Ilhas Virgens Britânicas	tecidos	3.2 x 5 x 0.3
+tec_pais_vi	Bandeira: Ilhas Virgens Americanas	tecidos	3.2 x 5 x 0.3
+tec_pais_vn	Bandeira: Vietnã	tecidos	3.2 x 5 x 0.3
+tec_pais_vu	Bandeira: Vanuatu	tecidos	3.2 x 5 x 0.3
+tec_pais_ws	Bandeira: Samoa	tecidos	3.2 x 5 x 0.3
+tec_pais_xk	Bandeira: Kosovo	tecidos	3.2 x 5 x 0.3
+tec_pais_ye	Bandeira: Iêmen	tecidos	3.2 x 5 x 0.3
+tec_pais_za	Bandeira: África do Sul	tecidos	3.2 x 5 x 0.3
+tec_pais_zm	Bandeira: Zâmbia	tecidos	3.2 x 5 x 0.3
+tec_pais_zw	Bandeira: Zimbábue	tecidos	3.2 x 5 x 0.3
+tec_pais_jeito_parede	Bandeira do país na parede	tecidos	1.76 x 1.24 x 0.12
+tec_pais_jeito_pendurada	Bandeira do país pendurada	tecidos	1.56 x 2.12 x 0.12
+tec_pais_jeito_salao	Bandeira do país no salão	tecidos	2.6 x 2.4 x 0.3
+tec_pais_jeito_mesa	Bandeirinha do país para mesa	tecidos	0.48 x 0.38 x 0.3

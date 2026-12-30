@@ -1,7 +1,7 @@
 # masmorra
 Uma masmorra no subsolo, com a descida; pode sair do porão de uma construção
 - tamanho (Tamanho): "curto", "medio", "grande", "enorme" (Muito grande)
-- tema (Tema): "pedra" (Somente pedra), "congelada", "plantas" (Tomada pelas plantas), "lava", "infernal", "cristal", "estelar" (Entre mundos), "ossos" (Ossário), "fungos", "alagada", "deserto" (Enterrada na areia), "sagrada", "aranhas" (Ninho de aranhas), "ana" (Dos anões), "doce" (Casa de doces). De que é feita e o que mora lá
+- tema (Tema): "pedra" (Somente pedra), "congelada", "plantas" (Tomada pelas plantas), "lava", "infernal", "cristal", "estelar" (Entre mundos), "ossos" (Ossário), "fungos", "alagada", "deserto" (Enterrada na areia), "sagrada", "aranhas" (Ninho de aranhas), "ana" (Dos anões), "doce" (Casa de doces), "metro_fechado" (Metrô abandonado), "esgoto_moderno" (Esgoto e galerias), "bunker" (Bunker militar), "laboratorio_secreto" (Laboratório secreto), "garagem" (Garagens e porões de serviço), "cidade_de_baixo" (Cidade de baixo). De que é feita e o que mora lá
 - fundo (Profundidade): de 5 a 24. Metros do chão da superfície até o piso dela
 - chegada (Entrada): "escada" (Escadaria com portal), "caverna" (Boca de caverna), "casa" (Casa com porão), "ruina" (Templo, cripta ou torre). Acesso a partir da superfície
 - conteudo (Conteúdo): "Automático pelo tamanho" (o normal), "masmorra" (Somente masmorra), "misto" (Masmorra e cavernas), "tudo" (Masmorra, cavernas e construções), "caverna" (Principalmente cavernas), "vila" (Vila subterrânea). Inclui cavernas na masmorra

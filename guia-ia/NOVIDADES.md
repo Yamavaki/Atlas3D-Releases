@@ -2,6 +2,23 @@
 
 Para a IA saber o que há de novo. A mais recente vem primeiro.
 
+## 0.1.17
+
+- Cidades modernas e cyberpunk: torres, lojas, aeroporto, shopping, ruas com sentido, pontes e bairros por classe, em 12 estilos.
+- Entre nos lugares: andares de torre, fábricas com linha de produção, metrôs, subterrâneos, academias e aviões.
+- Mais de 180 carros, ambulâncias, viaturas e helicópteros para dirigir, com sirene, farol, pintura e adesivos.
+- D&D no Automático: as 12 classes do nível 1 ao 20, magias no mapa, reações, monstros e ações lendárias.
+- D&D: monte a automação de um item com quatro perguntas, sem código.
+- Automático: uma pergunta por vez na tela de cada pessoa, com o token aceso no mapa. Vale para Nauren e D&D.
+- Zepelins que voam e pousam, bonde a vapor, trenós, carro de guerra e elefante com palanquim.
+- Doze obras colossais, como cassino, teatro e escola de magia, e castelos orientais em torre.
+- Obras colossais em ruínas, em níveis no terreno e ligadas por passadiços.
+- Quadras fechadas de cidade grande e lugares de combate em dois andares, prontos para começar.
+- Placas, telões e outdoors com a sua imagem, e bandeiras de 242 países e territórios.
+- O jogador escolhe a altura do próprio voo.
+- Novo em objetos: trilho_bonde, ponte_elevado, mod_poste, mod_arandela, cyb_arandela, cyb_poste, mod_poste_fios, mod_semaforo, mod_semaforo_esq, mod_hidrante, mod_lixeira, mod_banco, mod_balizador, mod_sacos, mod_maquina_venda, mod_ar, mod_faixa_pedestre, mod_linha_rua, mod_meio_fio, mod_toldo, mod_antena, mod_heliponto, mod_letreiro_pe_1, mod_letreiro_1, mod_letreiro_pe_2, mod_letreiro_2, mod_letreiro_pe_3, mod_letreiro_3, mod_letreiro_pe_4, mod_letreiro_4, mod_letreiro_pe_5, mod_letreiro_5, mod_letreiro_pe_6, mod_letreiro_6, mod_letreiro_pe_7, mod_letreiro_7, mod_letreiro_pe_8, mod_letreiro_8, cyb_telao_1, cyb_painel_1, cyb_telao_2, cyb_painel_2, cyb_telao_3, cyb_painel_3, cyb_telao_4, cyb_painel_4, cyb_aro, cyb_carpa, cyb_fita, mod_loja_gondola, mod_loja_parede, mod_loja_geladeira, mod_loja_balcao, mod_loja_cafe, mod_loja_freezer, mod_loja_revistas, mod_bancada, mod_banqueta, mod_cestos, mod_luz_teto e mais 1056.
+- Novo em opções dos geradores: mapa: obra = Parlamento e praça, mapa: obra = Cassino e jardins, mapa: obra = Teatro e praça, mapa: obra = Casa de leilões, mapa: obra = Grande hotel, mapa: obra = Catedral e claustro, mapa: obra = Grande biblioteca, mapa: obra = Tribunal e praça, mapa: tema = Cidade moderna, mapa: tema = Seul, mapa: tema = Tóquio, mapa: tema = Xangai e Chongqing, mapa: tema = São Paulo, mapa: tema = Rio de Janeiro, mapa: tema = Las Vegas, mapa: tema = Miami, mapa: tema = Metrópole de neon, mapa: tema = Bairro das corporações, mapa: tema = Cidade das chaminés, mapa: tema = Cidade de sucata, mapa: cidade.alturas, mapa: cidade.alturas = Do bairro, mapa: cidade.alturas = Plano, mapa: cidade.alturas = Algum desnível, mapa: cidade.alturas = Vertical, mapa: cidade.alturas = Sorteado, mapa: cidade.tracado = Quadras fechadas, mapa: cidade.praca = Mercado com mezanino, mapa: cidade.praca = Taverna ao ar livre, mapa: cidade.niveis, mapa: cidade.telhados, mapa: tema_masmorra = Metrô abandonado, mapa: tema_masmorra = Esgoto e galerias, mapa: tema_masmorra = Bunker militar, mapa: tema_masmorra = Laboratório secreto, mapa: tema_masmorra = Garagens e porões de serviço, mapa: tema_masmorra = Cidade de baixo, casa: tipo = Parlamento, casa: tipo = Cassino, casa: tipo = Hotel e galeria, casa: tema = Cidade moderna, casa: tema = Seul, casa: tema = Tóquio, casa: tema = Xangai e Chongqing, casa: tema = São Paulo, casa: tema = Rio de Janeiro, casa: tema = Las Vegas, casa: tema = Miami, casa: tema = Metrópole de neon, casa: tema = Bairro das corporações, casa: tema = Cidade das chaminés, casa: tema = Cidade de sucata, casa: forma = Castelo em torre (oriental), comodo: tipo = Loja de conveniência, comodo: tipo = Supermercado, comodo: tipo = Corredores do atacado, comodo: tipo = Café, comodo: tipo = Padaria, comodo: tipo = Forno e massas, comodo: tipo = Lanchonete e mais 318.
+
 ## 0.1.16
 
 - Montar a cavalo: o animal é um token em 3D, com sela, e leva o cavaleiro no mapa e no combate.
