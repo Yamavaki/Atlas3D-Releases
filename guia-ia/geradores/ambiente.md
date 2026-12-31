@@ -1,9 +1,21 @@
 # ambiente
 A luz e o céu: hora do dia, sol, névoa e cores
-- pronto (Pronto): "dia", "manha", "entardecer", "noite", "neblina", "nublado", "taverna" (Interior quente (taverna)), "masmorra" (Masmorra (escuro)), "caverna", "submerso" (Fundo do mar), "gelada" (Dungeon gelada), "selvagem" (Dungeon verde), "abrasada" (Dungeon quente), "infernal" (Dungeon infernal), "cristalina" (Dungeon de cristal), "astral" (Entre mundos), "funebre" (Cripta esverdeada), "submersa" (Dungeon alagada), "santa" (Templo dourado). Parte deste; o que vier junto vale por cima
+- pronto (Pronto): "dia", "manha", "entardecer", "noite", "neblina", "nublado", "taverna" (Interior quente (taverna)), "masmorra" (Masmorra (escuro)), "caverna", "submerso" (Fundo do mar), "gelada" (Dungeon gelada), "selvagem" (Dungeon verde), "abrasada" (Dungeon quente), "infernal" (Dungeon infernal), "cristalina" (Dungeon de cristal), "astral" (Entre mundos), "funebre" (Cripta esverdeada), "submersa" (Dungeon alagada), "santa" (Templo dourado), "espaco", "nebulosa", "orbita" (Em órbita de um planeta), "espaco_profundo" (Espaço profundo). Parte deste; o que vier junto vale por cima
 - sol_altura (sol altura): de 0 a 90
 - sol_direcao (sol direcao): de 0 a 360
 - sol_forca (sol forca): de 0 a 4
+- estrelas (estrelas): de 0 a 1
+- nebulosa (nebulosa): de 0 a 1
+- planeta_tam (planeta tam): de 2 a 130
+- planeta_altura (planeta altura): de -90 a 90
+- planeta_direcao (planeta direcao): de 0 a 360
+- espaco_semente (espaco semente): de 1 a 9999
+- planeta_nuvens (planeta nuvens): de 0 a 1
+- planeta_ar (planeta ar): de 0 a 1
+- planeta_luz (planeta luz): de 0 a 1
+- planeta_inclinacao (planeta inclinacao): de -90 a 90
+- planeta_luas (planeta luas): de 0 a 3
+- planeta_semente (planeta semente): de 1 a 9999
 - luz_ceu_forca (luz ceu forca): de 0 a 2
 - nevoa (nevoa): de 0 a 1
 - nevoa_inicio (nevoa inicio): de -100 a 300
@@ -20,5 +32,14 @@ A luz e o céu: hora do dia, sol, névoa e cores
 - ceu_topo (ceu topo): #rrggbb
 - ceu_horizonte (ceu horizonte): #rrggbb
 - nevoa_cor (nevoa cor): #rrggbb
+- nebulosa_cor (nebulosa cor): #rrggbb
+- nebulosa_cor2 (nebulosa cor2): #rrggbb
+- planeta_cor (planeta cor): #rrggbb
+- planeta_cor2 (planeta cor2): #rrggbb
+- planeta_nuvens_cor (planeta nuvens cor): #rrggbb
+- planeta_ar_cor (planeta ar cor): #rrggbb
+- planeta_aneis_cor (planeta aneis cor): #rrggbb
+- ceu_tipo (Céu): "" (Atmosfera), "espaco"
+- planeta (Planeta no céu do espaço): "" (Nenhum), "rochoso", "gasoso", "oceano" (Oceanos), "gelo" (Gelado), "lava" (De lava)
 
 Vão em `opcoes`, no `gerar`. O valor entre aspas é o que se escreve; entre parênteses, o nome na tela. O que faltar é sorteado ou fica no normal.

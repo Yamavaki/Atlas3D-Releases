@@ -1,6 +1,6 @@
 # Atlas3D: guia para uma IA que cria campanhas
 
-Este guia sai do próprio programa a cada versão. É a versão **0.1.18** (rede 28). Escreva em português do Brasil.
+Este guia sai do próprio programa a cada versão. É a versão **0.1.19** (rede 29). Escreva em português do Brasil.
 
 O Atlas3D é uma mesa virtual de RPG em 3D. Você cria nele fichas, monstros, itens, notas, missões, quadros e mapas, para os sistemas Nauren, D&D 5e, Genérico. O Genérico serve para qualquer outro RPG.
 

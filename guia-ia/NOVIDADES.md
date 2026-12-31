@@ -2,6 +2,20 @@
 
 Para a IA saber o que há de novo. A mais recente vem primeiro.
 
+## 0.1.19
+
+- Trens: 4 locomotivas, 16 vagões com interior e metrô, com trilhos no chão ou elevados e curvas que o trem faz.
+- Passagem de um vagão ao outro pelas portas das pontas, sem descer do trem.
+- Naves e estações espaciais com conveses, cabine, móveis e rampa. Voam, pousam e saem do sorteio na tela Gerar.
+- Mapa de espaço, com estrelas, nebulosas e asteroides.
+- Planeta do fundo editável na ferramenta Luz: cores, nuvens, atmosfera, anéis, luas e "Sortear planeta".
+- Aviões com interior: jatos, comerciais, cargueiros e militares, com cabine de pilotos e rampa.
+- Salto de paraquedas dos aviões.
+- Hangares de naves e aviões, soltos, no aeroporto e nas cidades.
+- Corrigido: sair de uma mesa e abrir outro mapa podia fechar o jogo.
+- Novo em objetos: ferrovia, ferrovia_madeira, ferrovia_aco, ferrovia_concreto, mod_fila_aviao_2, mod_fila_aviao_3, mod_fila_aviao_4, mod_poltrona_executiva, mod_suite_primeira, mod_poltrona_jato, mod_sofa_jato, mod_mesa_jato, mod_poltrona_piloto, mod_banco_tropa, mod_copa_aviao, mod_armario_aviao, mod_carrinho_bordo, mod_lavabo_aviao, mod_conteiner_aereo, mod_palete_rede, mod_cabide_paraquedas, mod_console_operador, mod_paraquedas_aberto, mod_hg_folha, mod_hg_folha_escura, mod_hg_trelica, mod_hg_alvo, mod_hg_alvo_neon, mod_hg_escada, mod_hg_gerador, mod_hg_ferramentas, mod_hg_motor, mod_hg_braco, asteroide_1, asteroide_2, asteroide_3, asteroide_4, asteroide_5, asteroide_6, asteroide_ferro, asteroide_gelo, mod_trem_banco, mod_trem_banco_veludo, mod_trem_mesa_jantar, mod_trem_bar, mod_trem_garrafeira, mod_trem_beliche, mod_trem_fogareiro, mod_trem_correio, mod_trem_cofre, mod_trem_porta_malas, mod_trem_lavatorio, mod_trem_fornalha, mod_trem_maquinista, mod_trem_banco_cela, mod_trem_dinamite, mod_trem_lustre, mod_trem_baia, mod_trem_escrivaninha, mod_metro_banco_longo e mais 3.
+- Novo em opções dos geradores: comodo: tipo = Ponte de comando, comodo: tipo = Porão de carga, comodo: tipo = Hangar, comodo: tipo = Eclusa de saída, comodo: tipo = Alojamento da tripulação, comodo: tipo = Camarote do comando, comodo: tipo = Sala de convívio, comodo: tipo = Casa de máquinas, comodo: tipo = Núcleo do reator, comodo: tipo = Compartimento de carga, comodo: tipo = Horta de bordo, comodo: tipo = Sensores e comunicação, comodo: tipo = Criogenia, comodo: tipo = Cápsulas de fuga, comodo: tipo = Controle de tiro, comodo: tipo = Praça central, comodo: tipo = Antessala da doca, barco: modelo = Jato leve, barco: modelo = Jato executivo, barco: modelo = Jato intercontinental, barco: modelo = Turboélice regional, barco: modelo = Avião comercial, barco: modelo = Avião de dois corredores, barco: modelo = Avião de dois andares, barco: modelo = Avião cargueiro, barco: modelo = Cargueiro gigante, barco: modelo = Transporte tático, barco: modelo = Transporte pesado, barco: modelo = Comando aéreo, ambiente: pronto = Espaço, ambiente: pronto = Nebulosa, ambiente: pronto = Em órbita de um planeta, ambiente: pronto = Espaço profundo, ambiente: estrelas, ambiente: nebulosa, ambiente: planeta_tam, ambiente: planeta_altura, ambiente: planeta_direcao, ambiente: espaco_semente, ambiente: planeta_nuvens, ambiente: planeta_ar, ambiente: planeta_luz, ambiente: planeta_inclinacao, ambiente: planeta_luas, ambiente: planeta_semente, ambiente: nebulosa_cor, ambiente: nebulosa_cor2, ambiente: planeta_cor, ambiente: planeta_cor2, ambiente: planeta_nuvens_cor, ambiente: planeta_ar_cor, ambiente: planeta_aneis_cor, ambiente: ceu_tipo, ambiente: ceu_tipo = Atmosfera, ambiente: ceu_tipo = Espaço, ambiente: planeta, ambiente: planeta = Nenhum, ambiente: planeta = Rochoso, ambiente: planeta = Gasoso, ambiente: planeta = Oceanos e mais 2.
+
 ## 0.1.18
 
 - Barcos modernos e cyberpunk: 26 modelos com interior, de lancha a cruzeiro com cabines, cassino e teatro.
